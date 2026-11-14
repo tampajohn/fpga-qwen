@@ -22,6 +22,10 @@ by default at `http://127.0.0.1:8765`. The
 artifact. It uses **12 decode / 6 prefill workers**, no GPU and no PyTorch.
 Build19 remains available for rollback.
 
+Ongoing work beyond this release is tracked in the
+[build20 follow-up](docs/native_build20_followup.md). Experimental candidates
+remain separate from the live backend until their release checks pass.
+
 Build20 adds adjacent query-row pairing to ordinary batched prefill: two token
 rows and their GQA heads share FP16 key/value loads and conversions while each
 output retains its original reduction order. Odd final rows use the existing
