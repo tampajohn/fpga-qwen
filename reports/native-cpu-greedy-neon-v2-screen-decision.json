@@ -1,0 +1,22 @@
+{
+  "completed": true,
+  "decision": "park",
+  "selected": false,
+  "release_authorized": false,
+  "performance_claim_eligible": false,
+  "records": [
+    {
+      "source": "build/native-cpu/greedy-neon-v2-standard-discovery.json",
+      "source_sha256": "52c3cfa0c8ddfb08e53ecab1e1a72ca9ab9f6596037f040f4f4537f45a7515e3",
+      "archive": "reports/native-cpu-greedy-neon-v2-standard-discovery.json",
+      "archive_sha256": "f169080c4a680a6f530f03f8b03500c89a45e4bb9508748798d696eb42d67691"
+    },
+    {
+      "source": "build/native-cpu/greedy-neon-v2-discovery-controller.json",
+      "source_sha256": "063a61da7f486c40226a70768d1f5f28311997e3ed87b3197c337414473c0bb2",
+      "archive": "reports/native-cpu-greedy-neon-v2-discovery-controller.json",
+      "archive_sha256": "e3a4d2f60efb65d46646d0e5235b421327762664028359e3bbf675d463e6442d"
+    }
+  ],
+  "reason": "Three-pair exploratory screen does not establish benefit; all observations retained. Do not infer universal slowdown. No full100/confirmation/release follows from this screen."
+}

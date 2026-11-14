@@ -9,3 +9,9 @@ Fresh baseline20 controls passed **eight full-logit arrays** at contexts452 and3
 The first validation attempt failed before model inference because a three-ID teacher continuation was supplied to a capture requiring exactly one. That failure and controller are preserved. V2 uses the pinned first teacher ID, fresh destinations, and the same candidate binary; its complete validation passed. No failed sample was discarded from a speed test—no timing had started.
 
 Complete evidence and exact source/controller/disassembly snapshots are linked by the [archive inventory](../reports/native-cpu-greedy-neon-v2-archive.json). Native stage profiling suggested only a small possible target (about2% for greedy selection on one workload); it is not an achieved end-to-end gain. Exploratory timing and any eventual release decision remain separate.
+
+## Exploratory outcome: parked
+
+The separate three-pair standard-context screen completed and did **not** establish a benefit. At85 prompt tokens, paired decode ratios were1.2167,0.6016,0.9566 (median0.9566); median paired request ratio was1.0046. At452 tokens, decode ratios were0.7587,0.7492,1.5572 (median0.7587); median request ratio was0.9154. Ratios above1 favor the candidate. These few, highly variable observations do not establish universal regression or explain the variability.
+
+The candidate is **parked**: no full100-array qualification, confirmation run, or release is justified by this screen. Passing879 correctness cases does not demonstrate a performance improvement. The [complete discovery report](../reports/native-cpu-greedy-neon-v2-standard-discovery.json), [controller](../reports/native-cpu-greedy-neon-v2-discovery-controller.json), and [decision record](../reports/native-cpu-greedy-neon-v2-screen-decision.json) retain all visits and outliers; no samples were removed or pooled with another experiment.
