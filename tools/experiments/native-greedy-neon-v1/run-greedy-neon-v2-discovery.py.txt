@@ -1,0 +1,25 @@
+#!/usr/bin/env python3
+"""Explicit root-run exploratory3pairs; never confirms a win or releases."""
+from pathlib import Path
+import json,hashlib,subprocess,sys
+R=Path(__file__).resolve().parents[2];B=R/'build/native-cpu';T='greedy-neon-v2'
+def sha(p):
+ with Path(p).open('rb')as f:return hashlib.file_digest(f,'sha256').hexdigest()
+gate=B/f'{T}-validation.json';j=json.loads(gate.read_text());assert j['completed']and j['passed']and not j.get('error')
+for p,h in j['inputs'].items():assert sha(p)==h
+for p,h in j['reports'].items():assert sha(p)==h
+assert sha(B/f'{T}-validation-exact8.json')==j['exact8_sha256']
+assert not (B/f'{T}-discovery-controller.json').exists()
+out=B/f'{T}-standard-discovery.json';assert not out.exists() and not out.with_name(out.stem+'-logs').exists()
+paths=[Path(__file__).resolve(),gate,R/'tools/benchmark_native_cpu.py'];frozen={str(p):sha(p)for p in paths};frozen.update(j['inputs']);frozen.update(j['reports']);frozen[str(B/f'{T}-validation-exact8.json')]=j['exact8_sha256']
+subprocess.run([sys.executable,str(R/'tools/benchmark_guard.py'),'--name','Greedy NEON exploratory3pairs','--',sys.executable,str(R/'tools/benchmark_native_cpu.py'),'--binary',str(B/'greedy-neon-v1-build/qwen_cpu'),'--reference-binary',str(B/'build-20/qwen_cpu'),'--weights',str(B/'weights.bin'),'--mode','discovery','--rounds','3','--warmups','1','--threads','12','--prefill-threads','6','--context-suite','standard','--tokens','32','--output',str(out)],cwd=R,check=True)
+assert all(sha(p)==h for p,h in frozen.items());result=json.loads(out.read_text());assert result['completed']and result['preflight_same_precision_ids_passed']
+assert result['mode']=='discovery' and result['rounds']==3 and result['tokens']==32 and result['context_suite']=='standard' and result['warmups_per_visit_profile']==1 and len(result['visits'])==6
+names=[c['name']for c in result['configurations']]
+for i in range(3):
+ visits=result['visits'][2*i:2*i+2];assert [v['config']for v in visits]==(names if i%2==0 else names[::-1])
+ for k,v in enumerate(visits):
+  assert v['round']==i and v['order_index']==k and v['phase']=='scored' and set(v['profiles'])=={'short','long'}
+  for row in v['profiles'].values():assert len(row['scored']['output_token_ids'])==32 and not row['scored']['eos_observed'] and row['scored']['finish_reason']=='length'
+record=dict(completed=True,diagnostic_only=True,performance_claim_eligible=False,release_authorized=False,source_sha256=frozen,report=str(out),report_sha256=sha(out),protocol='Preregistered standard85/452 greedy fixed32 (earlyEOS fails),3alternatingpairs,1warmup,12/6 againstbuild20. No tunedllama or active8 blending; no threshold/claim from exploratory ratios.')
+with (B/f'{T}-discovery-controller.json').open('x')as f:json.dump(record,f,indent=2);f.write('\n')

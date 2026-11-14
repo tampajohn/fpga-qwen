@@ -1,0 +1,139 @@
+#include "core.hpp"
+#include <arm_neon.h>
+#include <algorithm>
+#include <cmath>
+#include <random>
+#include <span>
+#include <stdexcept>
+#include <vector>
+#include <limits>
+#include <iostream>
+#include <fstream>
+#include <bit>
+namespace reference {
+class Sampler {
+    struct Score { float value; int id; };
+    std::vector<unsigned char> seen_{std::vector<unsigned char>(qwen_cpu::vocabulary, 0)};
+    std::vector<Score> scores_{std::vector<Score>(qwen_cpu::vocabulary)};
+    std::mt19937_64 random_{0};
+    bool chat_ = false;
+public:
+    void reset() { std::fill(seen_.begin(),seen_.end(),0); }
+    void mode(bool chat, uint64_t seed) { chat_=chat; random_.seed(seed); }
+    void consumed(int id) { seen_.at(id)=1; }
+    bool greedy_mode()const{return !chat_;}
+    int select(std::span<const float> logits) {
+        if (logits.size()!=qwen_cpu::vocabulary) throw std::runtime_error("No current full-vocabulary logits");
+        int best=0;
+        for(int id=0;id<qwen_cpu::vocabulary;id++) {
+            if(!std::isfinite(logits[id])) throw std::runtime_error("Nonfinite model logits");
+            if(logits[id]>logits[best]) best=id;
+            if(chat_) scores_[id]={(logits[id]-(seen_[id]?1.5f:0.f))/.7f,id};
+        }
+        if(!chat_) return best;
+        std::partial_sort(scores_.begin(),scores_.begin()+20,scores_.end(),
+            [](const Score& a,const Score& b){return a.value>b.value || (a.value==b.value && a.id<b.id);});
+        double probabilities[20],total=0;
+        for(int i=0;i<20;i++) total+=(probabilities[i]=std::exp(double(scores_[i].value)-scores_[0].value));
+        double retained=0; int count=0;
+        do { retained+=probabilities[count++]; } while(count<20 && retained<.8*total);
+        double draw=std::generate_canonical<double,53>(random_)*retained;
+        for(int i=0;i<count;i++) if((draw-=probabilities[i])<0) return scores_[i].id;
+        return scores_[count-1].id;
+    }
+};
+}
+namespace candidate {
+// Greedy-only original NEON scan; chat retains its original scalar code.
+// Nondefault FPCR falls back to scalar to preserve ambient flushing semantics.
+int greedy_neon(std::span<const float> logits) {
+    uint64_t fpcr; __asm__ volatile("mrs %0, fpcr" : "=r"(fpcr));
+    if(fpcr!=0) {
+        int best=0;
+        for(int id=0;id<int(logits.size());++id) {
+            if(!std::isfinite(logits[id]))throw std::runtime_error("Nonfinite model logits");
+            if(logits[id]>logits[best])best=id;
+        }
+        return best;
+    }
+    float32x4_t maxima=vdupq_n_f32(-std::numeric_limits<float>::infinity());
+    uint32x4_t indices=vdupq_n_u32(0);
+    uint32x4_t nonfinite=vdupq_n_u32(0);
+    const uint32_t lanes[4]={0,1,2,3};
+    int id=0;
+    for(;id+4<=int(logits.size());id+=4) {
+        const float32x4_t values=vld1q_f32(logits.data()+id);
+        const uint32x4_t bits=vreinterpretq_u32_f32(values);
+        nonfinite=vorrq_u32(nonfinite,vceqq_u32(vandq_u32(bits,vdupq_n_u32(0x7f800000)),vdupq_n_u32(0x7f800000)));
+        const uint32x4_t take=vcgtq_f32(values,maxima);
+        maxima=vbslq_f32(take,values,maxima);
+        indices=vbslq_u32(take,vaddq_u32(vld1q_u32(lanes),vdupq_n_u32(id)),indices);
+    }
+    if(vmaxvq_u32(nonfinite))throw std::runtime_error("Nonfinite model logits");
+    float values[4];uint32_t ids[4];vst1q_f32(values,maxima);vst1q_u32(ids,indices);
+    int best=int(ids[0]);float maximum=values[0];
+    for(int lane=1;lane<4;++lane)if(values[lane]>maximum || (values[lane]==maximum && int(ids[lane])<best)) {maximum=values[lane];best=int(ids[lane]);}
+    for(;id<int(logits.size());++id) {
+        if(!std::isfinite(logits[id]))throw std::runtime_error("Nonfinite model logits");
+        if(logits[id]>maximum){maximum=logits[id];best=id;}
+    }
+    return best;
+}
+class Sampler {
+    struct Score { float value; int id; };
+    std::vector<unsigned char> seen_{std::vector<unsigned char>(qwen_cpu::vocabulary, 0)};
+    std::vector<Score> scores_{std::vector<Score>(qwen_cpu::vocabulary)};
+    std::mt19937_64 random_{0};
+    bool chat_ = false;
+public:
+    void reset() { std::fill(seen_.begin(),seen_.end(),0); }
+    void mode(bool chat, uint64_t seed) { chat_=chat; random_.seed(seed); }
+    void consumed(int id) { seen_.at(id)=1; }
+    bool greedy_mode()const{return !chat_;}
+    int select(std::span<const float> logits) {
+        if (logits.size()!=qwen_cpu::vocabulary) throw std::runtime_error("No current full-vocabulary logits");
+        if(!chat_)return greedy_neon(logits);
+        int best=0;
+        for(int id=0;id<qwen_cpu::vocabulary;id++) {
+            if(!std::isfinite(logits[id])) throw std::runtime_error("Nonfinite model logits");
+            if(logits[id]>logits[best]) best=id;
+            if(chat_) scores_[id]={(logits[id]-(seen_[id]?1.5f:0.f))/.7f,id};
+        }
+        if(!chat_) return best;
+        std::partial_sort(scores_.begin(),scores_.begin()+20,scores_.end(),
+            [](const Score& a,const Score& b){return a.value>b.value || (a.value==b.value && a.id<b.id);});
+        double probabilities[20],total=0;
+        for(int i=0;i<20;i++) total+=(probabilities[i]=std::exp(double(scores_[i].value)-scores_[0].value));
+        double retained=0; int count=0;
+        do { retained+=probabilities[count++]; } while(count<20 && retained<.8*total);
+        double draw=std::generate_canonical<double,53>(random_)*retained;
+        for(int i=0;i<count;i++) if((draw-=probabilities[i])<0) return scores_[i].id;
+        return scores_[count-1].id;
+    }
+};
+}
+int main(int argc,char**argv){try{
+ reference::Sampler ref;candidate::Sampler test;std::vector<float>x(qwen_cpu::vocabulary);size_t cases=0;
+ auto check=[&](){int a=-1,b=-1;bool ae=false,be=false;try{a=ref.select(x);}catch(const std::runtime_error&){ae=true;}try{b=test.select(x);}catch(const std::runtime_error&){be=true;}if(ae!=be||(!ae&&a!=b))throw std::runtime_error("selector mismatch");++cases;};
+ ref.mode(false,0);test.mode(false,0);
+ for(float v:{0.f,-0.f,1.f,-1.f,std::numeric_limits<float>::denorm_min(),-std::numeric_limits<float>::denorm_min(),std::numeric_limits<float>::max(),std::numeric_limits<float>::lowest()}){std::fill(x.begin(),x.end(),v);check();}
+ for(int p:{0,1,2,3,4,7,8,151932,151933,151934,151935}){
+ std::fill(x.begin(),x.end(),-1.f);x[p]=0.f;x[151935]=0.f;check();
+ for(float v:{std::numeric_limits<float>::quiet_NaN(),std::bit_cast<float>(uint32_t(0x7f800001)),std::numeric_limits<float>::infinity(),-std::numeric_limits<float>::infinity()}){x[p]=v;check();} }
+ std::fill(x.begin(),x.end(),-1.f);x[2]=-0.f;x[4]=+0.f;x[151935]=-0.f;check();
+ std::fill(x.begin(),x.end(),-1.f);x[1]=+0.f;x[8]=-0.f;check();
+ uint64_t initial_fpcr;__asm__ volatile("mrs %0, fpcr":"=r"(initial_fpcr));
+ // RAII restores caller FPCR even when a comparison throws.
+ struct FPCRGuard {uint64_t saved; FPCRGuard(){__asm__ volatile("mrs %0, fpcr":"=r"(saved));} ~FPCRGuard(){__asm__ volatile("msr fpcr, %0; isb"::"r"(saved):"memory");}};
+ for(uint64_t rounding:{uint64_t(1)<<22,uint64_t(2)<<22,uint64_t(3)<<22,uint64_t(1)<<24}){
+  FPCRGuard restore;const uint64_t changed=(restore.saved&~(uint64_t(3)<<22))|rounding;
+  __asm__ volatile("msr fpcr, %0; isb"::"r"(changed):"memory");
+  std::fill(x.begin(),x.end(),-0.f);x[7]=std::numeric_limits<float>::denorm_min();check();
+  x[7]=std::numeric_limits<float>::quiet_NaN();check();
+ }
+ uint64_t restored_fpcr;__asm__ volatile("mrs %0, fpcr":"=r"(restored_fpcr));if(restored_fpcr!=initial_fpcr)throw std::runtime_error("FPCR not restored");
+ std::mt19937 rng(42);for(int r=0;r<32;++r){for(float&v:x){uint32_t bits=rng();if((bits&0x7f800000)==0x7f800000)bits&=0x807fffff;v=std::bit_cast<float>(bits);}check();}
+ for(int f=1;f<argc;++f){std::ifstream in(argv[f],std::ios::binary|std::ios::ate);if(!in||in.tellg()!=std::streamoff(x.size()*4))throw std::runtime_error("bad real dump");in.seekg(0);in.read(reinterpret_cast<char*>(x.data()),x.size()*4);if(!in)throw std::runtime_error("read");ref.mode(false,0);test.mode(false,0);check();
+ for(uint64_t seed:{42,1337}){ref.reset();test.reset();ref.mode(true,seed);test.mode(true,seed);for(int i=0;i<64;++i){int a=ref.select(x),b=test.select(x);if(a!=b)throw std::runtime_error("chat RNG mismatch");ref.consumed(a);test.consumed(b);++cases;}}}
+ if(argc<2)throw std::runtime_error("real captured full logits required");std::cout<<"{\"completed\":true,\"passed\":true,\"cases\":"<<cases<<"}\n";
+ }catch(const std::exception&e){std::cerr<<e.what()<<'\n';return 1;}}

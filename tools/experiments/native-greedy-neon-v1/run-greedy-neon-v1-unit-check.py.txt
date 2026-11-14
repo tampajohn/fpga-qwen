@@ -1,0 +1,30 @@
+from pathlib import Path
+import sys,json,hashlib,subprocess
+ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT/'tools'))
+from benchmark_native_phase0 import guard
+B=ROOT/'build/native-cpu';S=B/'greedy-neon-v1-source';T=B/'greedy-neon-v1-tests';out=B/'greedy-neon-v1-unit-check.json'
+assert not out.exists();guard(ROOT/'build/benchmark-status')
+def sha(p):
+ with Path(p).open('rb')as f:return hashlib.file_digest(f,'sha256').hexdigest()
+source=(S/'main.cpp').read_text();test=(T/'sampler_equivalence.cpp').read_text();original=(ROOT/'engine/main.cpp').read_text()
+def sampler(s):return s[s.index('class Sampler {'):s.index('\n};',s.index('class Sampler {'))+3]
+assert sampler(original)==sampler(test.split('namespace reference {')[1])
+assert sampler(source)==sampler(test.split('namespace candidate {')[1])
+assert source[source.index('// Greedy-only'):source.index('class Sampler {')].strip()==test[test.index('// Greedy-only'):test.index('class Sampler {',test.index('namespace candidate {'))].strip()
+reports=[B/'stage-timing-build20-control-v1/report.json',B/'prefill-query-row-pair-context3968-logits/report.json'];dumps=[]
+for p in reports:
+ r=json.loads(p.read_text());assert r['completed']and not r.get('error')
+ for x in r['runs'][0]['logit_dumps']:
+  assert sha(x['path'])==x['sha256'];dumps.append(Path(x['path']))
+paths=[Path(__file__),S/'main.cpp',S/'core.hpp',T/'sampler_equivalence.cpp',ROOT/'engine/main.cpp',*reports,*dumps]
+frozen={str(p):sha(p)for p in paths};binary=T/'sampler_equivalence';assert not binary.exists()
+command=['/usr/bin/clang++','-std=c++20','-O3','-mcpu=native','-flto=thin','-ffp-contract=fast','-fno-math-errno','-I',str(S),str(T/'sampler_equivalence.cpp'),'-o',str(binary)]
+r=dict(completed=False,passed=False,inputs=frozen,command=command,real_dump_count=len(dumps),scope='Exact sampler token/error and seeded-chat behavior; no model speed claim or FPSR contract.')
+try:
+ with (T/'build.log').open('x')as f:subprocess.run(command,check=True,stdout=f,stderr=f,timeout=180)
+ result=subprocess.run([str(binary),*map(str,dumps)],check=True,capture_output=True,text=True,timeout=120)
+ r['result']=json.loads(result.stdout);assert r['result']['completed']and r['result']['passed']
+ assert all(sha(p)==h for p,h in frozen.items());r.update(completed=True,passed=True,binary_sha256=sha(binary))
+except BaseException as e:r['error']=dict(type=type(e).__name__,message=str(e));raise
+finally:out.write_text(json.dumps(r,indent=2)+'\n')
+print(out)

@@ -1,0 +1,153 @@
+{
+  "completed": true,
+  "diagnostic_only": true,
+  "records": [
+    {
+      "source": "build/native-cpu/greedy-neon-v1-unit-check.json",
+      "source_sha256": "08851a49e12d5febb9f50bad642dda13ed629fe4d3403d5a7789da9ad3980b40",
+      "archive": "reports/native-cpu-greedy-neon-v1-unit-check.json",
+      "archive_sha256": "dc001dfb6d1bfefea1007eda4828be60a27f7b8f08ffd51da92e0904656ecdfe"
+    },
+    {
+      "source": "build/native-cpu/greedy-neon-v1-compiled-review.json",
+      "source_sha256": "4a72301dd4c5686ea02a96f44cadb04ff8be69abebfcee517e211341e81b327c",
+      "archive": "reports/native-cpu-greedy-neon-v1-compiled-review.json",
+      "archive_sha256": "911a2843b87a92572d58397dd26148aeedff419621347274009620548d4726bf"
+    },
+    {
+      "source": "build/native-cpu/greedy-neon-v1-validation.json",
+      "source_sha256": "1cf4c3064ba9c1c15e026f74fb09c99c2c1d3155edc7af584f135d15d67cdc7f",
+      "archive": "reports/native-cpu-greedy-neon-v1-validation.json",
+      "archive_sha256": "f4a5ed1df2492d749ebc3e863d6b23d1b5fb8ebf26cf6adb2b25c1fe07160948"
+    },
+    {
+      "source": "build/native-cpu/greedy-neon-v2-validation.json",
+      "source_sha256": "b512d2465ea0fcb911769a96d6bd4810557efcab56521d0511f34fb760d90fd9",
+      "archive": "reports/native-cpu-greedy-neon-v2-validation.json",
+      "archive_sha256": "83d26c6f8cdfd152d849a2df045a8fd1730f6d3d7913266075fd2a7a9cf01a74"
+    },
+    {
+      "source": "build/native-cpu/greedy-neon-v2-validation-exact8.json",
+      "source_sha256": "5a9e80e023037a655d190fbe4410dfdbb7e9feef2a2df149ef9d7cb06129a1cc",
+      "archive": "reports/native-cpu-greedy-neon-v2-validation-exact8.json",
+      "archive_sha256": "7477213f2bca768e61bacac1f62a213e0d94cb3ad3287c0219b81e9969ce9ee1"
+    },
+    {
+      "source": "build/native-cpu/greedy-neon-v2-suffix-trajectories.json",
+      "source_sha256": "4901942f5291ff0ab296156a646cfe2efa4b27fcd7c01462d78f3687c350f9a7",
+      "archive": "reports/native-cpu-greedy-neon-v2-suffix-trajectories.json",
+      "archive_sha256": "870bf57aaff96e61a8c91e010a6cffd6c502972ed8dcc8e95c3b20dc647e6742"
+    },
+    {
+      "source": "build/native-cpu/greedy-neon-v2-suffix-cli/report.json",
+      "source_sha256": "2c11ba3680154b95c7cef3c6e0d992049dac960b4a2edf64fbc2fad7c084c23d",
+      "archive": "reports/native-cpu-greedy-neon-v2-suffix-cli.json",
+      "archive_sha256": "cf9f65b1d03d6f8e4b329c568680d6fec5f8a6dcda4a22805fcaf44becd27bcd"
+    },
+    {
+      "source": "build/native-cpu/greedy-neon-v2-seeded-stream/report.json",
+      "source_sha256": "faf5d2c45967a3b050a71f8dc4e3ac49efe5bd6ce214746ac90c9c56374ce149",
+      "archive": "reports/native-cpu-greedy-neon-v2-seeded-stream.json",
+      "archive_sha256": "b8b9f20978524fe306fc0f4b9ed729225e56e72af0fba49ed9b7e3da9dec5c8d"
+    },
+    {
+      "source": "build/native-cpu/greedy-neon-v2-fixtures.json",
+      "source_sha256": "3d57ee55c315c0f912a1c6a6a37e56d7558fecafbaad231aef5f1a794a7f2f0d",
+      "archive": "reports/native-cpu-greedy-neon-v2-fixtures.json",
+      "archive_sha256": "c67eac4291cb1f8f3b61aa2e306c81ce7646f27d955829cf3fb616d67af89018"
+    },
+    {
+      "source": "build/native-cpu/greedy-neon-v1-build/manifest.json",
+      "source_sha256": "d9c211c5304db70f9bf2ac75392b2cbbbd34d800a4cf6de17ec2d1ba8c317cdd",
+      "archive": "reports/native-cpu-greedy-neon-v1-build-manifest.json",
+      "archive_sha256": "77bf63152a5b8dc668662aabc3176b787d64e68f3e9c2120c56100c3673904a8"
+    },
+    {
+      "source": "build/native-cpu/greedy-neon-v1-source/candidate.patch",
+      "source_sha256": "7e4ea37760d5c9063025e686d335bc4bfeb0a46167ff6c0940e5027baf02c8af",
+      "archive": "tools/experiments/native-greedy-neon-v1/candidate.patch.txt",
+      "archive_sha256": "7e4ea37760d5c9063025e686d335bc4bfeb0a46167ff6c0940e5027baf02c8af"
+    },
+    {
+      "source": "build/native-cpu/greedy-neon-v1-source/core.cpp",
+      "source_sha256": "e9e07fad8f5f5930eb8fb05f4cfa9eb736a544ae44685660747c25f918fcd884",
+      "archive": "tools/experiments/native-greedy-neon-v1/core.cpp.txt",
+      "archive_sha256": "e9e07fad8f5f5930eb8fb05f4cfa9eb736a544ae44685660747c25f918fcd884"
+    },
+    {
+      "source": "build/native-cpu/greedy-neon-v1-source/core.hpp",
+      "source_sha256": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357",
+      "archive": "tools/experiments/native-greedy-neon-v1/core.hpp.txt",
+      "archive_sha256": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357"
+    },
+    {
+      "source": "build/native-cpu/greedy-neon-v1-source/experiment.json",
+      "source_sha256": "40a323a5975b903780c239869ed3f5e0f4e10d7aa79a0b7e1f21edf17d0b86f5",
+      "archive": "tools/experiments/native-greedy-neon-v1/experiment.json.txt",
+      "archive_sha256": "40a323a5975b903780c239869ed3f5e0f4e10d7aa79a0b7e1f21edf17d0b86f5"
+    },
+    {
+      "source": "build/native-cpu/greedy-neon-v1-source/main.cpp",
+      "source_sha256": "34513e558f6dfc683c31715b83512a13748f7e92bba3e98db8d35fa745ca36c6",
+      "archive": "tools/experiments/native-greedy-neon-v1/main.cpp.txt",
+      "archive_sha256": "34513e558f6dfc683c31715b83512a13748f7e92bba3e98db8d35fa745ca36c6"
+    },
+    {
+      "source": "build/native-cpu/greedy-neon-v1-tests/sampler_equivalence.cpp",
+      "source_sha256": "4493ee6be3328f90226509ef71872f62a3759ed1bfc7bd3d1dcc2c566b957c59",
+      "archive": "tools/experiments/native-greedy-neon-v1/sampler_equivalence.cpp.txt",
+      "archive_sha256": "4493ee6be3328f90226509ef71872f62a3759ed1bfc7bd3d1dcc2c566b957c59"
+    },
+    {
+      "source": "build/native-cpu/prepare-greedy-neon-v1.py",
+      "source_sha256": "f8b5ed4bcd919493fd53157d431bbe80bf511abad2671cc56137da3c2e790d0a",
+      "archive": "tools/experiments/native-greedy-neon-v1/prepare-greedy-neon-v1.py.txt",
+      "archive_sha256": "f8b5ed4bcd919493fd53157d431bbe80bf511abad2671cc56137da3c2e790d0a"
+    },
+    {
+      "source": "build/native-cpu/run-greedy-neon-v1-unit-check.py",
+      "source_sha256": "c1574c8f804a738f9c643944393811139502dddd07756f034677086161534482",
+      "archive": "tools/experiments/native-greedy-neon-v1/run-greedy-neon-v1-unit-check.py.txt",
+      "archive_sha256": "c1574c8f804a738f9c643944393811139502dddd07756f034677086161534482"
+    },
+    {
+      "source": "build/native-cpu/run-greedy-neon-v1-validation.py",
+      "source_sha256": "9ebcc53c19e88560191717953ee53a76658327683ef126edf9d269466fa4e38e",
+      "archive": "tools/experiments/native-greedy-neon-v1/run-greedy-neon-v1-validation.py.txt",
+      "archive_sha256": "9ebcc53c19e88560191717953ee53a76658327683ef126edf9d269466fa4e38e"
+    },
+    {
+      "source": "build/native-cpu/run-greedy-neon-v2-validation.py",
+      "source_sha256": "68c66bd0d968c49d94e6f3b00aeab1f091b4881a39ad22cab70fa2af8ba3f1f3",
+      "archive": "tools/experiments/native-greedy-neon-v1/run-greedy-neon-v2-validation.py.txt",
+      "archive_sha256": "68c66bd0d968c49d94e6f3b00aeab1f091b4881a39ad22cab70fa2af8ba3f1f3"
+    },
+    {
+      "source": "build/native-cpu/run-greedy-neon-v2-discovery.py",
+      "source_sha256": "13308c228a16e68153ee05d294ffe75250943cbe44a16decf28a05cc82ee93cf",
+      "archive": "tools/experiments/native-greedy-neon-v1/run-greedy-neon-v2-discovery.py.txt",
+      "archive_sha256": "13308c228a16e68153ee05d294ffe75250943cbe44a16decf28a05cc82ee93cf"
+    },
+    {
+      "source": "build/native-cpu/greedy-neon-v2-long-continuation1.json",
+      "source_sha256": "6dd96e615b99176fab348f589be4d89fe88defbc042273c70dc3c28d1cecd44c",
+      "archive": "tools/experiments/native-greedy-neon-v1/greedy-neon-v2-long-continuation1.json.txt",
+      "archive_sha256": "6dd96e615b99176fab348f589be4d89fe88defbc042273c70dc3c28d1cecd44c"
+    },
+    {
+      "source": "build/native-cpu/build-20-sampler-select-disassembly.txt",
+      "source_sha256": "28aef00c240a76f821a8371096905ceeaa2aec0c738829230e80788122be340f",
+      "archive": "tools/experiments/native-greedy-neon-v1/build-20-sampler-select-disassembly.txt.txt",
+      "archive_sha256": "28aef00c240a76f821a8371096905ceeaa2aec0c738829230e80788122be340f"
+    },
+    {
+      "source": "build/native-cpu/greedy-neon-v1-build-sampler-select-disassembly.txt",
+      "source_sha256": "43893351e53915e11ea722f5cf33fe823fd94003d6020e1364b2bd35bc63b9ba",
+      "archive": "tools/experiments/native-greedy-neon-v1/greedy-neon-v1-build-sampler-select-disassembly.txt.txt",
+      "archive_sha256": "43893351e53915e11ea722f5cf33fe823fd94003d6020e1364b2bd35bc63b9ba"
+    }
+  ],
+  "performance_claim_eligible": false,
+  "release_authorized": false,
+  "scope": "Unit879, relative exact8, suffix35+7/CLI5/seeded controls completed; first v1 argument failure preserved. No discovery results yet; fullrelative100 and other release gates remain outstanding."
+}

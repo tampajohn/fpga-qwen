@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""Root-run diagnostic qualification; no release or automatic timing."""
+from pathlib import Path
+import json,hashlib,subprocess,sys
+R=Path(__file__).resolve().parents[2];B=R/'build/native-cpu';T='greedy-neon-v2';binary=B/'greedy-neon-v1-build/qwen_cpu';reference=B/'build-20/qwen_cpu';out=B/f'{T}-validation.json'
+def sha(p):
+ with Path(p).open('rb')as f:return hashlib.file_digest(f,'sha256').hexdigest()
+def read(p):return json.loads(Path(p).read_text())
+assert not out.exists()
+u=B/'greedy-neon-v1-unit-check.json';unit=read(u);assert unit['completed'] and unit['passed']
+original_teacher=B/'continuation-long.json';teacher_fixture=B/'greedy-neon-v2-long-continuation1.json';fixture_meta=B/'greedy-neon-v2-fixtures.json'
+fm=read(fixture_meta);assert sha(original_teacher)==fm['original_sha256'] and sha(teacher_fixture)==fm['fixture_sha256'];assert read(teacher_fixture)==read(original_teacher)[:1]
+failed_controller=B/'run-greedy-neon-v1-validation.py';failed_report=B/'greedy-neon-v1-validation.json'
+assert sha(failed_controller)==fm['failed_v1_controller_sha256'] and sha(failed_report)==fm['failed_v1_report_sha256']
+commands=[];refs=[];cands=[]
+for label,prompt,teacher in [('long',B.parent/'native-phase0/prompt-long.json',B/'greedy-neon-v2-long-continuation1.json'),('context3968',B/'extended-tutorial-fixtures/context3968.json',B/'extended-tutorial-fixtures/context3968-continuation1.json')]:
+ assert len(read(teacher))==1 and all(type(x)is int and 0<=x<151936 for x in read(teacher))
+ for role,exe,collection in [('reference',reference,refs),('candidate',binary,cands)]:
+  directory=B/f'{T}-{label}-{role}-validation-logits';assert not directory.exists();collection.append(directory/'report.json')
+  commands.append((f'{label}-{role}',[R/'tools/capture_native_cpu_logits.py','--binary',exe,'--weights',B/'weights.bin','--prompt',prompt,'--continuation',teacher,'--tokens',2,'--threads',12,'--prefill-threads',6,'--directory',directory]))
+gate=B/f'{T}-validation-exact8.json';assert not gate.exists()
+commands += [('exact8',[R/'tools/compare_native_cpu_captures.py','--reference',*refs,'--candidate',*cands,'--output',gate]),('greedy-suffix',[R/'tools/check_native_suffix.py','--binary',binary,'--reference-binary',reference,'--weights',B/'weights.bin','--output',B/f'{T}-suffix-trajectories.json']),('suffix-cli',[R/'tools/check_native_suffix_cli.py','--binary',binary,'--weights',B/'weights.bin','--prompt',B/'suffix-eos-hi.json','--directory',B/f'{T}-suffix-cli']),('seeded',[B/'check-seeded-stream-regression-v1.py','--candidate',binary,'--baseline',reference,'--directory',B/f'{T}-seeded-stream'])]
+for suffix in ['suffix-trajectories.json','suffix-cli','seeded-stream']:assert not (B/f'{T}-{suffix}').exists()
+for p,h in unit['inputs'].items():assert sha(p)==h
+paths=[failed_controller,failed_report,B.parent/'native-phase0/prompt-long.json',B/'extended-tutorial-fixtures/context3968.json',B/'extended-tutorial-fixtures/context3968-continuation1.json',Path(__file__).resolve(),u,original_teacher,teacher_fixture,fixture_meta,*map(Path,unit['inputs'])]+[Path(args[0])for _,args in commands]+[R/'tools'/n for n in ['native_cpu_chat.py','suffix.py','chat_protocol.py','benchmark_guard.py']]
+for exe in [binary,reference]:
+ m=read(exe.parent/'manifest.json');assert m['completed'] and sha(exe)==m['binary_sha256'];paths.extend([exe,exe.parent/'manifest.json'])
+ for p,h in m['source_sha256'].items():assert sha(p)==h;paths.append(Path(p))
+# Main-only candidate: model implementation/header must remain byte-identical.
+a=read(binary.parent/'manifest.json')['source_sha256'];b=read(reference.parent/'manifest.json')['source_sha256']
+for n in ['core.cpp','core.hpp']:assert [h for p,h in a.items()if Path(p).name==n]==[h for p,h in b.items()if Path(p).name==n]
+frozen={str(p):sha(p)for p in paths};report=dict(completed=False,passed=False,release_authorized=False,absolute_numerical_pass_claimed=False,inputs=frozen,executed=[])
+def save():out.write_text(json.dumps(report,indent=2)+'\n')
+save()
+try:
+ for name,args in commands:
+  assert all(sha(p)==h for p,h in frozen.items())
+  subprocess.run([sys.executable,str(R/'tools/benchmark_guard.py'),'--name','Greedy NEON '+name,'--',sys.executable,*map(str,args)],cwd=R,check=True);report['executed'].append(name);save()
+ g=read(gate);assert g['completed']and g['passed']and g['compared_arrays']==8
+ for p in [B/f'{T}-suffix-trajectories.json',B/f'{T}-suffix-cli/report.json',B/f'{T}-seeded-stream/report.json']:
+  j=read(p);assert j['completed']and j['passed']and not j.get('error')
+  if p.name=='report.json' and p.parent.name.endswith('suffix-cli'):assert len(j['cases'])==5 and j['invalid_and_chat_commands_reset']
+  elif p.name.endswith('suffix-trajectories.json'):assert len(j['cases'])==35 and len(j['extended_cases'])==7 and j['cancellation']['passed'] and j['restart']['passed']
+  else:assert j['seeds']==[42,1337] and j['repeats']==2 and j['requested_tokens']==20
+  report.setdefault('reports',{})[str(p)]=sha(p)
+ assert all(sha(p)==h for p,h in frozen.items());report.update(completed=True,passed=True,exact8_sha256=sha(gate),scope='Diagnostic exact8 plus greedy/suffix and seeded stream checks; full relative100 and remaining release gates still required before any release.')
+except BaseException as e:report['error']=str(e);raise
+finally:save()

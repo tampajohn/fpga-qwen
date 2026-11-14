@@ -1,0 +1,20 @@
+{
+  "prepared_only": true,
+  "built": false,
+  "executed": false,
+  "baseline_manifest_sha256": "d6329dc58d1e1a02b49189384db1fedbb64a3622082bf91ae8a9505a393e5bca",
+  "baseline_source_sha256": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/prefill-query-row-pair-source/core.cpp": "e9e07fad8f5f5930eb8fb05f4cfa9eb736a544ae44685660747c25f918fcd884",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/prefill-query-row-pair-source/core.hpp": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/prefill-query-row-pair-source/main.cpp": "4d9b8ef4bba56188e2fd456ac2fa15f520209c5e958e7b19c16f7dedb04f9e47",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/build_native_cpu.py": "922bf254ac791ed365344a9d8fb353ce12578426600d561d97c4a6146d52c3e5"
+  },
+  "source_sha256": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/greedy-neon-v1-source/core.cpp": "e9e07fad8f5f5930eb8fb05f4cfa9eb736a544ae44685660747c25f918fcd884",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/greedy-neon-v1-source/core.hpp": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/greedy-neon-v1-source/main.cpp": "34513e558f6dfc683c31715b83512a13748f7e92bba3e98db8d35fa745ca36c6"
+  },
+  "test_sha256": "4493ee6be3328f90226509ef71872f62a3759ed1bfc7bd3d1dcc2c566b957c59",
+  "scope": "Only greedy sampler selection; chat original body and RNG unchanged, core/header unchanged. FPCR nonzero scalar fallback. No speed claim.",
+  "test_note": "Standalone tests include mixed signed-zero ties, three nondefault rounding modes and FZ fallback, RAII restoration plus post-scope FPCR equality. Not executed."
+}

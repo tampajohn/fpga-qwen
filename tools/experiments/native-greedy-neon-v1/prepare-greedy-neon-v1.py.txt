@@ -1,0 +1,85 @@
+from pathlib import Path
+import hashlib,json,difflib
+R=Path(__file__).resolve().parents[2];B=R/'build/native-cpu';out=B/'greedy-neon-v1-source';tests=B/'greedy-neon-v1-tests'
+sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
+m=json.loads((B/'build-20/manifest.json').read_text())
+for n in ['core.cpp','core.hpp','main.cpp']:
+ p=R/'engine'/n;assert [h for f,h in m['source_sha256'].items() if Path(f).name==n]==[sha(p)]
+out.mkdir();tests.mkdir()
+for n in ['core.cpp','core.hpp']: (out/n).write_bytes((R/'engine'/n).read_bytes())
+s=(R/'engine/main.cpp').read_text();old=s
+helper='''// Greedy-only original NEON scan; chat retains its original scalar code.
+// Nondefault FPCR falls back to scalar to preserve ambient flushing semantics.
+int greedy_neon(std::span<const float> logits) {
+    uint64_t fpcr; __asm__ volatile("mrs %0, fpcr" : "=r"(fpcr));
+    if(fpcr!=0) {
+        int best=0;
+        for(int id=0;id<int(logits.size());++id) {
+            if(!std::isfinite(logits[id]))throw std::runtime_error("Nonfinite model logits");
+            if(logits[id]>logits[best])best=id;
+        }
+        return best;
+    }
+    float32x4_t maxima=vdupq_n_f32(-std::numeric_limits<float>::infinity());
+    uint32x4_t indices=vdupq_n_u32(0);
+    uint32x4_t nonfinite=vdupq_n_u32(0);
+    const uint32_t lanes[4]={0,1,2,3};
+    int id=0;
+    for(;id+4<=int(logits.size());id+=4) {
+        const float32x4_t values=vld1q_f32(logits.data()+id);
+        const uint32x4_t bits=vreinterpretq_u32_f32(values);
+        nonfinite=vorrq_u32(nonfinite,vceqq_u32(vandq_u32(bits,vdupq_n_u32(0x7f800000)),vdupq_n_u32(0x7f800000)));
+        const uint32x4_t take=vcgtq_f32(values,maxima);
+        maxima=vbslq_f32(take,values,maxima);
+        indices=vbslq_u32(take,vaddq_u32(vld1q_u32(lanes),vdupq_n_u32(id)),indices);
+    }
+    if(vmaxvq_u32(nonfinite))throw std::runtime_error("Nonfinite model logits");
+    float values[4];uint32_t ids[4];vst1q_f32(values,maxima);vst1q_u32(ids,indices);
+    int best=int(ids[0]);float maximum=values[0];
+    for(int lane=1;lane<4;++lane)if(values[lane]>maximum || (values[lane]==maximum && int(ids[lane])<best)) {maximum=values[lane];best=int(ids[lane]);}
+    for(;id<int(logits.size());++id) {
+        if(!std::isfinite(logits[id]))throw std::runtime_error("Nonfinite model logits");
+        if(logits[id]>maximum){maximum=logits[id];best=id;}
+    }
+    return best;
+}
+'''
+s=s.replace('#include "core.hpp"','#include "core.hpp"\n#include <arm_neon.h>')
+s=s.replace('class Sampler {',helper+'class Sampler {')
+needle='        int best=0;\n        for(int id=0;id<qwen_cpu::vocabulary;id++)'
+assert s.count(needle)==1;s=s.replace(needle,'        if(!chat_)return greedy_neon(logits);\n'+needle)
+(out/'main.cpp').write_text(s);(out/'candidate.patch').write_text(''.join(difflib.unified_diff(old.splitlines(True),s.splitlines(True),fromfile='build20/main.cpp',tofile='greedy-neon/main.cpp')))
+def sampler(t):return t[t.index('class Sampler {'):t.index('void settings(')]
+# Compile root-side as standalone; no Model symbols or copied alternate kernel.
+harness='''#include "core.hpp"
+#include <arm_neon.h>
+#include <algorithm>
+#include <cmath>
+#include <random>
+#include <span>
+#include <stdexcept>
+#include <vector>
+#include <limits>
+#include <iostream>
+#include <fstream>
+#include <bit>
+'''
+harness+='namespace reference {\n'+sampler(old)+'}\nnamespace candidate {\n'+helper+sampler(s)+'}\n'
+harness+='''int main(int argc,char**argv){try{
+ reference::Sampler ref;candidate::Sampler test;std::vector<float>x(qwen_cpu::vocabulary);size_t cases=0;
+ auto check=[&](){int a=-1,b=-1;bool ae=false,be=false;try{a=ref.select(x);}catch(const std::runtime_error&){ae=true;}try{b=test.select(x);}catch(const std::runtime_error&){be=true;}if(ae!=be||(!ae&&a!=b))throw std::runtime_error("selector mismatch");++cases;};
+ ref.mode(false,0);test.mode(false,0);
+ for(float v:{0.f,-0.f,1.f,-1.f,std::numeric_limits<float>::denorm_min(),-std::numeric_limits<float>::denorm_min(),std::numeric_limits<float>::max(),std::numeric_limits<float>::lowest()}){std::fill(x.begin(),x.end(),v);check();}
+ for(int p:{0,1,2,3,4,7,8,151932,151933,151934,151935}){
+ std::fill(x.begin(),x.end(),-1.f);x[p]=0.f;x[151935]=0.f;check();
+ for(float v:{std::numeric_limits<float>::quiet_NaN(),std::bit_cast<float>(uint32_t(0x7f800001)),std::numeric_limits<float>::infinity(),-std::numeric_limits<float>::infinity()}){x[p]=v;check();} }
+ std::mt19937 rng(42);for(int r=0;r<32;++r){for(float&v:x){uint32_t bits=rng();if((bits&0x7f800000)==0x7f800000)bits&=0x807fffff;v=std::bit_cast<float>(bits);}check();}
+ for(int f=1;f<argc;++f){std::ifstream in(argv[f],std::ios::binary|std::ios::ate);if(!in||in.tellg()!=std::streamoff(x.size()*4))throw std::runtime_error("bad real dump");in.seekg(0);in.read(reinterpret_cast<char*>(x.data()),x.size()*4);if(!in)throw std::runtime_error("read");ref.mode(false,0);test.mode(false,0);check();
+ for(uint64_t seed:{42,1337}){ref.reset();test.reset();ref.mode(true,seed);test.mode(true,seed);for(int i=0;i<64;++i){int a=ref.select(x),b=test.select(x);if(a!=b)throw std::runtime_error("chat RNG mismatch");ref.consumed(a);test.consumed(b);++cases;}}}
+ if(argc<2)throw std::runtime_error("real captured full logits required");std::cout<<"{\\"completed\\":true,\\"passed\\":true,\\"cases\\":"<<cases<<"}\\n";
+ }catch(const std::exception&e){std::cerr<<e.what()<<'\\n';return 1;}}
+'''
+harness=harness.replace(' std::mt19937 rng(42);',' // RAII restores caller FPCR even when a comparison throws.\n struct FPCRGuard {uint64_t saved; FPCRGuard(){__asm__ volatile("mrs %0, fpcr":"=r"(saved));} ~FPCRGuard(){__asm__ volatile("msr fpcr, %0; isb"::"r"(saved):"memory");}};\n for(uint64_t rounding:{uint64_t(1)<<22,uint64_t(2)<<22,uint64_t(3)<<22}){\n  FPCRGuard restore;const uint64_t changed=(restore.saved&~(uint64_t(3)<<22))|rounding;\n  __asm__ volatile("msr fpcr, %0; isb"::"r"(changed):"memory");\n  std::fill(x.begin(),x.end(),-0.f);x[7]=std::numeric_limits<float>::denorm_min();check();\n  x[7]=std::numeric_limits<float>::quiet_NaN();check();\n }\n'+' std::mt19937 rng(42);')
+harness=harness[:harness.index(' // RAII')]+' std::fill(x.begin(),x.end(),-1.f);x[2]=-0.f;x[4]=+0.f;x[151935]=-0.f;check();\n std::fill(x.begin(),x.end(),-1.f);x[1]=+0.f;x[8]=-0.f;check();\n uint64_t initial_fpcr;__asm__ volatile("mrs %0, fpcr":"=r"(initial_fpcr));\n // RAII restores caller FPCR even when a comparison throws.\n struct FPCRGuard {uint64_t saved; FPCRGuard(){__asm__ volatile("mrs %0, fpcr":"=r"(saved));} ~FPCRGuard(){__asm__ volatile("msr fpcr, %0; isb"::"r"(saved):"memory");}};\n for(uint64_t rounding:{uint64_t(1)<<22,uint64_t(2)<<22,uint64_t(3)<<22,uint64_t(1)<<24}){\n  FPCRGuard restore;const uint64_t changed=(restore.saved&~(uint64_t(3)<<22))|rounding;\n  __asm__ volatile("msr fpcr, %0; isb"::"r"(changed):"memory");\n  std::fill(x.begin(),x.end(),-0.f);x[7]=std::numeric_limits<float>::denorm_min();check();\n  x[7]=std::numeric_limits<float>::quiet_NaN();check();\n }\n uint64_t restored_fpcr;__asm__ volatile("mrs %0, fpcr":"=r"(restored_fpcr));if(restored_fpcr!=initial_fpcr)throw std::runtime_error("FPCR not restored");\n'+harness[harness.index(' std::mt19937 rng(42);'):]
+(tests/'sampler_equivalence.cpp').write_text(harness)
+(out/'experiment.json').write_text(json.dumps(dict(prepared_only=True,built=False,executed=False,baseline_manifest_sha256=sha(B/'build-20/manifest.json'),baseline_source_sha256=m['source_sha256'],source_sha256={str(out/n):sha(out/n)for n in ['core.cpp','core.hpp','main.cpp']},test_sha256=sha(tests/'sampler_equivalence.cpp'),scope='Only greedy sampler selection; chat original body and RNG unchanged, core/header unchanged. FPCR nonzero scalar fallback. No speed claim.'),indent=2)+'\n')

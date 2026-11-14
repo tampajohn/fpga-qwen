@@ -1,0 +1,58 @@
+--- build20/main.cpp
++++ greedy-neon/main.cpp
+@@ -1,4 +1,5 @@
+ #include "core.hpp"
++#include <arm_neon.h>
+ #include <algorithm>
+ #include <charconv>
+ #include <chrono>
+@@ -37,6 +38,41 @@
+     std::string extra;
+     if (input >> extra) throw std::runtime_error("Unexpected command argument");
+ }
++// Greedy-only original NEON scan; chat retains its original scalar code.
++// Nondefault FPCR falls back to scalar to preserve ambient flushing semantics.
++int greedy_neon(std::span<const float> logits) {
++    uint64_t fpcr; __asm__ volatile("mrs %0, fpcr" : "=r"(fpcr));
++    if(fpcr!=0) {
++        int best=0;
++        for(int id=0;id<int(logits.size());++id) {
++            if(!std::isfinite(logits[id]))throw std::runtime_error("Nonfinite model logits");
++            if(logits[id]>logits[best])best=id;
++        }
++        return best;
++    }
++    float32x4_t maxima=vdupq_n_f32(-std::numeric_limits<float>::infinity());
++    uint32x4_t indices=vdupq_n_u32(0);
++    uint32x4_t nonfinite=vdupq_n_u32(0);
++    const uint32_t lanes[4]={0,1,2,3};
++    int id=0;
++    for(;id+4<=int(logits.size());id+=4) {
++        const float32x4_t values=vld1q_f32(logits.data()+id);
++        const uint32x4_t bits=vreinterpretq_u32_f32(values);
++        nonfinite=vorrq_u32(nonfinite,vceqq_u32(vandq_u32(bits,vdupq_n_u32(0x7f800000)),vdupq_n_u32(0x7f800000)));
++        const uint32x4_t take=vcgtq_f32(values,maxima);
++        maxima=vbslq_f32(take,values,maxima);
++        indices=vbslq_u32(take,vaddq_u32(vld1q_u32(lanes),vdupq_n_u32(id)),indices);
++    }
++    if(vmaxvq_u32(nonfinite))throw std::runtime_error("Nonfinite model logits");
++    float values[4];uint32_t ids[4];vst1q_f32(values,maxima);vst1q_u32(ids,indices);
++    int best=int(ids[0]);float maximum=values[0];
++    for(int lane=1;lane<4;++lane)if(values[lane]>maximum || (values[lane]==maximum && int(ids[lane])<best)) {maximum=values[lane];best=int(ids[lane]);}
++    for(;id<int(logits.size());++id) {
++        if(!std::isfinite(logits[id]))throw std::runtime_error("Nonfinite model logits");
++        if(logits[id]>maximum){maximum=logits[id];best=id;}
++    }
++    return best;
++}
+ class Sampler {
+     struct Score { float value; int id; };
+     std::vector<unsigned char> seen_{std::vector<unsigned char>(qwen_cpu::vocabulary, 0)};
+@@ -50,6 +86,7 @@
+     bool greedy_mode()const{return !chat_;}
+     int select(std::span<const float> logits) {
+         if (logits.size()!=qwen_cpu::vocabulary) throw std::runtime_error("No current full-vocabulary logits");
++        if(!chat_)return greedy_neon(logits);
+         int best=0;
+         for(int id=0;id<qwen_cpu::vocabulary;id++) {
+             if(!std::isfinite(logits[id])) throw std::runtime_error("Nonfinite model logits");
