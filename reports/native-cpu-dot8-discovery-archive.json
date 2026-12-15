@@ -1,0 +1,52 @@
+{
+  "completed": true,
+  "status": "parked",
+  "advancement_gate_passed": false,
+  "release_authorized": false,
+  "absolute_oracle_pass_claimed": false,
+  "performance_claim_eligible": false,
+  "records": [
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-standard-discovery.json",
+      "source_sha256": "4f5ba3293f1c9c15a5049680f1778317af8ebe4d4c010d523ff34c4d93b2cfb0",
+      "archive": "reports/native-cpu-dot8-standard-discovery.json",
+      "archive_sha256": "4f5ba3293f1c9c15a5049680f1778317af8ebe4d4c010d523ff34c4d93b2cfb0"
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-extended-discovery.json",
+      "source_sha256": "b9092f16f14c122ff32944ad2fba1c157ba2e6e22e061b66a8a1c6484e953ae5",
+      "archive": "reports/native-cpu-dot8-extended-discovery.json",
+      "archive_sha256": "b9092f16f14c122ff32944ad2fba1c157ba2e6e22e061b66a8a1c6484e953ae5"
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-discovery-controller.json",
+      "source_sha256": "bb0d36cf12c2aa8ec5c9e8ac2f6fa94f9d2862885cebfc58e0149ad10cd0d99e",
+      "archive": "reports/native-cpu-dot8-discovery-controller.json",
+      "archive_sha256": "bb0d36cf12c2aa8ec5c9e8ac2f6fa94f9d2862885cebfc58e0149ad10cd0d99e"
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-discovery-decision.json",
+      "source_sha256": "541c5610c8df5d52bc323b7346e7ec179bb100b78361854ad40fbb90287befcd",
+      "archive": "reports/native-cpu-dot8-discovery-decision.json",
+      "archive_sha256": "541c5610c8df5d52bc323b7346e7ec179bb100b78361854ad40fbb90287befcd"
+    },
+    {
+      "source": "build/native-cpu/run_projection_dot8_discovery_v1.py",
+      "source_sha256": "f6758b45761eb04c0bdde038c1195b9bfc2dd558cd6c375684f4e87c09260d69",
+      "archive": "tools/experiments/native-projection-dot8/run_projection_dot8_discovery_v1.py",
+      "archive_sha256": "f6758b45761eb04c0bdde038c1195b9bfc2dd558cd6c375684f4e87c09260d69"
+    },
+    {
+      "source": "build/native-cpu/dot8_discovery_design_v1.md",
+      "source_sha256": "a0c351e68365715d6dc97d69904e5699b8292e6fadc2d7a67ea43d6c53bbe4c0",
+      "archive": "tools/experiments/native-projection-dot8/dot8_discovery_design_v1.md",
+      "archive_sha256": "a0c351e68365715d6dc97d69904e5699b8292e6fadc2d7a67ea43d6c53bbe4c0"
+    }
+  ],
+  "limitations": [
+    "Three-pair discovery, not a confidence claim or evidence of universal regression.",
+    "Both preregistered triage conditions failed: aggregate decode ratio notabove1, median request ratio below0.95 at85.",
+    "Favorable3968 context and all other pairs retained; no tile-size tuning, context threshold or selective rerun.",
+    "Full relative qualification preceded timing; no candidate promotion."
+  ]
+}

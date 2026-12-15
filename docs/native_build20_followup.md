@@ -10,15 +10,15 @@ runs, numerical calculations and benchmarks run serially under the browser-visib
 benchmark guard. Candidates use isolated source/build directories; live sources
 and release defaults change only after validation.
 
-The current candidate targets projections, where buffered profiling found most
-short-context model wall time. The **eight-row hidden-projection kernel** shares
-activation loads across eight rows while retaining each output's arithmetic
-order, original static scheduling and vocabulary kernel. It is separate from the
-row queue and attention-worker experiments; their timing results are not pooled
-or multiplied into a predicted benefit.
+The recent projection candidates tested worker scheduling and activation-load
+reuse, motivated by buffered profiles. Both are now parked under their respective
+preregistered criteria. Their results remain separate from each other and from
+the attention-worker experiment; timing ratios are not pooled or multiplied into
+a predicted benefit.
 
-The rowqueue, attention-worker, greedy-selector and numerical-repair investigations below
-are parked. Their evidence remains useful, but they are not ongoing release work.
+The dot8, rowqueue, attention-worker, greedy-selector and numerical-repair
+investigations below are parked. Their evidence remains useful, but they are not
+ongoing release work.
 
 Every candidate needs source/binary-bound correctness evidence before performance
 claims. Arithmetic-preserving changes must retain exact baseline trajectories,
@@ -51,12 +51,16 @@ rollback artifacts, current documentation and published evidence.
   This is unresolved context-specific uncertainty, not universal slowdown. All
   context/metric99% intervals and raw pairs remain available, and no context
   threshold was retuned.
-  The [eight-row hidden-projection alternative](native_projection_dot8.md) passed
+- The [eight-row hidden-projection alternative](native_projection_dot8.md) passed
   compiled inspection, an extracted-helper fixture, all100 relative full-logit
   arrays and the full API36 matrix. The initial36 are included in100. Full
   prefix/suffix/lifecycle, quality and seeded qualification also passed, with
-  baseline scores4/9 and10/18 unchanged. Timing is the next separate step; no
-  speedup or release is implied by these relative checks.
+  baseline scores4/9 and10/18 unchanged. Its three-pair discovery screen failed
+  both fixed advancement conditions: aggregate decode ratio0.9633189 and85-token
+  median request ratio0.8682588. The candidate is parked. Favorable3968-token
+  medians and all individual pairs remain in the evidence; this is an exploratory
+  outcome, not proof of universal regression. No context threshold or tile size
+  was retuned, and no release follows.
 - [Controlled numerical diagnostics](native_kv_rounding_diagnosis.md) reproduce
   the native and oracle operations exactly on captured inputs. Smaller local
   discrepancies and fewer changed FP16 bins did not consistently improve error

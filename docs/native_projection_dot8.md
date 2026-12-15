@@ -1,5 +1,10 @@
 # Experimental eight-row hidden projection kernel
 
+**Parked after its preregistered exploratory screen.** Full relative correctness
+qualification passed, but the three-pair performance screen failed both advancement
+conditions. Favorable long-context results remain in the evidence; this small
+screen does not establish universal regression. Build20 remains selected.
+
 This isolated build20 candidate shares activation loads across eight hidden
 projection rows instead of four. Every output retains its original two FP32
 accumulators, increasing-column FMA order and final reduction. FP16 weights stay
@@ -74,6 +79,42 @@ binds complete results and the frozen executed helpers.
 Both engines scored **4/9 and10/18**, retaining all baseline wrong answers.
 Passing means trajectory agreement and no new regressions on these finite suites,
 not universal correctness or improved answer accuracy. Known absolute63/64
-numerical failures remain failures. Timing may now be considered, but no timing
-has yet been performed or improvement established. Build20 remains selected;
-qualification alone does not authorize release.
+numerical failures remain failures. Full qualification preceded the exploratory
+timing below; qualification alone does not authorize release.
+
+## Completed exploratory screen: parked
+
+The [frozen design](../tools/experiments/native-projection-dot8/dot8_discovery_design_v1.md)
+specified three alternating pairs per suite, baseline first in rounds0/2,
+decode12/prefill6 and one warmup per visit. Standard85/452 used32 outputs;
+extended1024/2048/3968 used128. The complete
+[standard](../reports/native-cpu-dot8-standard-discovery.json) and
+[extended](../reports/native-cpu-dot8-extended-discovery.json) reports retain every
+visit, workload, token stream and outlier.
+
+The [decision](../reports/native-cpu-dot8-discovery-decision.json) reports a geometric
+mean of five median paired decode ratios of **0.9633189**. The fixed rule required
+this value above1 and every median whole-request ratio at least0.95. Both conditions
+failed: the85-token request median was **0.8682588**. No thresholds changed after
+measurement.
+
+| Prompt tokens | Decode median ratio | TTFT median ratio | Request median ratio |
+|---:|---:|---:|---:|
+|85|0.8279|0.9784|0.8683|
+|452|0.9773|0.9874|0.9838|
+|1024|0.9734|1.0184|0.9841|
+|2048|0.9629|1.0248|1.0067|
+|3968|1.0939|1.0114|1.0300|
+
+Ratios above1 favor the candidate: candidate/reference decode throughput and
+reference/candidate TTFT/request latency. These are medians of paired ratios.
+The favorable3968-token result is retained, as are favorable individual pairs
+elsewhere. Three pairs and uncontrolled host activity do not support confidence
+intervals, a universal slowdown conclusion or a performance guarantee.
+
+The [controller](../reports/native-cpu-dot8-discovery-controller.json) and
+[archive inventory](../reports/native-cpu-dot8-discovery-archive.json) bind full
+raw reports, unchanged executed source and design. The fixed candidate is parked;
+no tile-size sweep, context threshold, selective rerun or composition follows from
+this result. It is not deployed, and no independent confirmation or direct llama
+performance claim is authorized by this screen.
