@@ -1,0 +1,71 @@
+{
+  "completed": true,
+  "full_relative_qualification": true,
+  "relative_arrays": 100,
+  "reused_initial_arrays": 36,
+  "api_cases": 36,
+  "prefix_cases": 28,
+  "suffix_cases": 35,
+  "suffix_extended_cases": 7,
+  "cli_cases": 5,
+  "seeded_seeds": [
+    42,
+    1337
+  ],
+  "seeded_repeats": 2,
+  "seeded_requested_tokens": 20,
+  "strict_answer_scores": {
+    "standard": {
+      "correct": 4,
+      "total": 9
+    },
+    "extended": {
+      "correct": 10,
+      "total": 18
+    }
+  },
+  "absolute_oracle_pass_claimed": false,
+  "release_authorized": false,
+  "records": [
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-seeded-stream/report.json",
+      "source_sha256": "4874c78807426c8683325c09aebf8508a612e836b0ecfea342bd702e4a77feff",
+      "archive": "reports/native-cpu-rowqueue-qualification-seeded.json",
+      "archive_sha256": "4874c78807426c8683325c09aebf8508a612e836b0ecfea342bd702e4a77feff"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-qualification-controller.json",
+      "source_sha256": "3353188fc148e5cce28283d03f687c48318189fc22238fa8e924da4627e2332e",
+      "archive": "reports/native-cpu-rowqueue-qualification-controller.json",
+      "archive_sha256": "3353188fc148e5cce28283d03f687c48318189fc22238fa8e924da4627e2332e"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-qualification.json",
+      "source_sha256": "38fe339f7133410a653b82b06a234d22c45a4762ec85c3ab31cc2efc71ee6651",
+      "archive": "reports/native-cpu-rowqueue-qualification-final.json",
+      "archive_sha256": "38fe339f7133410a653b82b06a234d22c45a4762ec85c3ab31cc2efc71ee6651"
+    },
+    {
+      "archive": "reports/native-cpu-rowqueue-initial-archive.json",
+      "archive_sha256": "1c71c0462c37d0d70d50dcc3adc5ba0c991f835047072d6bfe66ff0c71c13bcd",
+      "role": "prior_stage_inventory"
+    },
+    {
+      "archive": "reports/native-cpu-rowqueue-exact-archive.json",
+      "archive_sha256": "9683c41067dc84eb54e1447540ca55f794ffecac7158f280134a51303a139da0",
+      "role": "prior_stage_inventory"
+    },
+    {
+      "archive": "reports/native-cpu-rowqueue-lifecycle-partial-archive.json",
+      "archive_sha256": "1c0bd68ce80c99ca31ed309e72773e651049af57a234bef281c12aed07c5fee4",
+      "role": "prior_stage_inventory"
+    }
+  ],
+  "limitations": [
+    "Relative qualification preserves baseline output, including known absolute63/64 failures; it does not repair them.",
+    "Initial36 is included within100, not additional.",
+    "Independent timing confirmation, tuned-llama comparison and browser release acceptance remain separate.",
+    "Seeded test respects EOS;20 is requested count, not a claim every trajectory reaches20.",
+    "Exact byte snapshots retain original execution paths; weights/arrays/binaries excluded."
+  ]
+}

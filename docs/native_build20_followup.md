@@ -15,9 +15,10 @@ most short-context model wall time:
 
 1. **Fixed projection row queue.** Workers claim 64-row hidden-projection blocks
    and 256-row vocabulary blocks through a per-job cursor. This tests scheduling
-   without changing physical worker counts or per-output arithmetic. Initial correctness checks and a fixed five-context exploratory screen passed
-   their advancement rules. Full qualification and independent confirmation
-   remain required; no block-size tuning or context threshold is selected.
+   without changing physical worker counts or per-output arithmetic. Full relative
+   qualification and a fixed five-context exploratory screen passed their gates.
+   Independent confirmation remains required; no block-size tuning or context
+   threshold is selected.
 2. **Eight-row hidden-projection kernel.** A separate isolated candidate shares
    activation loads across eight rows while retaining each output's arithmetic
    order, original static scheduling and vocabulary kernel. Register pressure and
@@ -49,12 +50,13 @@ rollback artifacts, current documentation and published evidence.
   substantial host activity; all observations are retained. This candidate is
   parked, with no context threshold fitted or promotion authorized.
 - The [projection row queue](native_projection_rowqueue.md) passed its standalone
-  concurrency test, compiled arithmetic inspection and initial 36-array full-logit
-  comparison, plus the full 36-case B2 API matrix. Its three-pair exploratory
+  concurrency test, compiled arithmetic inspection, full 100-array relative
+  comparison, B2 API36, prefix28, suffix35+7, CLI5, conversation trajectories and
+  seeded streams. Strict answer scores remain4/9 and10/18. Its three-pair exploratory
   screen met the fixed advancement rule: geometric mean decode ratio 1.086236,
   with all median request ratios at least 0.95. This is promising exploratory
   evidence, not an established speedup: unfavorable contexts/pairs are retained,
-  and full qualification plus independent confirmation are still required.
+  and independent confirmation remains required.
   The [eight-row hidden-projection alternative](native_projection_dot8.md) passed
   compiled inspection, an extracted-helper fixture and an initial 16-array check
   on one 85-token prompt. It remains queued, without full qualification or timing.

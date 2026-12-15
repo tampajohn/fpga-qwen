@@ -26,12 +26,17 @@ conversion, FMA and reduction sequences found equivalence after consistent regis
 renaming. This excludes zero-width fallback reductions and does not prove complete
 address/control-flow equivalence or runtime performance.
 
-The initial fresh build20 comparison passed **36 complete vocabulary-logit arrays**
-across 85/452/1024/2048/3968 prompt tokens. The full B2 API acceptance matrix also
-passed: 36 prefix/commit cases across 1/12/64 workers. These are exploratory
-prerequisites, not the full historical 100-array
-release gate, conversation-quality, seeded sampling, prefix/suffix or browser
-acceptance. Known absolute numerical failures at 63/64 tokens remain unresolved.
+Full relative qualification passed: **100 complete vocabulary-logit arrays**,
+the 36-case B2 API matrix across 1/12/64 workers, 28 prefix cases, suffix35+7 with
+cancellation/restart, five suffix CLI cases, and seeded full-stream comparisons
+with seeds42/1337 and two repeats. The initial36 arrays at
+85/452/1024/2048/3968 are a reused subset of100, not an additional36. Seeded
+requests allow up to20 outputs and respect EOS.
+
+Both conversation suites preserved build20 trajectories. Strict answer scores
+remain **4/9 and10/18**, not universally correct answers. Known absolute numerical
+failures at63/64 tokens remain unresolved. This qualification does not establish
+performance, independent absolute accuracy or browser release acceptance.
 
 The preregistered screen uses three alternating pairs, baseline first, with one
 warmup per visit: 32 outputs at 85/452 tokens and 128 outputs at 1024/2048/3968.
@@ -41,11 +46,18 @@ ratio at least 0.95. No block-size sweep, context threshold, outlier removal or
 automatic release is allowed. A favorable screen still requires full qualification
 and fresh independent confirmation.
 
-The [archive inventory](../reports/native-cpu-rowqueue-initial-archive.json) binds
+The [initial archive inventory](../reports/native-cpu-rowqueue-initial-archive.json) binds
 the source, build, stress observation, assembly review, controllers, fresh captures
 and API results. Raw arrays and weights remain local; their paths and hashes are
 retained in the reports. Snapshots preserve original execution paths and are not
 relocated runnable controllers.
+
+The [full qualification archive](../reports/native-cpu-rowqueue-qualification-archive.json)
+binds the final lifecycle, seeded and qualification reports to the initial,
+exact-matrix and completed lifecycle-stage inventories. The
+[confirmation design](../tools/experiments/native-projection-rowqueue/rowqueue_confirmation_design_v1.md)
+specifies twenty fresh paired rounds per standard/extended suite, separate from
+the exploratory observations. Confirmation has not yet established a result.
 
 Build20 remains the selected release; this candidate is not deployed.
 
@@ -76,7 +88,7 @@ activity do not support confidence, equivalence or general performance claims.
 The [controller report](../reports/native-cpu-rowqueue-discovery-controller.json)
 and [discovery archive](../reports/native-cpu-rowqueue-discovery-archive.json) bind
 the frozen source and full raw reports without modifying their contents. The next
-step is full functional qualification followed, if it passes, by an independent
-confirmation. No exploratory samples will be pooled into that confirmation; no
+step is independent confirmation after completed functional qualification.
+No exploratory samples will be pooled into that confirmation; no
 block-size or context-threshold tuning follows from these results. Build20 remains
 the selected release; the row queue is not deployed.

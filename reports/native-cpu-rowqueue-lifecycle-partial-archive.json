@@ -1,0 +1,122 @@
+{
+  "completed": true,
+  "full_lifecycle_qualification": false,
+  "seeded_pending": true,
+  "performance_claim_eligible": false,
+  "release_authorized": false,
+  "records": [
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-prefix-check/report.json",
+      "source_sha256": "463121ba4ed6239c5334b674313145fcf5033fee6a85d3907e4091b436155cf9",
+      "archive": "reports/native-cpu-rowqueue-qualification-prefix.json",
+      "archive_sha256": "463121ba4ed6239c5334b674313145fcf5033fee6a85d3907e4091b436155cf9"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-suffix-trajectories.json",
+      "source_sha256": "f477ed2d0ac15c56b1f3370ba95a8a7e766d0cb43802464897b83c47f14249f4",
+      "archive": "reports/native-cpu-rowqueue-qualification-suffix.json",
+      "archive_sha256": "f477ed2d0ac15c56b1f3370ba95a8a7e766d0cb43802464897b83c47f14249f4"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-suffix-cli/report.json",
+      "source_sha256": "cf8cb2ac20c4ca7c213e5f602c7bfe0144401e681a4c7653c4f79c16fd602d94",
+      "archive": "reports/native-cpu-rowqueue-qualification-cli.json",
+      "archive_sha256": "cf8cb2ac20c4ca7c213e5f602c7bfe0144401e681a4c7653c4f79c16fd602d94"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-quality.json",
+      "source_sha256": "2e5158a7a91255ce75b3d94e216b41fba0679e368e5fbabe2cb319cd80d27c50",
+      "archive": "reports/native-cpu-rowqueue-qualification-quality.json",
+      "archive_sha256": "2e5158a7a91255ce75b3d94e216b41fba0679e368e5fbabe2cb319cd80d27c50"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-extended-quality.json",
+      "source_sha256": "78c2a4ef0ae51707ca47fc15b7be0a383953edfa1bd55ca0658a893e67cab09a",
+      "archive": "reports/native-cpu-rowqueue-qualification-extended.json",
+      "archive_sha256": "78c2a4ef0ae51707ca47fc15b7be0a383953edfa1bd55ca0658a893e67cab09a"
+    },
+    {
+      "source": "build/native-cpu/rowqueue_confirmation_design_v1.md",
+      "source_sha256": "474f4e135856817c8d68c48dd7a973b3582d51ad13baa2f093eb6b8499c0559b",
+      "archive": "tools/experiments/native-projection-rowqueue/rowqueue_confirmation_design_v1.md",
+      "archive_sha256": "474f4e135856817c8d68c48dd7a973b3582d51ad13baa2f093eb6b8499c0559b"
+    },
+    {
+      "source": "build/native-cpu/run_projection_rowqueue_confirmation_v1.py",
+      "source_sha256": "a643f2ca028ef1231886079ff6b7e61e22b2d7ce3df32c59c21a37888830c501",
+      "archive": "tools/experiments/native-projection-rowqueue/run_projection_rowqueue_confirmation_v1.py",
+      "archive_sha256": "a643f2ca028ef1231886079ff6b7e61e22b2d7ce3df32c59c21a37888830c501"
+    },
+    {
+      "source": "build/native-cpu/analyze_projection_rowqueue_confirmation_v1.py",
+      "source_sha256": "3b50d450052d60a722350d18b5b25f7bcc4427b71cdcac0654876e66d767281b",
+      "archive": "tools/experiments/native-projection-rowqueue/analyze_projection_rowqueue_confirmation_v1.py",
+      "archive_sha256": "3b50d450052d60a722350d18b5b25f7bcc4427b71cdcac0654876e66d767281b"
+    },
+    {
+      "source": "tools/check_native_cpu_prefix.py",
+      "source_sha256": "485c4e7a448a122a017e7568c5dc871eddb877325e98aa504ed1eb6fd63e1e50",
+      "archive": "tools/experiments/native-projection-rowqueue/validation-helpers/check_native_cpu_prefix.py",
+      "archive_sha256": "485c4e7a448a122a017e7568c5dc871eddb877325e98aa504ed1eb6fd63e1e50"
+    },
+    {
+      "source": "tools/check_native_suffix.py",
+      "source_sha256": "0b701b30e77ee646c9ed1cbc6fd828384bccc4dca2afd080d9a7061648dd473d",
+      "archive": "tools/experiments/native-projection-rowqueue/validation-helpers/check_native_suffix.py",
+      "archive_sha256": "0b701b30e77ee646c9ed1cbc6fd828384bccc4dca2afd080d9a7061648dd473d"
+    },
+    {
+      "source": "tools/check_native_suffix_cli.py",
+      "source_sha256": "9d8cfc781a5523e865bc476b7ab6708c64c2c5f95467283ba4cb2edf80489b2a",
+      "archive": "tools/experiments/native-projection-rowqueue/validation-helpers/check_native_suffix_cli.py",
+      "archive_sha256": "9d8cfc781a5523e865bc476b7ab6708c64c2c5f95467283ba4cb2edf80489b2a"
+    },
+    {
+      "source": "tools/benchmark_native_cpu.py",
+      "source_sha256": "c8dae800fe3d5ab1ba01f9d4021f44d95377d913cc7ad5487313b7a58dd6c705",
+      "archive": "tools/experiments/native-projection-rowqueue/validation-helpers/benchmark_native_cpu.py",
+      "archive_sha256": "c8dae800fe3d5ab1ba01f9d4021f44d95377d913cc7ad5487313b7a58dd6c705"
+    },
+    {
+      "source": "tools/benchmark_matched.py",
+      "source_sha256": "88627ed3b10440864d451d1d81bb72b08b62558737fe7bd968a4fb093f821fc6",
+      "archive": "tools/experiments/native-projection-rowqueue/validation-helpers/benchmark_matched.py",
+      "archive_sha256": "88627ed3b10440864d451d1d81bb72b08b62558737fe7bd968a4fb093f821fc6"
+    },
+    {
+      "source": "tools/check_native_phase0_quality.py",
+      "source_sha256": "019649bf7db8c51cf3c420d3042c0f2918f83bf440b9e16b9c976e094b9d6e12",
+      "archive": "tools/experiments/native-projection-rowqueue/validation-helpers/check_native_phase0_quality.py",
+      "archive_sha256": "019649bf7db8c51cf3c420d3042c0f2918f83bf440b9e16b9c976e094b9d6e12"
+    },
+    {
+      "source": "tools/conversation_eval.py",
+      "source_sha256": "ec227a96c449eedc32b38a8024b7d9747b30db25af66fd06f3364989eb61d8eb",
+      "archive": "tools/experiments/native-projection-rowqueue/validation-helpers/conversation_eval.py",
+      "archive_sha256": "ec227a96c449eedc32b38a8024b7d9747b30db25af66fd06f3364989eb61d8eb"
+    },
+    {
+      "source": "tools/chat_protocol.py",
+      "source_sha256": "626321aa06c9f050887912be39917a20013f33edae2f93f1bd2112955439652e",
+      "archive": "tools/experiments/native-projection-rowqueue/validation-helpers/chat_protocol.py",
+      "archive_sha256": "626321aa06c9f050887912be39917a20013f33edae2f93f1bd2112955439652e"
+    },
+    {
+      "source": "tools/suffix.py",
+      "source_sha256": "06bd949ad8f1c4b96fa641b1bbde8a0e706519f26d4267e7e4e3342999a12ab7",
+      "archive": "tools/experiments/native-projection-rowqueue/validation-helpers/suffix.py",
+      "archive_sha256": "06bd949ad8f1c4b96fa641b1bbde8a0e706519f26d4267e7e4e3342999a12ab7"
+    },
+    {
+      "source": "tools/experiment.py",
+      "source_sha256": "d3c38e5def2ad18945bc0c97a95bda7db3958d8327b5d5be1042b3da1717b713",
+      "archive": "tools/experiments/native-projection-rowqueue/validation-helpers/experiment.py",
+      "archive_sha256": "d3c38e5def2ad18945bc0c97a95bda7db3958d8327b5d5be1042b3da1717b713"
+    }
+  ],
+  "limitations": [
+    "Only completed prefix/suffix/CLI/quality reports archived; seeded and final qualification are pending.",
+    "Confirmation scripts are frozen source snapshots, not executed confirmation evidence.",
+    "Accuracy is4/9 and10/18, separate from exact trajectory pass."
+  ]
+}
