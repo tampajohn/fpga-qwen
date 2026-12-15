@@ -1,0 +1,32 @@
+{
+  "prepared_only": true,
+  "executed_by_preparer": false,
+  "baseline": "build20",
+  "candidate": "streaming-dot4-hidden-v1",
+  "baseline_sources": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/engine/core.cpp": "e9e07fad8f5f5930eb8fb05f4cfa9eb736a544ae44685660747c25f918fcd884",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/engine/core.hpp": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/engine/main.cpp": "4d9b8ef4bba56188e2fd456ac2fa15f520209c5e958e7b19c16f7dedb04f9e47"
+  },
+  "candidate_sources": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/core.cpp": "4980e0fa50dc4fe9600d3c0711d80c534f019b930d8bd27cfb65dee3b13d1e9f",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/core.hpp": "c00fcc4a5e3371b30bf56216d0e64506dab33b4e082ff615bc210802a567011e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/main.cpp": "c7838a8c90fe8088ec40303c40d9522fd481ab8bb29a27fcffe2253ba24f7f90"
+  },
+  "preparation_documents": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/design.md": "419b533e03c718cce049f80fe4f537d2a36eddc530ddb7b9f58c1ac9ab634a3d",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/candidate.patch": "4d978c5cfabb1665fcc3836454b33cb8dbc4db7f39a0be0f8ce548a74869a2c5"
+  },
+  "scope": "Independent build20 ordinary B1 hidden projection candidate. Fixed four-row SME streaming kernel with exact FP16 auxiliary packing, original per-output low/high FP32 FMA order and pairwise reduction. Static Pool ownership and canonical fallback; no composition with other candidates.",
+  "unchanged": "Canonical FP16 weights, FP32 batched cache, B2 verification, vocabulary head, residual passes, Pool scheduling, sampling and compiler flags. B1 prefill tails also take candidate path.",
+  "expected_packed_payload_bytes": 880803840,
+  "hardware_specific_qualification": "This machine must report streaming_hidden_enabled true, streaming_hidden_cache_bytes 880803840 and finite positive streaming_hidden_startup_seconds. Eligibility does not prove each worker range streamed.",
+  "known_gaps": [
+    "Inherited build20 absolute NumPy oracle failures at actual63/64 remain unresolved; exact baseline equivalence is not an absolute oracle pass.",
+    "This preparation manifest supplies no model correctness, quality, performance or deployment evidence. Root build and standalone execution evidence are separate artifacts; no execution is attributed to this preparing agent.",
+    "Wrong-vector-length fallback requires source/compiled review and remains distinct from executable disabled/no-pack coverage."
+  ],
+  "performance_claim": false,
+  "absolute_oracle_pass_claimed": false,
+  "release_authorized": false
+}

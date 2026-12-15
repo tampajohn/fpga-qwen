@@ -1,0 +1,72 @@
+{
+  "completed": true,
+  "scope": "Source snapshot only; no running result reports copied and no qualification pass asserted.",
+  "records": [
+    {
+      "source": "build/native-cpu/streaming-dot4-hidden-v1-source/experiment.json",
+      "archive": "tools/experiments/native-streaming-dot4-hidden/source/experiment.json",
+      "sha256": "ec479b003eebacaf1a362b8c9587d9816af7bcfeac97984810a2c85109df9f3c",
+      "bytes": 2926
+    },
+    {
+      "source": "build/native-cpu/run_streaming_dot4_hidden_validation_v1.py",
+      "archive": "tools/experiments/native-streaming-dot4-hidden/run_streaming_dot4_hidden_validation_v1.py",
+      "sha256": "388b49c81ef018913c6b4f14d0c405885ca9afce428cc1cf9b08cebfd8353699",
+      "bytes": 6740
+    },
+    {
+      "source": "build/native-cpu/check_streaming_dot4_hidden_metadata_v1.py",
+      "archive": "tools/experiments/native-streaming-dot4-hidden/check_streaming_dot4_hidden_metadata_v1.py",
+      "sha256": "19c717964ddb82674d574f1e1cb8ca610e023ef2cba6b2cdd3dda2041427f1de",
+      "bytes": 2750
+    },
+    {
+      "source": "build/native-cpu/run-streaming-dot4-hidden-v1-exact-gates.sh",
+      "archive": "tools/experiments/native-streaming-dot4-hidden/run-streaming-dot4-hidden-v1-exact-gates.sh",
+      "sha256": "55561db36ab7a6deb2aa50338338e64dab94adf1580f55ca30bc708f5282ece3",
+      "bytes": 6565
+    },
+    {
+      "source": "build/native-cpu/run-streaming-dot4-hidden-v1-newboundary.py",
+      "archive": "tools/experiments/native-streaming-dot4-hidden/run-streaming-dot4-hidden-v1-newboundary.py",
+      "sha256": "e31c5f9fd9185089a42454b11abc13539dd13a0912f852571bd59825d61e11f7",
+      "bytes": 3769
+    },
+    {
+      "source": "build/native-cpu/run-streaming-dot4-hidden-v1-step-edges.py",
+      "archive": "tools/experiments/native-streaming-dot4-hidden/run-streaming-dot4-hidden-v1-step-edges.py",
+      "sha256": "a235fb8a1acde52c322005ead4cf649545e8b6585d9ffdfe6f2518a0013fbfbf",
+      "bytes": 3768
+    },
+    {
+      "source": "build/native-cpu/run-streamingdot4-worker-boundaries-v1.py",
+      "archive": "tools/experiments/native-streaming-dot4-hidden/run-streamingdot4-worker-boundaries-v1.py",
+      "sha256": "89e6bb75e2ea0c91edded788f8b197145ee54e89bdcebf6391005fb382da426a",
+      "bytes": 3780
+    },
+    {
+      "source": "build/native-cpu/compare-streamingdot4-worker-boundaries-v1.py",
+      "archive": "tools/experiments/native-streaming-dot4-hidden/compare-streamingdot4-worker-boundaries-v1.py",
+      "sha256": "403caeb3d6e6a1c6e3e2edf083ed7102008592b7ebfdc4381ee2e2eeeaa1a6f1",
+      "bytes": 4661
+    },
+    {
+      "source": "build/native-cpu/check_streaming_dot4_hidden_qualification_v1.py",
+      "archive": "tools/experiments/native-streaming-dot4-hidden/check_streaming_dot4_hidden_qualification_v1.py",
+      "sha256": "b909c312c49be259e8d13b6b97d7ee099230f8ab7d18a0f69897ecc225e96da4",
+      "bytes": 4144
+    },
+    {
+      "source": "build/native-cpu/run_streaming_dot4_hidden_qualification_v1.py",
+      "archive": "tools/experiments/native-streaming-dot4-hidden/run_streaming_dot4_hidden_qualification_v1.py",
+      "sha256": "c928d0f03daabf5736fb3668e60e6cf6303213ead43980b9130e10281c0238e6",
+      "bytes": 2828
+    },
+    {
+      "source": "build/native-cpu/streaming-dot4-hidden-v1-qualification-adapters.md",
+      "archive": "tools/experiments/native-streaming-dot4-hidden/streaming-dot4-hidden-v1-qualification-adapters.md",
+      "sha256": "d66bbbb2305fb0cf14cf373b9fe72310877bc3877adafcb4c5c1b84dfb0109b8",
+      "bytes": 3772
+    }
+  ]
+}
