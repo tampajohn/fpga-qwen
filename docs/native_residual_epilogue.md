@@ -29,12 +29,26 @@ core/header with a dedicated harness; it is separate from the chat executable.
 The [archive inventory](../reports/native-cpu-residual-epilogue-initial36-api-archive.json)
 binds the completed controller, capture metadata, API results, build manifest,
 and unchanged source/design/test/adapter snapshots. Raw arrays, binaries and
-weights remain local. The full relative gate will contain100 arrays, including
+weights remain local. The full relative gate contains100 arrays, including
 these36 rather than adding them again.
 
-Full model qualification is still pending, including the remaining boundaries,
-prefix/suffix lifecycle, conversation quality and seeded trajectories. No timing
-or release claim is made.
+The subsequent [full relative qualification](../reports/native-cpu-residual-epilogue-qualification.json)
+and [controller](../reports/native-cpu-residual-epilogue-qualification-controller.json)
+completed successfully. The exact gates matched100 arrays: historical56,
+time-boundary12, actual63/64 controls8, and ordinary STEP-edge24. The initial36
+are included in that total. Prefix28, suffix35 plus7 cached cases and
+cancellation/restart, CLI5, quality9 plus18, and six seeded cases with two repeats
+also passed. The [qualification archive](../reports/native-cpu-residual-epilogue-qualification-archive.json)
+preserves the reports, remaining capture metadata and STEP fixtures.
+
+These are finite equivalence and nonregression checks. Both engines retain the
+baseline wrong answers; no answer-quality improvement or universal correctness
+is claimed. The [fixed discovery design](../tools/experiments/native-residual-epilogue/residual_epilogue_discovery_design_v1.md)
+and controller are prepared for three paired rounds at each standard and extended
+workload. Full qualification is a prerequisite. Advancement requires a geometric
+mean of five median decode ratios above1 and every median request ratio at
+least0.95; a favorable screen would permit independent confirmation only.
+No timing result or release claim is made in this qualification record.
 Build 20 remains the serving default. Its existing absolute numerical failures
 at actual contexts 63/64 remain unresolved; relative equality must not be
 reported as passing those absolute tolerances.

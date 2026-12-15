@@ -12,8 +12,18 @@ checks the local SME capability before entering streaming mode. An attempted
 `hw.optional.arm.FEAT_SME_F32F32` query returned an unknown OID; that is not
 evidence that the corresponding instruction capability is absent.
 
-This is a capability check, not a model kernel or benchmark. It does not establish
-FP16-conversion behavior, full numerical equivalence, throughput, or energy use.
+A subsequent isolated four-row semantic probe passed all 63,488 finite FP16
+conversion encodings, two infinities, 2,046 NaN classification checks, 256
+pairwise-reduction cases, and 192 kernel cases. Low/high partial accumulators and
+final outputs matched the original NEON implementation bitwise. FPCR remained
+zero; no NaN payload differences were observed. The
+[semantic observation](../reports/native-cpu-streaming-dot4-semantics.json) and
+[test source](../tools/experiments/native-streaming-simd/dot4-v1/probe.cpp) preserve
+the scope. This adds single-thread arithmetic evidence, not Pool, model, or speed
+evidence. It uses a different packed layout from the separate rowpack experiment.
+
+The original probe is a capability check, not a model kernel or benchmark. Neither
+probe establishes full model equivalence, throughput, or energy use.
 The serving engine remains unchanged. Any wider-vector projection experiment
 still needs an explicit lane-to-output mapping, preserved accumulation/reduction
 order, runtime feature handling, and the existing model acceptance gates.

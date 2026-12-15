@@ -1,0 +1,58 @@
+{
+  "completed": true,
+  "passed": true,
+  "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-build/qwen_cpu",
+  "binary_sha256": "d4be61e543c4a9b30d4a65817149116875fbda105a78b9c930812759303acf12",
+  "candidate_manifest_sha256": "3e69ec883e3dccbd5ccea1bd54391ca533884aa3de3fdc78fbc192b7c70d0175",
+  "baseline_binary_sha256": "d5ec2765f58e9e7406116319b5d8b181432e914dbfa3ff0a5c0a8fadfdc3371e",
+  "baseline_manifest_sha256": "d6329dc58d1e1a02b49189384db1fedbb64a3622082bf91ae8a9505a393e5bca",
+  "full": true,
+  "reports": {
+    "exact-gate": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-exact-gate.json",
+      "sha256": "0d45864aa119512aaf631fcfa3184a2f58e419f99c95d52ad86d8488f13d3791"
+    },
+    "timeboundary-exact-gate": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-timeboundary-exact-gate.json",
+      "sha256": "fbb66671618b81e3a6a6ce3a8dd9ccfce24424264816bf46a28cd599098afe71"
+    },
+    "newboundary-relative-exact-gate": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-newboundary-relative-exact-gate.json",
+      "sha256": "bd8b55cb85082a302bb4da94daf02bb0ab642ca038c94d3290fe51ffc7c2394e"
+    },
+    "step-edge-exact-gate": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-step-edge-exact-gate.json",
+      "sha256": "0fd2b6bd324ae468f73831abd655bef2f59d578d8a825834bd0e84c2d0a09f02"
+    },
+    "api": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-verify-api/report.json",
+      "sha256": "a3df56c0233860d1401dd9e9e9f126784aef0d4428d4b3c7aeb33c94c1eed952"
+    },
+    "prefix": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-prefix-check/report.json",
+      "sha256": "6efbb45a8c973f24d008af067b61880fed629fd708c1723e6a5e077556d77333"
+    },
+    "suffix": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-suffix-trajectories.json",
+      "sha256": "2a17ae85d4c4aa81346c05029ed9a8eaf22c65d8e84fa9e532646079a1e4d670"
+    },
+    "cli": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-suffix-cli/report.json",
+      "sha256": "86a404faeeea868e1cd326a944956c840b09feed8c109cbea01a1755d1f82fe3"
+    },
+    "quality": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-quality.json",
+      "sha256": "e866e13ba2f7e59cecab51667db2d1288d483f3cd109246a8362d59b8decbf2a"
+    },
+    "extended": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-extended-quality.json",
+      "sha256": "39de41ab05c4849842f8931771fe31c6eb99aff3c5ca902f6334c273d31c0c47"
+    },
+    "seeded": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-seeded-stream/report.json",
+      "sha256": "77269a733296efdd3651110a374bb1ed9a1551df9c3ae7a16e665c215cb54824"
+    }
+  },
+  "absolute_oracle_pass_claimed": false,
+  "release_authorized": false
+}

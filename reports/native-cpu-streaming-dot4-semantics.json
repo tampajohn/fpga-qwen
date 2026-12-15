@@ -1,0 +1,35 @@
+{
+  "completed": true,
+  "passed": true,
+  "scope": "Standalone single-thread semantics only; no Pool/model/performance evidence",
+  "observed_result": {
+    "streaming_f32_lanes": 16,
+    "fpcr": 0,
+    "finite_conversions": 63488,
+    "infinity_conversions": 2,
+    "nan_classifications": 2046,
+    "nan_payload_differences": 0,
+    "reduction_cases": 256,
+    "kernel_cases": 192
+  },
+  "compile_exit_code": 0,
+  "run_exit_code": 0,
+  "compile_flags": [
+    "-std=c++20",
+    "-O3",
+    "-mcpu=native",
+    "-flto=thin",
+    "-ffp-contract=fast",
+    "-fno-math-errno"
+  ],
+  "provenance": "Retrospective root-observed guarded compile/run; hashes after execution",
+  "artifact_sha256": {
+    "tools/experiments/native-streaming-simd/dot4-v1/baseline_dot4.inc": "007ca08b647fa5c35d29f4d6cad6ecebf9480ffbe1121e9e954060470112f642",
+    "tools/experiments/native-streaming-simd/dot4-v1/probe.cpp": "2fc583638b8131043c0a18875fd0c469a06d7316d5f2ebb03c468780e5dd15ff",
+    "tools/experiments/native-streaming-simd/dot4-v1/README.md": "37fa64115be2976f2347db411f8d63209ca7160412cea730f6df1303d9a0859d",
+    "tools/experiments/native-streaming-simd/dot4-v1/design.md": "d4f59f250e9f58a27c090b3ddd8fa7c2cf813fe0eab9b45f0059774d595c0b13",
+    "build/native-cpu/streaming-dot4-v1-probe": "1a3e9d97909379b414cce17b63617c09e5ee21236fdf3fa2ccef55ce3d5ff824",
+    "build/native-cpu/streaming-dot4-v1-probe.asm": "77bea76b2534ece50aa4ac340098a7473a8271a1c437c92849882e76f7678a32"
+  },
+  "release_authorized": false
+}

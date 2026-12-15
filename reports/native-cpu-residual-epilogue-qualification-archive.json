@@ -1,0 +1,460 @@
+{
+  "completed": true,
+  "full_relative_qualification_passed": true,
+  "release_authorized": false,
+  "performance_claim": false,
+  "absolute_oracle_pass_claimed": false,
+  "records": [
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-qualification.json",
+      "archive": "reports/native-cpu-residual-epilogue-qualification.json",
+      "sha256": "bffaee3482f8c274868e75bd5cdfda2267234b1ea5a0ddfeaf8e91e5129424d8",
+      "bytes": 3233
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-qualification-controller.json",
+      "archive": "reports/native-cpu-residual-epilogue-qualification-controller.json",
+      "sha256": "e589e752659e12802f286e96eb0bcaf2cd84902519a6134e074d33d2be6d168b",
+      "bytes": 5383
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-exact-gate.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-gate.json",
+      "sha256": "0d45864aa119512aaf631fcfa3184a2f58e419f99c95d52ad86d8488f13d3791",
+      "bytes": 58946
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-timeboundary-exact-gate.json",
+      "archive": "reports/native-cpu-residual-epilogue-timeboundary-exact-gate.json",
+      "sha256": "fbb66671618b81e3a6a6ce3a8dd9ccfce24424264816bf46a28cd599098afe71",
+      "bytes": 16025
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-newboundary-relative-exact-gate.json",
+      "archive": "reports/native-cpu-residual-epilogue-newboundary-relative-exact-gate.json",
+      "sha256": "bd8b55cb85082a302bb4da94daf02bb0ab642ca038c94d3290fe51ffc7c2394e",
+      "bytes": 10040
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-exact-gate.json",
+      "archive": "reports/native-cpu-residual-epilogue-step-edge-exact-gate.json",
+      "sha256": "0fd2b6bd324ae468f73831abd655bef2f59d578d8a825834bd0e84c2d0a09f02",
+      "bytes": 30622
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-verify-api/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-qualification-api.json",
+      "sha256": "a3df56c0233860d1401dd9e9e9f126784aef0d4428d4b3c7aeb33c94c1eed952",
+      "bytes": 8155
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-prefix-check/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-qualification-prefix.json",
+      "sha256": "6efbb45a8c973f24d008af067b61880fed629fd708c1723e6a5e077556d77333",
+      "bytes": 282087
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-suffix-trajectories.json",
+      "archive": "reports/native-cpu-residual-epilogue-qualification-suffix.json",
+      "sha256": "2a17ae85d4c4aa81346c05029ed9a8eaf22c65d8e84fa9e532646079a1e4d670",
+      "bytes": 429739
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-suffix-cli/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-qualification-cli.json",
+      "sha256": "86a404faeeea868e1cd326a944956c840b09feed8c109cbea01a1755d1f82fe3",
+      "bytes": 4228
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-quality.json",
+      "archive": "reports/native-cpu-residual-epilogue-qualification-quality.json",
+      "sha256": "e866e13ba2f7e59cecab51667db2d1288d483f3cd109246a8362d59b8decbf2a",
+      "bytes": 43424
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-extended-quality.json",
+      "archive": "reports/native-cpu-residual-epilogue-qualification-extended.json",
+      "sha256": "39de41ab05c4849842f8931771fe31c6eb99aff3c5ca902f6334c273d31c0c47",
+      "bytes": 107542
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-seeded-stream/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-qualification-seeded.json",
+      "sha256": "77269a733296efdd3651110a374bb1ed9a1551df9c3ae7a16e665c215cb54824",
+      "bytes": 405098
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-tiny-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/kv-head-major-time32-tiny-logits.json",
+      "sha256": "f4002583840b4ea5f0b5b421ffcc5cad18e03ea63b1711d45fb7619dea41d556",
+      "bytes": 130698
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-tiny-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-tiny-logits.json",
+      "sha256": "7dddf5ac149ef944cc95706e390d981ad04ad89a6380f78b80426d0b42b9e27b",
+      "bytes": 130803
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-short-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/kv-head-major-time32-short-logits.json",
+      "sha256": "72b6b57e39a6995c41c78d4c16d83f66cacbedb75cdbc862457b42a692dd1b0f",
+      "bytes": 135279
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-initial-85-candidate-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-initial-85-candidate-logits.json",
+      "sha256": "fba4399810fefd48fd98fe52a92c17e00eb104d84203d615e9d812c6ff0d9e2d",
+      "bytes": 135678
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-long-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/kv-head-major-time32-long-logits.json",
+      "sha256": "b48c7eaf750d73165738c8e85ca3e620c85c20afe001935ee066d329bda8e05c",
+      "bytes": 135193
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-initial-452-candidate-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-initial-452-candidate-logits.json",
+      "sha256": "84bcbaefc34e9d353b147cef5a72836b43049747932437acaafb4eca8cd8667a",
+      "bytes": 135468
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-boundary511-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/kv-head-major-time32-boundary511-logits.json",
+      "sha256": "ef1ea602d813b9324d5993be5faa8854df0454630934248306b9455be3160cf0",
+      "bytes": 133929
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-boundary511-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-boundary511-logits.json",
+      "sha256": "d57129790a460a5c34120ec20d42f2d13241522709e533739b89404d7e59918f",
+      "bytes": 134022
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-boundary512-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/kv-head-major-time32-boundary512-logits.json",
+      "sha256": "723452ef27c11dfb46e46b3b7c9b430d59fb9f73e167e9ec084c32ddbad95cbe",
+      "bytes": 133938
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-boundary512-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-boundary512-logits.json",
+      "sha256": "31b6a85f2dabf3279b0b59f8b4daa55d24646547e8cc40e07dc17254820e2b5b",
+      "bytes": 134031
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-boundary513-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/kv-head-major-time32-boundary513-logits.json",
+      "sha256": "f96c65dcab7bb2290319a446a65dfe63e5dbcc5c4e933b860a28c3969abd8cd1",
+      "bytes": 133947
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-boundary513-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-boundary513-logits.json",
+      "sha256": "ed13fd2cb7ee73c8b88257eed3bd151ae6cdaab2d154bdf135c85e3403e7b2cd",
+      "bytes": 134040
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-context1024-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/kv-head-major-time32-context1024-logits.json",
+      "sha256": "f8faa01b3a1e2d811c37ae14a37f0b9c037380fa54ced2f024e65dedd0d32f95",
+      "bytes": 138253
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-initial-1024-candidate-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-initial-1024-candidate-logits.json",
+      "sha256": "37f44e6c4ce6921d0c4bf30129a6b0afc8ee1b7b1b9fcffbb921cb7dfad04bed",
+      "bytes": 138412
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-context2048-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/kv-head-major-time32-context2048-logits.json",
+      "sha256": "2d024b32c1435dc94567915f99d89211a0d33f38cb8e5c3b075db2367d6cb972",
+      "bytes": 147469
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-initial-2048-candidate-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-initial-2048-candidate-logits.json",
+      "sha256": "dbc8b38ac54e5fdc2b2c50a9e6d17e5dd05ee7b8e20363c94741b572ae20977a",
+      "bytes": 147628
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-context3968-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/kv-head-major-time32-context3968-logits.json",
+      "sha256": "d968c92cdd40da5f01cb4b7514da8119cee76fed474d4a8c8ea832a3f667b534",
+      "bytes": 164749
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-initial-3968-candidate-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-initial-3968-candidate-logits.json",
+      "sha256": "62afe16b8fcf1fa52c62c8552f6af10d616de08406ba6e316fea2074ef100851",
+      "bytes": 164908
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-timeboundary-candidate-31/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/kv-head-major-time32-timeboundary-candidate-31.json",
+      "sha256": "f4494d1b6b114eefd8ae826a663621f53ed9b3867628ea57dd828acc849a35e4",
+      "bytes": 128262
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-timeboundary-candidate-31/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-timeboundary-candidate-31.json",
+      "sha256": "2a2f3241fba6a7eca472d39ef69477887ff4dd6665fdc3f2e5f699f2d59b2184",
+      "bytes": 128397
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-timeboundary-candidate-32/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/kv-head-major-time32-timeboundary-candidate-32.json",
+      "sha256": "3678bf783ff87ad5fb1a7fe0f27db6584f95929cbaa50924983245f8ccd73003",
+      "bytes": 128270
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-timeboundary-candidate-32/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-timeboundary-candidate-32.json",
+      "sha256": "e293c7fdf689a0b3f6359348184ad6a91987b4cd06e33fdc2442be3b4cd76e3d",
+      "bytes": 128405
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-timeboundary-candidate-33/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/kv-head-major-time32-timeboundary-candidate-33.json",
+      "sha256": "d866f0633050caf714ef88b4ea84fbf274399dd4c378033f3ba1d0374dfa19da",
+      "bytes": 128281
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-timeboundary-candidate-33/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-timeboundary-candidate-33.json",
+      "sha256": "86219448957f5b2ad9d69461c4aeab68502e86a2aede7ffde89d3d52f9910b67",
+      "bytes": 128416
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-timeboundary-candidate-63/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/kv-head-major-time32-timeboundary-candidate-63.json",
+      "sha256": "abd5e1efd0bec5d62f475e6e8ad37c40e2bf96559ddfca2dd1d438bca963fc84",
+      "bytes": 128566
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-timeboundary-candidate-63/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-timeboundary-candidate-63.json",
+      "sha256": "524e95dd450a0f43c33155f1c2306c784281a5171ad7ba8af9cd5ac72af646d1",
+      "bytes": 128701
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-timeboundary-candidate-64/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/kv-head-major-time32-timeboundary-candidate-64.json",
+      "sha256": "5bc77fd9a964eb69d416a3cc70c0288fa9167cea5480a3c40e56896db34fb7ba",
+      "bytes": 128573
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-timeboundary-candidate-64/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-timeboundary-candidate-64.json",
+      "sha256": "6a5fd523d3aa931103a3e93c35ebc306ff5eb7bc81376de87932acf3716c3cf9",
+      "bytes": 128708
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-timeboundary-candidate-65/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/kv-head-major-time32-timeboundary-candidate-65.json",
+      "sha256": "ae489de6c3a13dec7b16443933def41c88014dd18dabef1fe70dc778e364adf5",
+      "bytes": 128582
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-timeboundary-candidate-65/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-timeboundary-candidate-65.json",
+      "sha256": "9bbe4794ecc23e1b4b4af82604c8df520304b499d1d753f0d693ffc06878532b",
+      "bytes": 128717
+    },
+    {
+      "source": "build/native-cpu/build19-newboundary63-control/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/build19-newboundary63-control.json",
+      "sha256": "80a0fb7835b94c3c53098bcee96b91d96e6a2fe83e913baa0b70d7c470fe9a0b",
+      "bytes": 129516
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-newboundary63-relative-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-newboundary63-relative-logits.json",
+      "sha256": "e5e6da28ed718f798d8c9f16fb64eae3ce62545529764cbbf2a46d168638803b",
+      "bytes": 129703
+    },
+    {
+      "source": "build/native-cpu/build19-original-prefix-control-boundary64/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/build19-original-prefix-control-boundary64.json",
+      "sha256": "f5db0ae22965e834cae3a61d38a881f2d04d254786527994ab39ebd04f52f55f",
+      "bytes": 129555
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-newboundary64-relative-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-newboundary64-relative-logits.json",
+      "sha256": "c796604f5591f5776f7acfbf8813635f597dcebc1eed285f3d313a58a76864af",
+      "bytes": 129710
+    },
+    {
+      "source": "build/native-cpu/active8-v2-step-edge-30-reference-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/active8-v2-step-edge-30-reference-logits.json",
+      "sha256": "184132c6d7db76a9b68e90fc764069b614d802a40e29f11db2da4d4d3cae423f",
+      "bytes": 129203
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-30-candidate-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-step-edge-30-candidate-logits.json",
+      "sha256": "ad5aab3b95c8ae10771c6d800c16bce0bc39237694892b368779e956fc751cb7",
+      "bytes": 129392
+    },
+    {
+      "source": "build/native-cpu/active8-v2-step-edge-31-reference-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/active8-v2-step-edge-31-reference-logits.json",
+      "sha256": "1a062b9cc15363bec28397fe46bfd963c5741f501532b42c0803f5ee0f99aa5a",
+      "bytes": 129213
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-31-candidate-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-step-edge-31-candidate-logits.json",
+      "sha256": "65e4387ab7785f30a526c3914474b0bdd7caeddc4e88160cd3ee004fa76b56bd",
+      "bytes": 129402
+    },
+    {
+      "source": "build/native-cpu/active8-v2-step-edge-32-reference-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/active8-v2-step-edge-32-reference-logits.json",
+      "sha256": "af347f38a0a8fcda0a15c2f55e45458430e27587c536d490dc824d6392121d6f",
+      "bytes": 129220
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-32-candidate-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-step-edge-32-candidate-logits.json",
+      "sha256": "8fbb2cbe0a5ce7b17d38dd8a4a95461c2aa2a94d5af59ad5480026406216e1f1",
+      "bytes": 129409
+    },
+    {
+      "source": "build/native-cpu/active8-v2-step-edge-62-reference-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/active8-v2-step-edge-62-reference-logits.json",
+      "sha256": "ae88d27a866449206999e5db08dbc824c52e2f0738fbcd97292e69ffd7ff440d",
+      "bytes": 129517
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-62-candidate-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-step-edge-62-candidate-logits.json",
+      "sha256": "c40bfd98650a45319e05106294fb291696c4ec6d9768519c54e6f0251e3dec1b",
+      "bytes": 129706
+    },
+    {
+      "source": "build/native-cpu/active8-v2-step-edge-63-reference-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/active8-v2-step-edge-63-reference-logits.json",
+      "sha256": "8a76cc0400ccba36d87c8e58be48af1204d5fd88e6932fb45e158c81597fa803",
+      "bytes": 129512
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-63-candidate-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-step-edge-63-candidate-logits.json",
+      "sha256": "6c5406c3807ae6254b930a3b7e7ad0587e64801c8f2e93b7a30124932fc4387b",
+      "bytes": 129701
+    },
+    {
+      "source": "build/native-cpu/active8-v2-step-edge-64-reference-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/active8-v2-step-edge-64-reference-logits.json",
+      "sha256": "476a37a8334b82a47239588eb9afe960d236a5dab5b02f502535c012f5da0508",
+      "bytes": 129519
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-64-candidate-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-exact-captures/residual-epilogue-b1-v1-step-edge-64-candidate-logits.json",
+      "sha256": "54b75a6fc6f43ff70e99a7a560b51c28e6457c01b4344d8a2238b46d9a7961cf",
+      "bytes": 129708
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-fixtures/prompt-30.json",
+      "archive": "tools/experiments/native-residual-epilogue/step-edge-fixtures/prompt-30.json",
+      "sha256": "88fe822c42bd18e4622900e18f8d0e76468a3cd7a4e6507a721e85b3552d5e79",
+      "bytes": 165
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-fixtures/continuation-31.json",
+      "archive": "tools/experiments/native-residual-epilogue/step-edge-fixtures/continuation-31.json",
+      "sha256": "a721793abc627accebd556e04e69ce954e203480e2474e6af1a00b27d51eb07f",
+      "bytes": 7
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-fixtures/continuation-30.json",
+      "archive": "tools/experiments/native-residual-epilogue/step-edge-fixtures/continuation-30.json",
+      "sha256": "5dab34484ee6d808af06415be56274d705c81a00ec556b45bbd33ccb4db835d5",
+      "bytes": 7
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-fixtures/prompt-31.json",
+      "archive": "tools/experiments/native-residual-epilogue/step-edge-fixtures/prompt-31.json",
+      "sha256": "2238ac10aa872daec1a1dc10e50d55dd1bf2a2fb71af6285bcb43b23585211e7",
+      "bytes": 171
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-fixtures/continuation-64.json",
+      "archive": "tools/experiments/native-residual-epilogue/step-edge-fixtures/continuation-64.json",
+      "sha256": "e4cb23ed278a6c2b5b07f5a74299f2aea666176c7de6be28234390ff9973fc41",
+      "bytes": 6
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-fixtures/prompt-32.json",
+      "archive": "tools/experiments/native-residual-epilogue/step-edge-fixtures/prompt-32.json",
+      "sha256": "de4d0f870e456d049771abee5742a041c4dd646c5cf58ddc428412ca7a0dc471",
+      "bytes": 177
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-fixtures/manifest.json",
+      "archive": "tools/experiments/native-residual-epilogue/step-edge-fixtures/manifest.json",
+      "sha256": "b353e7a35bf7b2716c0ebb31b6ecf163f25636b6b0c5a104b416c0364d625d5e",
+      "bytes": 11334
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-fixtures/prompt-64.json",
+      "archive": "tools/experiments/native-residual-epilogue/step-edge-fixtures/prompt-64.json",
+      "sha256": "175a98f3f9499aa857338eedd08e74b2fde8eade07c25bc949e2eae557460c7e",
+      "bytes": 354
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-fixtures/continuation-32.json",
+      "archive": "tools/experiments/native-residual-epilogue/step-edge-fixtures/continuation-32.json",
+      "sha256": "3c59a51bcaf7b6097953852f95fd910a29bd514bf8d768a46f3221a03a8874aa",
+      "bytes": 6
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-fixtures/continuation-62.json",
+      "archive": "tools/experiments/native-residual-epilogue/step-edge-fixtures/continuation-62.json",
+      "sha256": "ecc33a8cbf2477a5fdd5b2e6dd4d30d4593d0946cb2e8d89d394247092853d6c",
+      "bytes": 9
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-fixtures/prompt-63.json",
+      "archive": "tools/experiments/native-residual-epilogue/step-edge-fixtures/prompt-63.json",
+      "sha256": "f5a0298de61e181346cc5dfab048df071ca0f29a45d4b57ad3fb640e78709ff3",
+      "bytes": 349
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-fixtures/prompt-62.json",
+      "archive": "tools/experiments/native-residual-epilogue/step-edge-fixtures/prompt-62.json",
+      "sha256": "abae11096dcd63ebb20c937647e395fd1fe10fac34029e81ebb47eee92a126e9",
+      "bytes": 341
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-step-edge-fixtures/continuation-63.json",
+      "archive": "tools/experiments/native-residual-epilogue/step-edge-fixtures/continuation-63.json",
+      "sha256": "752eeef3523e81c04be290c042b5d87681f57f96da2613e1e5f0b0f9a1898319",
+      "bytes": 6
+    },
+    {
+      "source": "build/native-cpu/run_residual_epilogue_discovery_v1.py",
+      "archive": "tools/experiments/native-residual-epilogue/run_residual_epilogue_discovery_v1.py",
+      "sha256": "596788f21d8b7ed95a52c0c1ee34222566f89273ba5df542a5b17dd77ce143ed",
+      "bytes": 12161
+    },
+    {
+      "source": "build/native-cpu/residual_epilogue_discovery_design_v1.md",
+      "archive": "tools/experiments/native-residual-epilogue/residual_epilogue_discovery_design_v1.md",
+      "sha256": "d8932835df6b233352949bc0347bac65784e872bb3327752f4e531e0c0e0a710",
+      "bytes": 2781
+    }
+  ],
+  "limitations": [
+    "100 arrays includes initial36, not136.",
+    "Quality is exact trajectory agreement and preserves baseline wrong answers.",
+    "Known baseline absolute63/64 failures remain unresolved.",
+    "Discovery controller/design are unexecuted source snapshots; no timing result.",
+    "Raw arrays, binaries and weights remain local."
+  ]
+}
