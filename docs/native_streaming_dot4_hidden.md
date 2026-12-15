@@ -29,7 +29,7 @@ passed [36 complete vocabulary-array comparisons](../reports/native-cpu-streamin
 across85/452/1024/2048/3968-token prompts, two repeats each, decode12/prefill6.
 Candidate captures are fresh; the reference metadata is reused from immutable
 pristine Build 20 captures, despite their local rowqueue experiment path names.
-These36 arrays are a subset of the pending full100-array gate, not additional data.
+These36 arrays are a subset of the full100-array gate, not additional data.
 
 The [B2 API matrix](../reports/native-cpu-streaming-dot4-hidden-verify-api.json)
 passed36 prefix/commit cases at workers1/12/64 and prefixes0/1/511/512/513/3966.
@@ -42,7 +42,25 @@ or establish startup overhead or inference speed.
 
 The [initial36/API archive](../reports/native-cpu-streaming-dot4-hidden-initial36-api-archive.json)
 binds the completed reports and captures, with links to existing exact baseline
-metadata copies. Full qualification remains pending: boundaries, worker partitions,
-prefix/suffix lifecycle, quality and seeded trajectories. No timing claim or
-promotion follows. Inherited Build 20 absolute numerical failures remain unresolved;
+metadata copies.
+
+The subsequent [full relative qualification](../reports/native-cpu-streaming-dot4-hidden-qualification.json)
+and [controller](../reports/native-cpu-streaming-dot4-hidden-qualification-controller.json)
+completed successfully. The main gate matched100 complete vocabulary arrays:
+historical56, time-boundary12, actual63/64 controls8, and ordinary STEP-edge24.
+The separate [worker-partition gate](../reports/native-cpu-streaming-dot4-hidden-qualification-worker-partitions.json)
+passed40 comparisons at1/2/6/12/64 workers, including8 reused tiny arrays and32
+fresh arrays. All five worker processes reported streaming eligibility and the
+expected payload.
+
+Prefix28, suffix35 plus7 cached cases and cancellation/restart, CLI5,
+quality9 plus18 trajectories, and six seeded cases with two repeats also passed.
+The [qualification archive](../reports/native-cpu-streaming-dot4-hidden-qualification-archive.json)
+binds completed reports, capture metadata and STEP fixtures, referencing existing
+baseline archives rather than duplicating them. Passing these finite relative
+checks preserves baseline wrong answers and does not establish universal quality.
+
+Performance discovery remains pending. No timing claim or promotion follows
+from qualification. Inherited Build 20 absolute numerical failures at actual63/64
+remain unresolved; relative equality is not a pass against those absolute limits.
 Build 20 continues serving browser chat.

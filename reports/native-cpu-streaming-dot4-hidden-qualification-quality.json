@@ -1,0 +1,1160 @@
+{
+  "completed": true,
+  "mode": "quality",
+  "precision": "f16",
+  "gpu": false,
+  "pytorch": false,
+  "performance_claim_eligible": false,
+  "numerical_quality_review_required": true,
+  "paired_sampling_complete": false,
+  "timing_claim": false,
+  "configurations": [
+    {
+      "name": "native-reference-build-20",
+      "binary": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/build-20/qwen_cpu",
+      "weights": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin",
+      "decode_threads": 12,
+      "prefill_threads": 6
+    },
+    {
+      "name": "native-candidate-streaming-dot4-hidden-v1-build",
+      "binary": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-build/qwen_cpu",
+      "weights": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin",
+      "decode_threads": 12,
+      "prefill_threads": 6
+    }
+  ],
+  "rounds": 2,
+  "tokens": 32,
+  "context_suite": "standard",
+  "warmups_per_visit_profile": 0,
+  "comparison_scope": "Original engine optimization comparison; not a llama target claim",
+  "builds": {},
+  "model": {
+    "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin",
+    "sha256": "033d4fad0de8d0af88070a0ba96f325ac811811789721a5632dcf8f413afeec9"
+  },
+  "guard_before": {
+    "directory": "/Users/jadams/workspace/sandbox/fpga-qwen/build/benchmark-status",
+    "metadata": {
+      "name": "Streaming dot4 hidden qualification quality",
+      "pid": 57991,
+      "run_id": "638e695b1a996d3e0aad7b96c284e32c",
+      "started_at": "2026-12-15T22:02:51.049817+00:00"
+    }
+  },
+  "host_before": {
+    "timestamp_utc": "2026-12-15T22:02:51Z",
+    "load_average": [
+      7.43798828125,
+      7.615234375,
+      7.88037109375
+    ],
+    "ps_command": [
+      "ps",
+      "-Ao",
+      "pid,ppid,pcpu,pmem,etime,comm"
+    ],
+    "busiest_processes": [
+      "  PID  PPID  %CPU %MEM  ELAPSED COMM",
+      "57992 57991  87.0  0.1    00:00 /Users/jadams/workspace/sandbox/fpga-qwen/.venv/bin/python",
+      "59743     1  51.6 15.9 05:49:25 /System/Library/Frameworks/Virtualization.framework/Versions/A/XPCServices/com.apple.Virtualization.VirtualMachine.xpc/Contents/MacOS/com.apple.Virtualization.VirtualMachine",
+      " 3152     1  24.8  6.3 09:19:42 /System/Library/Frameworks/Virtualization.framework/Versions/A/XPCServices/com.apple.Virtualization.VirtualMachine.xpc/Contents/MacOS/com.apple.Virtualization.VirtualMachine",
+      "  420     1  22.6  0.3 09:30:41 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer",
+      "  547     1  12.6  0.0 09:30:39 /usr/libexec/cameracaptured",
+      " 1114     1   8.5  0.1 09:19:53 /Applications/Tailscale 2.app/Contents/MacOS/Tailscale",
+      " 3083     1   7.3  0.0 09:19:43 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU",
+      " 3170  1098   6.0  0.5 09:19:41 /Applications/Slack.app/Contents/Frameworks/Slack Helper (Renderer).app/Contents/MacOS/Slack Helper (Renderer)",
+      " 2219  1098   5.1  0.1 09:19:49 /Applications/Slack.app/Contents/Frameworks/Slack Helper.app/Contents/MacOS/Slack Helper",
+      " 3087     1   4.3  0.2 09:19:43 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent",
+      " 4873  4060   4.1  0.1 09:19:12 /Applications/EXO.app/Contents/Resources/exo/exo",
+      " 1117     1   3.6  0.1 09:19:53 /Users/jadams/Documents/Codex/2026-11-27/https-www-leg-state-fl-us/work/gather-local/native/target/bundles/macos/Gather.app/Contents/MacOS/gather-native",
+      "  428     1   3.5  0.1 09:30:41 /usr/sbin/coreaudiod",
+      " 3982  1089   3.3  0.0 09:19:21 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/159.0.8154.59/Helpers/Google Chrome Helper (Aperitif).app/Contents/MacOS/Google Chrome Helper (Aperitif)",
+      "54720  1089   3.2  0.2    06:46 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/159.0.8154.59/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer)",
+      " 3983  1089   3.1  0.2 09:19:21 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/159.0.8154.59/Helpers/Google Chrome Helper (Aperitif).app/Contents/MacOS/Google Chrome Helper (Aperitif)",
+      " 5134  4873   2.7  0.0 09:19:07 /Applications/EXO.app/Contents/Resources/exo/_internal/macmon",
+      " 1098     1   2.6  0.4 09:19:54 /Applications/Slack.app/Contents/MacOS/Slack",
+      " 4060     1   2.2  0.1 09:19:18 /Applications/EXO.app/Contents/MacOS/EXO",
+      " 1110     1   1.6  0.1 09:19:53 /Applications/Kiri.app/Contents/MacOS/kiri"
+    ]
+  },
+  "preflight": [],
+  "visits": [],
+  "results": [
+    {
+      "configuration": "native-reference-build-20",
+      "case": "fact_recall",
+      "category": "history retrieval",
+      "result": {
+        "output_token_ids": [
+          22,
+          18,
+          16,
+          24,
+          151645
+        ],
+        "output_token_count": 5,
+        "text": "7319",
+        "finish_reason": "eos",
+        "eos_observed": true
+      },
+      "grade": {
+        "passed": true,
+        "checks": {
+          "nonempty": true,
+          "answer_present": true,
+          "exact_answer": true
+        },
+        "details": "exact target: \"7319\""
+      }
+    },
+    {
+      "configuration": "native-reference-build-20",
+      "case": "corrected_fact",
+      "category": "history correction",
+      "result": {
+        "output_token_ids": [
+          43,
+          7523,
+          13,
+          151645
+        ],
+        "output_token_count": 4,
+        "text": "Lima.",
+        "finish_reason": "eos",
+        "eos_observed": true
+      },
+      "grade": {
+        "passed": false,
+        "checks": {
+          "nonempty": true,
+          "answer_present": true,
+          "exact_answer": false
+        },
+        "details": "exact target: \"Lima\""
+      }
+    },
+    {
+      "configuration": "native-reference-build-20",
+      "case": "assistant_quote",
+      "category": "assistant history retrieval",
+      "result": {
+        "output_token_ids": [
+          13936,
+          36506,
+          11,
+          50344,
+          0,
+          151645
+        ],
+        "output_token_count": 6,
+        "text": "Welcome aboard, Maya!",
+        "finish_reason": "eos",
+        "eos_observed": true
+      },
+      "grade": {
+        "passed": true,
+        "checks": {
+          "nonempty": true,
+          "verbatim_quote": true
+        },
+        "details": "quote target: \"Welcome aboard, Maya!\""
+      }
+    },
+    {
+      "configuration": "native-reference-build-20",
+      "case": "task_switch",
+      "category": "latest instruction",
+      "result": {
+        "output_token_ids": [
+          24,
+          11,
+          220,
+          17,
+          11,
+          220,
+          20,
+          13,
+          151645
+        ],
+        "output_token_count": 9,
+        "text": "9, 2, 5.",
+        "finish_reason": "eos",
+        "eos_observed": true
+      },
+      "grade": {
+        "passed": false,
+        "checks": {
+          "nonempty": true,
+          "only_comma_separated_integers": false,
+          "correct_order": false
+        },
+        "details": "integer_list target: [2, 5, 9]"
+      }
+    },
+    {
+      "configuration": "native-reference-build-20",
+      "case": "json_extraction",
+      "category": "structured extraction",
+      "result": {
+        "output_token_ids": [
+          73594,
+          2236,
+          198,
+          4913,
+          606,
+          788,
+          330,
+          44,
+          8832,
+          497,
+          330,
+          3423,
+          788,
+          330,
+          665,
+          278,
+          16707,
+          73594,
+          151645
+        ],
+        "output_token_count": 19,
+        "text": "```json\n{\"name\": \"Mira\", \"color\": \"teal\"}\n```",
+        "finish_reason": "eos",
+        "eos_observed": true
+      },
+      "grade": {
+        "passed": false,
+        "checks": {
+          "nonempty": true,
+          "valid_json_only": false,
+          "exact_fields_and_values": false
+        },
+        "details": "json target: {\"name\": \"Mira\", \"color\": \"teal\"}"
+      }
+    },
+    {
+      "configuration": "native-reference-build-20",
+      "case": "two_step_arithmetic",
+      "category": "arithmetic",
+      "result": {
+        "output_token_ids": [
+          785,
+          2790,
+          1372,
+          315,
+          54208,
+          374,
+          220,
+          16,
+          22,
+          2518,
+          488,
+          220,
+          23,
+          6303,
+          284,
+          220
+        ],
+        "output_token_count": 16,
+        "text": "The total number of beads is 17 red + 8 blue = ",
+        "finish_reason": "length",
+        "eos_observed": false
+      },
+      "grade": {
+        "passed": false,
+        "checks": {
+          "nonempty": true,
+          "answer_present": false,
+          "exact_answer": false
+        },
+        "details": "exact target: \"20\""
+      }
+    },
+    {
+      "configuration": "native-reference-build-20",
+      "case": "distractor_recall",
+      "category": "selective retrieval",
+      "result": {
+        "output_token_ids": [
+          34,
+          33215,
+          151645
+        ],
+        "output_token_count": 3,
+        "text": "Cedar",
+        "finish_reason": "eos",
+        "eos_observed": true
+      },
+      "grade": {
+        "passed": true,
+        "checks": {
+          "nonempty": true,
+          "answer_present": true,
+          "exact_answer": true
+        },
+        "details": "exact target: \"Cedar\""
+      }
+    },
+    {
+      "configuration": "native-reference-build-20",
+      "case": "evidence_only",
+      "category": "grounded unknown",
+      "result": {
+        "output_token_ids": [
+          16088,
+          151645
+        ],
+        "output_token_count": 2,
+        "text": "unknown",
+        "finish_reason": "eos",
+        "eos_observed": true
+      },
+      "grade": {
+        "passed": true,
+        "checks": {
+          "nonempty": true,
+          "answer_present": true,
+          "exact_answer": true
+        },
+        "details": "exact target: \"unknown\""
+      }
+    },
+    {
+      "configuration": "native-reference-build-20",
+      "case": "new_question_after_repetition",
+      "category": "repetition recovery",
+      "result": {
+        "output_token_ids": [
+          22,
+          151645
+        ],
+        "output_token_count": 2,
+        "text": "7",
+        "finish_reason": "eos",
+        "eos_observed": true
+      },
+      "grade": {
+        "passed": false,
+        "checks": {
+          "nonempty": true,
+          "answer_present": false,
+          "exact_answer": false
+        },
+        "details": "exact target: \"12\""
+      }
+    },
+    {
+      "configuration": "native-candidate-streaming-dot4-hidden-v1-build",
+      "case": "fact_recall",
+      "category": "history retrieval",
+      "result": {
+        "output_token_ids": [
+          22,
+          18,
+          16,
+          24,
+          151645
+        ],
+        "output_token_count": 5,
+        "text": "7319",
+        "finish_reason": "eos",
+        "eos_observed": true
+      },
+      "grade": {
+        "passed": true,
+        "checks": {
+          "nonempty": true,
+          "answer_present": true,
+          "exact_answer": true
+        },
+        "details": "exact target: \"7319\""
+      }
+    },
+    {
+      "configuration": "native-candidate-streaming-dot4-hidden-v1-build",
+      "case": "corrected_fact",
+      "category": "history correction",
+      "result": {
+        "output_token_ids": [
+          43,
+          7523,
+          13,
+          151645
+        ],
+        "output_token_count": 4,
+        "text": "Lima.",
+        "finish_reason": "eos",
+        "eos_observed": true
+      },
+      "grade": {
+        "passed": false,
+        "checks": {
+          "nonempty": true,
+          "answer_present": true,
+          "exact_answer": false
+        },
+        "details": "exact target: \"Lima\""
+      }
+    },
+    {
+      "configuration": "native-candidate-streaming-dot4-hidden-v1-build",
+      "case": "assistant_quote",
+      "category": "assistant history retrieval",
+      "result": {
+        "output_token_ids": [
+          13936,
+          36506,
+          11,
+          50344,
+          0,
+          151645
+        ],
+        "output_token_count": 6,
+        "text": "Welcome aboard, Maya!",
+        "finish_reason": "eos",
+        "eos_observed": true
+      },
+      "grade": {
+        "passed": true,
+        "checks": {
+          "nonempty": true,
+          "verbatim_quote": true
+        },
+        "details": "quote target: \"Welcome aboard, Maya!\""
+      }
+    },
+    {
+      "configuration": "native-candidate-streaming-dot4-hidden-v1-build",
+      "case": "task_switch",
+      "category": "latest instruction",
+      "result": {
+        "output_token_ids": [
+          24,
+          11,
+          220,
+          17,
+          11,
+          220,
+          20,
+          13,
+          151645
+        ],
+        "output_token_count": 9,
+        "text": "9, 2, 5.",
+        "finish_reason": "eos",
+        "eos_observed": true
+      },
+      "grade": {
+        "passed": false,
+        "checks": {
+          "nonempty": true,
+          "only_comma_separated_integers": false,
+          "correct_order": false
+        },
+        "details": "integer_list target: [2, 5, 9]"
+      }
+    },
+    {
+      "configuration": "native-candidate-streaming-dot4-hidden-v1-build",
+      "case": "json_extraction",
+      "category": "structured extraction",
+      "result": {
+        "output_token_ids": [
+          73594,
+          2236,
+          198,
+          4913,
+          606,
+          788,
+          330,
+          44,
+          8832,
+          497,
+          330,
+          3423,
+          788,
+          330,
+          665,
+          278,
+          16707,
+          73594,
+          151645
+        ],
+        "output_token_count": 19,
+        "text": "```json\n{\"name\": \"Mira\", \"color\": \"teal\"}\n```",
+        "finish_reason": "eos",
+        "eos_observed": true
+      },
+      "grade": {
+        "passed": false,
+        "checks": {
+          "nonempty": true,
+          "valid_json_only": false,
+          "exact_fields_and_values": false
+        },
+        "details": "json target: {\"name\": \"Mira\", \"color\": \"teal\"}"
+      }
+    },
+    {
+      "configuration": "native-candidate-streaming-dot4-hidden-v1-build",
+      "case": "two_step_arithmetic",
+      "category": "arithmetic",
+      "result": {
+        "output_token_ids": [
+          785,
+          2790,
+          1372,
+          315,
+          54208,
+          374,
+          220,
+          16,
+          22,
+          2518,
+          488,
+          220,
+          23,
+          6303,
+          284,
+          220
+        ],
+        "output_token_count": 16,
+        "text": "The total number of beads is 17 red + 8 blue = ",
+        "finish_reason": "length",
+        "eos_observed": false
+      },
+      "grade": {
+        "passed": false,
+        "checks": {
+          "nonempty": true,
+          "answer_present": false,
+          "exact_answer": false
+        },
+        "details": "exact target: \"20\""
+      }
+    },
+    {
+      "configuration": "native-candidate-streaming-dot4-hidden-v1-build",
+      "case": "distractor_recall",
+      "category": "selective retrieval",
+      "result": {
+        "output_token_ids": [
+          34,
+          33215,
+          151645
+        ],
+        "output_token_count": 3,
+        "text": "Cedar",
+        "finish_reason": "eos",
+        "eos_observed": true
+      },
+      "grade": {
+        "passed": true,
+        "checks": {
+          "nonempty": true,
+          "answer_present": true,
+          "exact_answer": true
+        },
+        "details": "exact target: \"Cedar\""
+      }
+    },
+    {
+      "configuration": "native-candidate-streaming-dot4-hidden-v1-build",
+      "case": "evidence_only",
+      "category": "grounded unknown",
+      "result": {
+        "output_token_ids": [
+          16088,
+          151645
+        ],
+        "output_token_count": 2,
+        "text": "unknown",
+        "finish_reason": "eos",
+        "eos_observed": true
+      },
+      "grade": {
+        "passed": true,
+        "checks": {
+          "nonempty": true,
+          "answer_present": true,
+          "exact_answer": true
+        },
+        "details": "exact target: \"unknown\""
+      }
+    },
+    {
+      "configuration": "native-candidate-streaming-dot4-hidden-v1-build",
+      "case": "new_question_after_repetition",
+      "category": "repetition recovery",
+      "result": {
+        "output_token_ids": [
+          22,
+          151645
+        ],
+        "output_token_count": 2,
+        "text": "7",
+        "finish_reason": "eos",
+        "eos_observed": true
+      },
+      "grade": {
+        "passed": false,
+        "checks": {
+          "nonempty": true,
+          "answer_present": false,
+          "exact_answer": false
+        },
+        "details": "exact target: \"12\""
+      }
+    }
+  ],
+  "sessions": [
+    {
+      "configuration": "native-reference-build-20",
+      "command": [
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/build-20/qwen_cpu",
+        "--weights",
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin",
+        "--threads",
+        "12",
+        "--prefill-threads",
+        "6",
+        "--context",
+        "4096"
+      ],
+      "pid": 57994,
+      "metadata": {
+        "transport": "Persistent subprocess JSON lines; one step request per output",
+        "weight_storage": "FP16 matrices / FP32 norms",
+        "kv": "FP16",
+        "arithmetic": "Original C++ FP32 math",
+        "cpu_threads": 12,
+        "prefill_threads": 6,
+        "gpu": false,
+        "pytorch": false,
+        "prefill_weight_cache": "Layer FP16 weights widened once to FP32 for Accelerate prefill; embedding stays FP16",
+        "placement": "No hard pinning; VECLIB_MAXIMUM_THREADS requested, not independently verified",
+        "actual_startup": {
+          "ready": true,
+          "protocol": 1,
+          "position": 0,
+          "decode_threads": 12,
+          "prefill_threads": 6,
+          "context": 4096,
+          "lossless_bf16_decode_cache_bytes": 0,
+          "gpu": false,
+          "pytorch": false,
+          "weight_precision": "f16",
+          "norm_precision": "f32",
+          "norm_accumulator_precision": "f64",
+          "activation_precision": "f32",
+          "kv_precision": "f16",
+          "prefix_reuse": true,
+          "prefix_reuse_chunk": 512,
+          "suffix_drafting": false,
+          "verify_greedy_b2": true,
+          "max_verified_draft": 1
+        }
+      },
+      "runtime_log": {
+        "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-quality-logs/quality/native-reference-build-20/native.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "configuration": "native-candidate-streaming-dot4-hidden-v1-build",
+      "command": [
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-build/qwen_cpu",
+        "--weights",
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin",
+        "--threads",
+        "12",
+        "--prefill-threads",
+        "6",
+        "--context",
+        "4096"
+      ],
+      "pid": 58014,
+      "metadata": {
+        "transport": "Persistent subprocess JSON lines; one step request per output",
+        "weight_storage": "FP16 matrices / FP32 norms",
+        "kv": "FP16",
+        "arithmetic": "Original C++ FP32 math",
+        "cpu_threads": 12,
+        "prefill_threads": 6,
+        "gpu": false,
+        "pytorch": false,
+        "prefill_weight_cache": "Layer FP16 weights widened once to FP32 for Accelerate prefill; embedding stays FP16",
+        "placement": "No hard pinning; VECLIB_MAXIMUM_THREADS requested, not independently verified",
+        "actual_startup": {
+          "ready": true,
+          "protocol": 1,
+          "position": 0,
+          "decode_threads": 12,
+          "prefill_threads": 6,
+          "context": 4096,
+          "lossless_bf16_decode_cache_bytes": 0,
+          "streaming_hidden_enabled": true,
+          "streaming_hidden_cache_bytes": 880803840,
+          "streaming_hidden_startup_seconds": 0.109706,
+          "gpu": false,
+          "pytorch": false,
+          "weight_precision": "f16",
+          "norm_precision": "f32",
+          "norm_accumulator_precision": "f64",
+          "activation_precision": "f32",
+          "kv_precision": "f16",
+          "prefix_reuse": true,
+          "prefix_reuse_chunk": 512,
+          "suffix_drafting": false,
+          "verify_greedy_b2": true,
+          "max_verified_draft": 1
+        }
+      },
+      "runtime_log": {
+        "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-quality-logs/quality/native-candidate-streaming-dot4-hidden-v1-build/native.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "limitations": [
+    "Both engines use identical subprocess transport, weights, and requested thread counts; reset/mode setup is outside the clock.",
+    "Persistent prefill and optional auxiliary caches can differ; actual startup metadata records cache bytes when available.",
+    "This direct comparison isolates a candidate configuration against an original-engine reference, not achievement of the tuned llama target.",
+    "One process is live per visit; startup and warmup excluded. Background OS work and address placement uncontrolled.",
+    "All scores require separate numerical/quality review. Discovery is exploratory, never a performance claim."
+  ],
+  "inputs": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/build-20/qwen_cpu": "d5ec2765f58e9e7406116319b5d8b181432e914dbfa3ff0a5c0a8fadfdc3371e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-build/qwen_cpu": "fa77baf0248918c08cc02bc9dbb30e92bf5296a014dd1bd1f534caced181e349",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin": "033d4fad0de8d0af88070a0ba96f325ac811811789721a5632dcf8f413afeec9",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin.index": "c2fa52ca4b3e65c7c1be989dfe472ec0661e474f9ed43e3825563299123452b7",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin.manifest.json": "0627290518a5f7d559b4978e36b407e912a27af0e6c1fb772b056f9eee05685e",
+    "/Users/jadams/.cache/huggingface/hub/models--Qwen--Qwen3-0.6B/snapshots/c1899de289a04d12100db370d81485cdf75e47ca/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "/Users/jadams/.cache/huggingface/hub/models--Qwen--Qwen3-0.6B/snapshots/c1899de289a04d12100db370d81485cdf75e47ca/tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "/Users/jadams/.cache/huggingface/hub/models--Qwen--Qwen3-0.6B/snapshots/c1899de289a04d12100db370d81485cdf75e47ca/config.json": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+    "/Users/jadams/.cache/huggingface/hub/models--Qwen--Qwen3-0.6B/snapshots/c1899de289a04d12100db370d81485cdf75e47ca/model.safetensors": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/build-20/manifest.json": "d6329dc58d1e1a02b49189384db1fedbb64a3622082bf91ae8a9505a393e5bca",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-build/manifest.json": "234d6aec10758f6e41a0585e592d88b185e482d5386560c560aee2cd99b3fbe0"
+  },
+  "source_hashes": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/benchmark_native_cpu.py": "c8dae800fe3d5ab1ba01f9d4021f44d95377d913cc7ad5487313b7a58dd6c705",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/native_cpu_chat.py": "154729079992e9c8c0df6e43077789ea73b8f85decb0a000f40e4cc3853b5882",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/benchmark_native_phase0.py": "2072dff376baf6e0476c7beddfae311483ea2a15a3af54af8622ad8bbbe17b7e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/benchmark_matched.py": "88627ed3b10440864d451d1d81bb72b08b62558737fe7bd968a4fb093f821fc6",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/check_native_phase0_quality.py": "019649bf7db8c51cf3c420d3042c0f2918f83bf440b9e16b9c976e094b9d6e12",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/conversation_eval.py": "ec227a96c449eedc32b38a8024b7d9747b30db25af66fd06f3364989eb61d8eb",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/chat_protocol.py": "626321aa06c9f050887912be39917a20013f33edae2f93f1bd2112955439652e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/benchmark_guard.py": "f41def8aa43339a14e681bbaa70cfac3270ebc0e91d2c8d0c7b087275620391c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/experiment.py": "d3c38e5def2ad18945bc0c97a95bda7db3958d8327b5d5be1042b3da1717b713"
+  },
+  "native_builds": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/build-20/qwen_cpu": {
+      "completed": true,
+      "gpu": false,
+      "pytorch": false,
+      "guard": {
+        "directory": "/Users/jadams/workspace/sandbox/fpga-qwen/build/benchmark-status",
+        "metadata": {
+          "name": "query-row-pair-build",
+          "pid": 34155,
+          "started_at": "2026-11-13T18:32:40.913061+00:00"
+        }
+      },
+      "command": [
+        "/usr/bin/clang++",
+        "-std=c++20",
+        "-O3",
+        "-mcpu=native",
+        "-flto=thin",
+        "-ffp-contract=fast",
+        "-fno-math-errno",
+        "-pthread",
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/prefill-query-row-pair-source/core.cpp",
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/prefill-query-row-pair-source/main.cpp",
+        "-framework",
+        "Accelerate",
+        "-o",
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/prefill-query-row-pair-build/qwen_cpu"
+      ],
+      "source_directory": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/prefill-query-row-pair-source",
+      "source_sha256": {
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/prefill-query-row-pair-source/core.cpp": "e9e07fad8f5f5930eb8fb05f4cfa9eb736a544ae44685660747c25f918fcd884",
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/prefill-query-row-pair-source/core.hpp": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357",
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/prefill-query-row-pair-source/main.cpp": "4d9b8ef4bba56188e2fd456ac2fa15f520209c5e958e7b19c16f7dedb04f9e47",
+        "/Users/jadams/workspace/sandbox/fpga-qwen/tools/build_native_cpu.py": "922bf254ac791ed365344a9d8fb353ce12578426600d561d97c4a6146d52c3e5"
+      },
+      "removed_environment_keys": [],
+      "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.4.0\nThread model: posix\nInstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin\n",
+      "started_at": "2026-11-13T18:32:41Z",
+      "exit_code": 0,
+      "binary": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/build-20/qwen_cpu",
+      "binary_sha256": "d5ec2765f58e9e7406116319b5d8b181432e914dbfa3ff0a5c0a8fadfdc3371e",
+      "linked_libraries": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/prefill-query-row-pair-build/qwen_cpu:\n\t/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)\n\t/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 2100.43.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)\n",
+      "copy_provenance": {
+        "operation": "Byte-identical copy, NOT a recompilation",
+        "original_binary": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/prefill-query-row-pair-build/qwen_cpu",
+        "original_manifest": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/prefill-query-row-pair-build/manifest.json",
+        "original_manifest_sha256": "e0954d18b281fb2652421daacc85b8247d930744d846247a359df220face8dc9",
+        "original_binary_sha256": "d5ec2765f58e9e7406116319b5d8b181432e914dbfa3ff0a5c0a8fadfdc3371e",
+        "original_source_and_command_fields_preserved": true
+      }
+    },
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-build/qwen_cpu": {
+      "completed": true,
+      "gpu": false,
+      "pytorch": false,
+      "guard": {
+        "directory": "/Users/jadams/workspace/sandbox/fpga-qwen/build/benchmark-status",
+        "metadata": {
+          "name": "Build isolated streaming SIMD hidden projection candidate",
+          "pid": 53928,
+          "run_id": "8c4aa045c0e599a1fb8df81978b0a546",
+          "started_at": "2026-12-15T21:54:22.484526+00:00"
+        }
+      },
+      "command": [
+        "/usr/bin/clang++",
+        "-std=c++20",
+        "-O3",
+        "-mcpu=native",
+        "-flto=thin",
+        "-ffp-contract=fast",
+        "-fno-math-errno",
+        "-pthread",
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/core.cpp",
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/main.cpp",
+        "-framework",
+        "Accelerate",
+        "-o",
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-build/qwen_cpu"
+      ],
+      "source_directory": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source",
+      "source_sha256": {
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/core.cpp": "4980e0fa50dc4fe9600d3c0711d80c534f019b930d8bd27cfb65dee3b13d1e9f",
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/core.hpp": "c00fcc4a5e3371b30bf56216d0e64506dab33b4e082ff615bc210802a567011e",
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/main.cpp": "c7838a8c90fe8088ec40303c40d9522fd481ab8bb29a27fcffe2253ba24f7f90",
+        "/Users/jadams/workspace/sandbox/fpga-qwen/tools/build_native_cpu.py": "922bf254ac791ed365344a9d8fb353ce12578426600d561d97c4a6146d52c3e5"
+      },
+      "removed_environment_keys": [],
+      "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.4.0\nThread model: posix\nInstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin\n",
+      "started_at": "2026-12-15T21:54:22Z",
+      "exit_code": 0,
+      "binary": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-build/qwen_cpu",
+      "binary_sha256": "fa77baf0248918c08cc02bc9dbb30e92bf5296a014dd1bd1f534caced181e349",
+      "linked_libraries": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-build/qwen_cpu:\n\t/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)\n\t/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 2100.43.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)\n"
+    }
+  },
+  "native_build": {
+    "completed": true,
+    "gpu": false,
+    "pytorch": false,
+    "guard": {
+      "directory": "/Users/jadams/workspace/sandbox/fpga-qwen/build/benchmark-status",
+      "metadata": {
+        "name": "Build isolated streaming SIMD hidden projection candidate",
+        "pid": 53928,
+        "run_id": "8c4aa045c0e599a1fb8df81978b0a546",
+        "started_at": "2026-12-15T21:54:22.484526+00:00"
+      }
+    },
+    "command": [
+      "/usr/bin/clang++",
+      "-std=c++20",
+      "-O3",
+      "-mcpu=native",
+      "-flto=thin",
+      "-ffp-contract=fast",
+      "-fno-math-errno",
+      "-pthread",
+      "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/core.cpp",
+      "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/main.cpp",
+      "-framework",
+      "Accelerate",
+      "-o",
+      "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-build/qwen_cpu"
+    ],
+    "source_directory": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source",
+    "source_sha256": {
+      "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/core.cpp": "4980e0fa50dc4fe9600d3c0711d80c534f019b930d8bd27cfb65dee3b13d1e9f",
+      "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/core.hpp": "c00fcc4a5e3371b30bf56216d0e64506dab33b4e082ff615bc210802a567011e",
+      "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/main.cpp": "c7838a8c90fe8088ec40303c40d9522fd481ab8bb29a27fcffe2253ba24f7f90",
+      "/Users/jadams/workspace/sandbox/fpga-qwen/tools/build_native_cpu.py": "922bf254ac791ed365344a9d8fb353ce12578426600d561d97c4a6146d52c3e5"
+    },
+    "removed_environment_keys": [],
+    "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.4.0\nThread model: posix\nInstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin\n",
+    "started_at": "2026-12-15T21:54:22Z",
+    "exit_code": 0,
+    "binary": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-build/qwen_cpu",
+    "binary_sha256": "fa77baf0248918c08cc02bc9dbb30e92bf5296a014dd1bd1f534caced181e349",
+    "linked_libraries": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-build/qwen_cpu:\n\t/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)\n\t/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 2100.43.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)\n"
+  },
+  "suite_sha256": "e83a1561ae3c1245ad1a2be15fc6521471ce63c2037da887af7ce0fec3136810",
+  "reference_configuration": "native-reference-build-20",
+  "suite": [
+    "fact_recall",
+    "corrected_fact",
+    "assistant_quote",
+    "task_switch",
+    "json_extraction",
+    "two_step_arithmetic",
+    "distractor_recall",
+    "evidence_only",
+    "new_question_after_repetition"
+  ],
+  "suite_accuracy": [
+    {
+      "configuration": "native-reference-build-20",
+      "correct": 4,
+      "total": 9,
+      "fraction": 0.4444444444444444,
+      "all_cases_correct": false
+    },
+    {
+      "configuration": "native-candidate-streaming-dot4-hidden-v1-build",
+      "correct": 4,
+      "total": 9,
+      "fraction": 0.4444444444444444,
+      "all_cases_correct": false
+    }
+  ],
+  "comparisons": [
+    {
+      "reference": "native-reference-build-20",
+      "candidate": "native-candidate-streaming-dot4-hidden-v1-build",
+      "cases": [
+        {
+          "case": "fact_recall",
+          "output_ids_identical": true,
+          "finish_identical": true,
+          "text_identical": true,
+          "grading_identical": true,
+          "reference_correct": true,
+          "candidate_correct": true,
+          "new_case_regression": false,
+          "improved_case": false,
+          "regressed_checks": []
+        },
+        {
+          "case": "corrected_fact",
+          "output_ids_identical": true,
+          "finish_identical": true,
+          "text_identical": true,
+          "grading_identical": true,
+          "reference_correct": false,
+          "candidate_correct": false,
+          "new_case_regression": false,
+          "improved_case": false,
+          "regressed_checks": []
+        },
+        {
+          "case": "assistant_quote",
+          "output_ids_identical": true,
+          "finish_identical": true,
+          "text_identical": true,
+          "grading_identical": true,
+          "reference_correct": true,
+          "candidate_correct": true,
+          "new_case_regression": false,
+          "improved_case": false,
+          "regressed_checks": []
+        },
+        {
+          "case": "task_switch",
+          "output_ids_identical": true,
+          "finish_identical": true,
+          "text_identical": true,
+          "grading_identical": true,
+          "reference_correct": false,
+          "candidate_correct": false,
+          "new_case_regression": false,
+          "improved_case": false,
+          "regressed_checks": []
+        },
+        {
+          "case": "json_extraction",
+          "output_ids_identical": true,
+          "finish_identical": true,
+          "text_identical": true,
+          "grading_identical": true,
+          "reference_correct": false,
+          "candidate_correct": false,
+          "new_case_regression": false,
+          "improved_case": false,
+          "regressed_checks": []
+        },
+        {
+          "case": "two_step_arithmetic",
+          "output_ids_identical": true,
+          "finish_identical": true,
+          "text_identical": true,
+          "grading_identical": true,
+          "reference_correct": false,
+          "candidate_correct": false,
+          "new_case_regression": false,
+          "improved_case": false,
+          "regressed_checks": []
+        },
+        {
+          "case": "distractor_recall",
+          "output_ids_identical": true,
+          "finish_identical": true,
+          "text_identical": true,
+          "grading_identical": true,
+          "reference_correct": true,
+          "candidate_correct": true,
+          "new_case_regression": false,
+          "improved_case": false,
+          "regressed_checks": []
+        },
+        {
+          "case": "evidence_only",
+          "output_ids_identical": true,
+          "finish_identical": true,
+          "text_identical": true,
+          "grading_identical": true,
+          "reference_correct": true,
+          "candidate_correct": true,
+          "new_case_regression": false,
+          "improved_case": false,
+          "regressed_checks": []
+        },
+        {
+          "case": "new_question_after_repetition",
+          "output_ids_identical": true,
+          "finish_identical": true,
+          "text_identical": true,
+          "grading_identical": true,
+          "reference_correct": false,
+          "candidate_correct": false,
+          "new_case_regression": false,
+          "improved_case": false,
+          "regressed_checks": []
+        }
+      ],
+      "exact_trajectory_gate_passed": true,
+      "text_identical": true,
+      "grading_identical": true,
+      "no_new_case_regressions": true,
+      "no_new_check_regressions": true,
+      "no_new_regressions": true,
+      "passed": true
+    }
+  ],
+  "baseline_wrong_answers": [
+    {
+      "case": "corrected_fact",
+      "text": "Lima.",
+      "grade": {
+        "passed": false,
+        "checks": {
+          "nonempty": true,
+          "answer_present": true,
+          "exact_answer": false
+        },
+        "details": "exact target: \"Lima\""
+      }
+    },
+    {
+      "case": "task_switch",
+      "text": "9, 2, 5.",
+      "grade": {
+        "passed": false,
+        "checks": {
+          "nonempty": true,
+          "only_comma_separated_integers": false,
+          "correct_order": false
+        },
+        "details": "integer_list target: [2, 5, 9]"
+      }
+    },
+    {
+      "case": "json_extraction",
+      "text": "```json\n{\"name\": \"Mira\", \"color\": \"teal\"}\n```",
+      "grade": {
+        "passed": false,
+        "checks": {
+          "nonempty": true,
+          "valid_json_only": false,
+          "exact_fields_and_values": false
+        },
+        "details": "json target: {\"name\": \"Mira\", \"color\": \"teal\"}"
+      }
+    },
+    {
+      "case": "two_step_arithmetic",
+      "text": "The total number of beads is 17 red + 8 blue = ",
+      "grade": {
+        "passed": false,
+        "checks": {
+          "nonempty": true,
+          "answer_present": false,
+          "exact_answer": false
+        },
+        "details": "exact target: \"20\""
+      }
+    },
+    {
+      "case": "new_question_after_repetition",
+      "text": "7",
+      "grade": {
+        "passed": false,
+        "checks": {
+          "nonempty": true,
+          "answer_present": false,
+          "exact_answer": false
+        },
+        "details": "exact target: \"12\""
+      }
+    }
+  ],
+  "exact_trajectory_gate_passed": true,
+  "no_new_regressions": true,
+  "passed": true,
+  "guard_after": {
+    "directory": "/Users/jadams/workspace/sandbox/fpga-qwen/build/benchmark-status",
+    "metadata": {
+      "name": "Streaming dot4 hidden qualification quality",
+      "pid": 57991,
+      "run_id": "638e695b1a996d3e0aad7b96c284e32c",
+      "started_at": "2026-12-15T22:02:51.049817+00:00"
+    }
+  },
+  "host_after": {
+    "timestamp_utc": "2026-12-15T22:02:59Z",
+    "load_average": [
+      7.00244140625,
+      7.52197265625,
+      7.845703125
+    ],
+    "ps_command": [
+      "ps",
+      "-Ao",
+      "pid,ppid,pcpu,pmem,etime,comm"
+    ],
+    "busiest_processes": [
+      "  PID  PPID  %CPU %MEM  ELAPSED COMM",
+      "57992 57991  94.8  0.1    00:08 /Users/jadams/workspace/sandbox/fpga-qwen/.venv/bin/python",
+      "59743     1  65.1 15.9 05:49:33 /System/Library/Frameworks/Virtualization.framework/Versions/A/XPCServices/com.apple.Virtualization.VirtualMachine.xpc/Contents/MacOS/com.apple.Virtualization.VirtualMachine",
+      " 3152     1  56.0  6.3 09:19:50 /System/Library/Frameworks/Virtualization.framework/Versions/A/XPCServices/com.apple.Virtualization.VirtualMachine.xpc/Contents/MacOS/com.apple.Virtualization.VirtualMachine",
+      "  462     1  31.1  0.0 09:30:48 /usr/libexec/airportd",
+      "  420     1  17.3  0.3 09:30:49 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer",
+      "  617     1  15.3  0.0 09:30:45 /usr/libexec/storagekitd",
+      "  746     1  11.6  0.0 09:30:32 /usr/libexec/trustd",
+      "  600     1  11.4  0.1 09:30:45 /Library/Application Support/JAMF/Jamf.app/Contents/MacOS/JamfDaemon.app/Contents/MacOS/JamfDaemon",
+      "  547     1  10.0  0.0 09:30:47 /usr/libexec/cameracaptured",
+      " 1114     1   7.0  0.1 09:20:01 /Applications/Tailscale 2.app/Contents/MacOS/Tailscale",
+      " 3170  1098   4.9  0.5 09:19:49 /Applications/Slack.app/Contents/Frameworks/Slack Helper (Renderer).app/Contents/MacOS/Slack Helper (Renderer)",
+      " 4873  4060   4.8  0.1 09:19:20 /Applications/EXO.app/Contents/Resources/exo/exo",
+      " 2219  1098   4.0  0.1 09:19:57 /Applications/Slack.app/Contents/Frameworks/Slack Helper.app/Contents/MacOS/Slack Helper",
+      "  357     1   3.6  0.0 09:30:49 /usr/libexec/configd",
+      "  387     1   3.5  0.0 09:30:49 /usr/libexec/opendirectoryd",
+      " 5134  4873   3.4  0.0 09:19:15 /Applications/EXO.app/Contents/Resources/exo/_internal/macmon",
+      "  428     1   3.3  0.1 09:30:49 /usr/sbin/coreaudiod",
+      " 1117     1   3.2  0.1 09:20:01 /Users/jadams/Documents/Codex/2026-11-27/https-www-leg-state-fl-us/work/gather-local/native/target/bundles/macos/Gather.app/Contents/MacOS/gather-native",
+      "  413     1   3.0  0.0 09:30:49 /usr/sbin/notifyd",
+      "54720  1089   3.0  0.2    06:54 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/159.0.8154.59/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer)"
+    ]
+  }
+}

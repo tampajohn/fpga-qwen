@@ -1,0 +1,399 @@
+{
+  "completed": true,
+  "passed": true,
+  "scope": "Bit-identical full logits and predicted/consumed IDs on all supplied repeated trajectories only.",
+  "source_sha256": "403caeb3d6e6a1c6e3e2edf083ed7102008592b7ebfdc4381ee2e2eeeaa1a6f1",
+  "inputs": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/report.json": "f4002583840b4ea5f0b5b421ffcc5cad18e03ea63b1711d45fb7619dea41d556",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers1-tiny-logits/report.json": "0b599412e807398044c07385affd8ae965db855a3878026082a5bdd39b948f3f",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-build/qwen_cpu": "827b0694d8304282bb11186e86ef62169770a3aed409e3444f2ebdac2f4e09e6",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin": "033d4fad0de8d0af88070a0ba96f325ac811811789721a5632dcf8f413afeec9",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin.index": "c2fa52ca4b3e65c7c1be989dfe472ec0661e474f9ed43e3825563299123452b7",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin.manifest.json": "0627290518a5f7d559b4978e36b407e912a27af0e6c1fb772b056f9eee05685e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-phase0/prompt-oracle.json": "86f30ec5ce6f5d0d841148dfb2b615cfd8fe617e461c0059f51a7171a4fe944d",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-phase0/continuation-oracle.json": "5a8d5bea453b33d5ca2ea00c0f1b54d58e5984a63dbe3b6c82c54a2198de02f4",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-build/qwen_cpu": "fa77baf0248918c08cc02bc9dbb30e92bf5296a014dd1bd1f534caced181e349",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step0.f32": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers1-tiny-logits/run0-step0.f32": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step1.f32": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers1-tiny-logits/run0-step1.f32": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step2.f32": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers1-tiny-logits/run0-step2.f32": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step3.f32": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers1-tiny-logits/run0-step3.f32": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step0.f32": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers1-tiny-logits/run1-step0.f32": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step1.f32": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers1-tiny-logits/run1-step1.f32": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step2.f32": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers1-tiny-logits/run1-step2.f32": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step3.f32": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers1-tiny-logits/run1-step3.f32": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers2-tiny-logits/report.json": "f61a8f93e49d166c65a8f9a4faef1b9e1684c0aacf14b72f75949934c1a0be23",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers2-tiny-logits/run0-step0.f32": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers2-tiny-logits/run0-step1.f32": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers2-tiny-logits/run0-step2.f32": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers2-tiny-logits/run0-step3.f32": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers2-tiny-logits/run1-step0.f32": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers2-tiny-logits/run1-step1.f32": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers2-tiny-logits/run1-step2.f32": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers2-tiny-logits/run1-step3.f32": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers6-tiny-logits/report.json": "88a82cc73229e6bcfc67aba6a83d5de7a49bd0520fae87760c01ceddf8d7d80f",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers6-tiny-logits/run0-step0.f32": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers6-tiny-logits/run0-step1.f32": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers6-tiny-logits/run0-step2.f32": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers6-tiny-logits/run0-step3.f32": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers6-tiny-logits/run1-step0.f32": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers6-tiny-logits/run1-step1.f32": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers6-tiny-logits/run1-step2.f32": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers6-tiny-logits/run1-step3.f32": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-tiny-logits/report.json": "247d62db7d1b56a63b0fcd14adce844e54442801634fe03455585b89023214af",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-tiny-logits/run0-step0.f32": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-tiny-logits/run0-step1.f32": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-tiny-logits/run0-step2.f32": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-tiny-logits/run0-step3.f32": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-tiny-logits/run1-step0.f32": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-tiny-logits/run1-step1.f32": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-tiny-logits/run1-step2.f32": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-tiny-logits/run1-step3.f32": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers64-tiny-logits/report.json": "5675f1e574bc0fba3958b638f1d3fb9423aa9bec35afe8e8ed16c05415e68297",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers64-tiny-logits/run0-step0.f32": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers64-tiny-logits/run0-step1.f32": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers64-tiny-logits/run0-step2.f32": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers64-tiny-logits/run0-step3.f32": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers64-tiny-logits/run1-step0.f32": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers64-tiny-logits/run1-step1.f32": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers64-tiny-logits/run1-step2.f32": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers64-tiny-logits/run1-step3.f32": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0"
+  },
+  "arrays": [
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step0.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers1-tiny-logits/run0-step0.f32",
+      "context_tokens": 1,
+      "bit_identical": true,
+      "reference_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+      "candidate_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step1.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers1-tiny-logits/run0-step1.f32",
+      "context_tokens": 2,
+      "bit_identical": true,
+      "reference_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+      "candidate_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step2.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers1-tiny-logits/run0-step2.f32",
+      "context_tokens": 3,
+      "bit_identical": true,
+      "reference_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+      "candidate_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step3.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers1-tiny-logits/run0-step3.f32",
+      "context_tokens": 4,
+      "bit_identical": true,
+      "reference_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+      "candidate_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step0.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers1-tiny-logits/run1-step0.f32",
+      "context_tokens": 1,
+      "bit_identical": true,
+      "reference_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+      "candidate_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step1.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers1-tiny-logits/run1-step1.f32",
+      "context_tokens": 2,
+      "bit_identical": true,
+      "reference_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+      "candidate_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step2.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers1-tiny-logits/run1-step2.f32",
+      "context_tokens": 3,
+      "bit_identical": true,
+      "reference_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+      "candidate_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step3.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers1-tiny-logits/run1-step3.f32",
+      "context_tokens": 4,
+      "bit_identical": true,
+      "reference_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+      "candidate_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step0.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers2-tiny-logits/run0-step0.f32",
+      "context_tokens": 1,
+      "bit_identical": true,
+      "reference_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+      "candidate_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step1.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers2-tiny-logits/run0-step1.f32",
+      "context_tokens": 2,
+      "bit_identical": true,
+      "reference_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+      "candidate_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step2.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers2-tiny-logits/run0-step2.f32",
+      "context_tokens": 3,
+      "bit_identical": true,
+      "reference_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+      "candidate_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step3.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers2-tiny-logits/run0-step3.f32",
+      "context_tokens": 4,
+      "bit_identical": true,
+      "reference_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+      "candidate_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step0.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers2-tiny-logits/run1-step0.f32",
+      "context_tokens": 1,
+      "bit_identical": true,
+      "reference_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+      "candidate_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step1.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers2-tiny-logits/run1-step1.f32",
+      "context_tokens": 2,
+      "bit_identical": true,
+      "reference_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+      "candidate_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step2.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers2-tiny-logits/run1-step2.f32",
+      "context_tokens": 3,
+      "bit_identical": true,
+      "reference_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+      "candidate_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step3.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers2-tiny-logits/run1-step3.f32",
+      "context_tokens": 4,
+      "bit_identical": true,
+      "reference_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+      "candidate_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step0.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers6-tiny-logits/run0-step0.f32",
+      "context_tokens": 1,
+      "bit_identical": true,
+      "reference_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+      "candidate_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step1.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers6-tiny-logits/run0-step1.f32",
+      "context_tokens": 2,
+      "bit_identical": true,
+      "reference_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+      "candidate_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step2.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers6-tiny-logits/run0-step2.f32",
+      "context_tokens": 3,
+      "bit_identical": true,
+      "reference_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+      "candidate_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step3.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers6-tiny-logits/run0-step3.f32",
+      "context_tokens": 4,
+      "bit_identical": true,
+      "reference_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+      "candidate_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step0.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers6-tiny-logits/run1-step0.f32",
+      "context_tokens": 1,
+      "bit_identical": true,
+      "reference_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+      "candidate_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step1.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers6-tiny-logits/run1-step1.f32",
+      "context_tokens": 2,
+      "bit_identical": true,
+      "reference_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+      "candidate_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step2.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers6-tiny-logits/run1-step2.f32",
+      "context_tokens": 3,
+      "bit_identical": true,
+      "reference_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+      "candidate_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step3.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers6-tiny-logits/run1-step3.f32",
+      "context_tokens": 4,
+      "bit_identical": true,
+      "reference_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+      "candidate_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step0.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-tiny-logits/run0-step0.f32",
+      "context_tokens": 1,
+      "bit_identical": true,
+      "reference_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+      "candidate_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step1.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-tiny-logits/run0-step1.f32",
+      "context_tokens": 2,
+      "bit_identical": true,
+      "reference_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+      "candidate_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step2.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-tiny-logits/run0-step2.f32",
+      "context_tokens": 3,
+      "bit_identical": true,
+      "reference_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+      "candidate_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step3.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-tiny-logits/run0-step3.f32",
+      "context_tokens": 4,
+      "bit_identical": true,
+      "reference_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+      "candidate_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step0.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-tiny-logits/run1-step0.f32",
+      "context_tokens": 1,
+      "bit_identical": true,
+      "reference_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+      "candidate_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step1.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-tiny-logits/run1-step1.f32",
+      "context_tokens": 2,
+      "bit_identical": true,
+      "reference_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+      "candidate_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step2.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-tiny-logits/run1-step2.f32",
+      "context_tokens": 3,
+      "bit_identical": true,
+      "reference_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+      "candidate_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step3.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-tiny-logits/run1-step3.f32",
+      "context_tokens": 4,
+      "bit_identical": true,
+      "reference_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+      "candidate_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step0.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers64-tiny-logits/run0-step0.f32",
+      "context_tokens": 1,
+      "bit_identical": true,
+      "reference_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+      "candidate_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step1.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers64-tiny-logits/run0-step1.f32",
+      "context_tokens": 2,
+      "bit_identical": true,
+      "reference_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+      "candidate_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step2.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers64-tiny-logits/run0-step2.f32",
+      "context_tokens": 3,
+      "bit_identical": true,
+      "reference_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+      "candidate_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run0-step3.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers64-tiny-logits/run0-step3.f32",
+      "context_tokens": 4,
+      "bit_identical": true,
+      "reference_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+      "candidate_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step0.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers64-tiny-logits/run1-step0.f32",
+      "context_tokens": 1,
+      "bit_identical": true,
+      "reference_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc",
+      "candidate_sha256": "a409f068422c1715a5c4b3b865045186dfdf116b5b302e3e5e100f610bbf21cc"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step1.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers64-tiny-logits/run1-step1.f32",
+      "context_tokens": 2,
+      "bit_identical": true,
+      "reference_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c",
+      "candidate_sha256": "d548bf0e5a85ac6df3c071557a4808013451cae56b3c1bb9850272562e215b4c"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step2.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers64-tiny-logits/run1-step2.f32",
+      "context_tokens": 3,
+      "bit_identical": true,
+      "reference_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569",
+      "candidate_sha256": "40744e47d98dcf5fd03f64d8686d99f1f42a20c4e839337320cf4f0c9d7cd569"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/kv-head-major-time32-tiny-logits/run1-step3.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-workers64-tiny-logits/run1-step3.f32",
+      "context_tokens": 4,
+      "bit_identical": true,
+      "reference_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0",
+      "candidate_sha256": "9f490df824f248e2b29b74c8f97d680bc00790d9c80afa71998c5df25310feb0"
+    }
+  ],
+  "workers": [
+    1,
+    2,
+    6,
+    12,
+    64
+  ],
+  "compared_arrays": 40
+}
