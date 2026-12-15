@@ -1,0 +1,180 @@
+{
+  "completed": true,
+  "passed": true,
+  "scope": "Bit-identical full logits and predicted/consumed IDs on all supplied repeated trajectories only.",
+  "source_sha256": "63669a5601cda5f75f1ff1814d290a0e38f1790e4b1980fd898f726609df71d5",
+  "inputs": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/report.json": "43f25aaa897e19ee8aa17754fe3fb7ac4d91762c57c2866e47ff6dedbf306b8d",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/report.json": "decf14b7959b4b887b4473dabf9ba6978f3c39c1a49b18794ea78ae125247332",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/build-20/qwen_cpu": "d5ec2765f58e9e7406116319b5d8b181432e914dbfa3ff0a5c0a8fadfdc3371e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin": "033d4fad0de8d0af88070a0ba96f325ac811811789721a5632dcf8f413afeec9",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin.index": "c2fa52ca4b3e65c7c1be989dfe472ec0661e474f9ed43e3825563299123452b7",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin.manifest.json": "0627290518a5f7d559b4978e36b407e912a27af0e6c1fb772b056f9eee05685e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-phase0/prompt-short.json": "58e00bf8b3d31e4acefb5eb3fa2caa3874f426b931bbb3131e3565821b17a848",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/continuation-short.json": "abc3f175fd91c9e38ac5676d1b521204500433ed74f9bb8336b34f29f80d206c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-build/qwen_cpu": "241d1967ae2e104ba074c1db3e5990ca8ddf5cc9dead8fab2e1abc2ae3f35912",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run0-step0.f32": "acd639690ee59561bba009dcbe1eb1602e497e1143930d0e64e3fff046d17446",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run0-step0.f32": "acd639690ee59561bba009dcbe1eb1602e497e1143930d0e64e3fff046d17446",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run0-step1.f32": "fb063d37170267e3739ddf4dbcfd542003cb7311f19864c91d6cd3d4ae32cc3e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run0-step1.f32": "fb063d37170267e3739ddf4dbcfd542003cb7311f19864c91d6cd3d4ae32cc3e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run0-step2.f32": "9e175f7025bd6cda1b95c1e61dc97589957a57fef5ec6b435407f9ff7461055f",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run0-step2.f32": "9e175f7025bd6cda1b95c1e61dc97589957a57fef5ec6b435407f9ff7461055f",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run0-step3.f32": "14eab836265c582f5b74a47695ae89560b4ede071658d41d72e064a9c2bed73c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run0-step3.f32": "14eab836265c582f5b74a47695ae89560b4ede071658d41d72e064a9c2bed73c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run0-step4.f32": "09a07a8872288fda1659387b8c3dae7f6c4644b0341a4bd65fa547a5eab3676e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run0-step4.f32": "09a07a8872288fda1659387b8c3dae7f6c4644b0341a4bd65fa547a5eab3676e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run0-step5.f32": "a616c7e2572616dea2bc14530e6c75b9bdd7fb01ad2557acc166a72c4bb2caba",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run0-step5.f32": "a616c7e2572616dea2bc14530e6c75b9bdd7fb01ad2557acc166a72c4bb2caba",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run0-step6.f32": "b484b34e44665e0fb116f039a5586b421edaf06014168f19da13f6ba19e04419",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run0-step6.f32": "b484b34e44665e0fb116f039a5586b421edaf06014168f19da13f6ba19e04419",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run0-step7.f32": "a064d8c2dc54dc07d1b1173b50b6a1e0758352f8d553208e64c7563e83e72eae",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run0-step7.f32": "a064d8c2dc54dc07d1b1173b50b6a1e0758352f8d553208e64c7563e83e72eae",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run1-step0.f32": "acd639690ee59561bba009dcbe1eb1602e497e1143930d0e64e3fff046d17446",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run1-step0.f32": "acd639690ee59561bba009dcbe1eb1602e497e1143930d0e64e3fff046d17446",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run1-step1.f32": "fb063d37170267e3739ddf4dbcfd542003cb7311f19864c91d6cd3d4ae32cc3e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run1-step1.f32": "fb063d37170267e3739ddf4dbcfd542003cb7311f19864c91d6cd3d4ae32cc3e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run1-step2.f32": "9e175f7025bd6cda1b95c1e61dc97589957a57fef5ec6b435407f9ff7461055f",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run1-step2.f32": "9e175f7025bd6cda1b95c1e61dc97589957a57fef5ec6b435407f9ff7461055f",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run1-step3.f32": "14eab836265c582f5b74a47695ae89560b4ede071658d41d72e064a9c2bed73c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run1-step3.f32": "14eab836265c582f5b74a47695ae89560b4ede071658d41d72e064a9c2bed73c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run1-step4.f32": "09a07a8872288fda1659387b8c3dae7f6c4644b0341a4bd65fa547a5eab3676e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run1-step4.f32": "09a07a8872288fda1659387b8c3dae7f6c4644b0341a4bd65fa547a5eab3676e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run1-step5.f32": "a616c7e2572616dea2bc14530e6c75b9bdd7fb01ad2557acc166a72c4bb2caba",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run1-step5.f32": "a616c7e2572616dea2bc14530e6c75b9bdd7fb01ad2557acc166a72c4bb2caba",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run1-step6.f32": "b484b34e44665e0fb116f039a5586b421edaf06014168f19da13f6ba19e04419",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run1-step6.f32": "b484b34e44665e0fb116f039a5586b421edaf06014168f19da13f6ba19e04419",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run1-step7.f32": "a064d8c2dc54dc07d1b1173b50b6a1e0758352f8d553208e64c7563e83e72eae",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run1-step7.f32": "a064d8c2dc54dc07d1b1173b50b6a1e0758352f8d553208e64c7563e83e72eae"
+  },
+  "arrays": [
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run0-step0.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run0-step0.f32",
+      "context_tokens": 85,
+      "bit_identical": true,
+      "reference_sha256": "acd639690ee59561bba009dcbe1eb1602e497e1143930d0e64e3fff046d17446",
+      "candidate_sha256": "acd639690ee59561bba009dcbe1eb1602e497e1143930d0e64e3fff046d17446"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run0-step1.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run0-step1.f32",
+      "context_tokens": 86,
+      "bit_identical": true,
+      "reference_sha256": "fb063d37170267e3739ddf4dbcfd542003cb7311f19864c91d6cd3d4ae32cc3e",
+      "candidate_sha256": "fb063d37170267e3739ddf4dbcfd542003cb7311f19864c91d6cd3d4ae32cc3e"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run0-step2.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run0-step2.f32",
+      "context_tokens": 87,
+      "bit_identical": true,
+      "reference_sha256": "9e175f7025bd6cda1b95c1e61dc97589957a57fef5ec6b435407f9ff7461055f",
+      "candidate_sha256": "9e175f7025bd6cda1b95c1e61dc97589957a57fef5ec6b435407f9ff7461055f"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run0-step3.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run0-step3.f32",
+      "context_tokens": 88,
+      "bit_identical": true,
+      "reference_sha256": "14eab836265c582f5b74a47695ae89560b4ede071658d41d72e064a9c2bed73c",
+      "candidate_sha256": "14eab836265c582f5b74a47695ae89560b4ede071658d41d72e064a9c2bed73c"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run0-step4.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run0-step4.f32",
+      "context_tokens": 89,
+      "bit_identical": true,
+      "reference_sha256": "09a07a8872288fda1659387b8c3dae7f6c4644b0341a4bd65fa547a5eab3676e",
+      "candidate_sha256": "09a07a8872288fda1659387b8c3dae7f6c4644b0341a4bd65fa547a5eab3676e"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run0-step5.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run0-step5.f32",
+      "context_tokens": 90,
+      "bit_identical": true,
+      "reference_sha256": "a616c7e2572616dea2bc14530e6c75b9bdd7fb01ad2557acc166a72c4bb2caba",
+      "candidate_sha256": "a616c7e2572616dea2bc14530e6c75b9bdd7fb01ad2557acc166a72c4bb2caba"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run0-step6.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run0-step6.f32",
+      "context_tokens": 91,
+      "bit_identical": true,
+      "reference_sha256": "b484b34e44665e0fb116f039a5586b421edaf06014168f19da13f6ba19e04419",
+      "candidate_sha256": "b484b34e44665e0fb116f039a5586b421edaf06014168f19da13f6ba19e04419"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run0-step7.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run0-step7.f32",
+      "context_tokens": 92,
+      "bit_identical": true,
+      "reference_sha256": "a064d8c2dc54dc07d1b1173b50b6a1e0758352f8d553208e64c7563e83e72eae",
+      "candidate_sha256": "a064d8c2dc54dc07d1b1173b50b6a1e0758352f8d553208e64c7563e83e72eae"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run1-step0.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run1-step0.f32",
+      "context_tokens": 85,
+      "bit_identical": true,
+      "reference_sha256": "acd639690ee59561bba009dcbe1eb1602e497e1143930d0e64e3fff046d17446",
+      "candidate_sha256": "acd639690ee59561bba009dcbe1eb1602e497e1143930d0e64e3fff046d17446"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run1-step1.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run1-step1.f32",
+      "context_tokens": 86,
+      "bit_identical": true,
+      "reference_sha256": "fb063d37170267e3739ddf4dbcfd542003cb7311f19864c91d6cd3d4ae32cc3e",
+      "candidate_sha256": "fb063d37170267e3739ddf4dbcfd542003cb7311f19864c91d6cd3d4ae32cc3e"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run1-step2.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run1-step2.f32",
+      "context_tokens": 87,
+      "bit_identical": true,
+      "reference_sha256": "9e175f7025bd6cda1b95c1e61dc97589957a57fef5ec6b435407f9ff7461055f",
+      "candidate_sha256": "9e175f7025bd6cda1b95c1e61dc97589957a57fef5ec6b435407f9ff7461055f"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run1-step3.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run1-step3.f32",
+      "context_tokens": 88,
+      "bit_identical": true,
+      "reference_sha256": "14eab836265c582f5b74a47695ae89560b4ede071658d41d72e064a9c2bed73c",
+      "candidate_sha256": "14eab836265c582f5b74a47695ae89560b4ede071658d41d72e064a9c2bed73c"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run1-step4.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run1-step4.f32",
+      "context_tokens": 89,
+      "bit_identical": true,
+      "reference_sha256": "09a07a8872288fda1659387b8c3dae7f6c4644b0341a4bd65fa547a5eab3676e",
+      "candidate_sha256": "09a07a8872288fda1659387b8c3dae7f6c4644b0341a4bd65fa547a5eab3676e"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run1-step5.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run1-step5.f32",
+      "context_tokens": 90,
+      "bit_identical": true,
+      "reference_sha256": "a616c7e2572616dea2bc14530e6c75b9bdd7fb01ad2557acc166a72c4bb2caba",
+      "candidate_sha256": "a616c7e2572616dea2bc14530e6c75b9bdd7fb01ad2557acc166a72c4bb2caba"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run1-step6.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run1-step6.f32",
+      "context_tokens": 91,
+      "bit_identical": true,
+      "reference_sha256": "b484b34e44665e0fb116f039a5586b421edaf06014168f19da13f6ba19e04419",
+      "candidate_sha256": "b484b34e44665e0fb116f039a5586b421edaf06014168f19da13f6ba19e04419"
+    },
+    {
+      "reference": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/run1-step7.f32",
+      "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-initial85-logits/run1-step7.f32",
+      "context_tokens": 92,
+      "bit_identical": true,
+      "reference_sha256": "a064d8c2dc54dc07d1b1173b50b6a1e0758352f8d553208e64c7563e83e72eae",
+      "candidate_sha256": "a064d8c2dc54dc07d1b1173b50b6a1e0758352f8d553208e64c7563e83e72eae"
+    }
+  ],
+  "compared_arrays": 16
+}

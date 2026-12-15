@@ -1,0 +1,275 @@
+{
+  "completed": true,
+  "relative_arrays": 100,
+  "reused_initial_arrays": 36,
+  "initial_arrays_are_subset_not_additional": true,
+  "full_lifecycle_qualification": false,
+  "absolute_oracle_pass_claimed": false,
+  "release_authorized": false,
+  "records": [
+    {
+      "source": "build/native-cpu/run-projection-rowqueue-v1-exact-gates.sh",
+      "source_sha256": "bd036683254be4e2bb03fa8dcdc3ce3e0c2f2f8ae19e53f0287d2b591a3c962e",
+      "archive": "tools/experiments/native-projection-rowqueue/run-projection-rowqueue-v1-exact-gates.sh",
+      "archive_sha256": "bd036683254be4e2bb03fa8dcdc3ce3e0c2f2f8ae19e53f0287d2b591a3c962e"
+    },
+    {
+      "source": "build/native-cpu/run-projection-rowqueue-v1-newboundary.py",
+      "source_sha256": "f1a556920b4e4e61f909b8c40cc4dcca4ae40c54849eb7ce63970fee8b0723b2",
+      "archive": "tools/experiments/native-projection-rowqueue/run-projection-rowqueue-v1-newboundary.py",
+      "archive_sha256": "f1a556920b4e4e61f909b8c40cc4dcca4ae40c54849eb7ce63970fee8b0723b2"
+    },
+    {
+      "source": "build/native-cpu/run-projection-rowqueue-v1-step-edges.py",
+      "source_sha256": "67ae29b97370b373bfef8835fd92be0a1a83f1688a43609769be786181e1f100",
+      "archive": "tools/experiments/native-projection-rowqueue/run-projection-rowqueue-v1-step-edges.py",
+      "archive_sha256": "67ae29b97370b373bfef8835fd92be0a1a83f1688a43609769be786181e1f100"
+    },
+    {
+      "source": "build/native-cpu/check_projection_rowqueue_qualification_v1.py",
+      "source_sha256": "d7194c7c42d0303a0582313407f4bc432b5d02b29902b5335148468fbf3e15ab",
+      "archive": "tools/experiments/native-projection-rowqueue/check_projection_rowqueue_qualification_v1.py",
+      "archive_sha256": "d7194c7c42d0303a0582313407f4bc432b5d02b29902b5335148468fbf3e15ab"
+    },
+    {
+      "source": "build/native-cpu/run_projection_rowqueue_qualification_v1.py",
+      "source_sha256": "3026465add9c74f2eef75f3c2e88dbab2db0b2c14b03cd02e86554c991aa6818",
+      "archive": "tools/experiments/native-projection-rowqueue/run_projection_rowqueue_qualification_v1.py",
+      "archive_sha256": "3026465add9c74f2eef75f3c2e88dbab2db0b2c14b03cd02e86554c991aa6818"
+    },
+    {
+      "source": "build/native-cpu/active8_baseline_bridge.py",
+      "source_sha256": "60d64b9f23165757647b1eb32b62e2e09053fff49cf15cef3d50f76e0f620082",
+      "archive": "tools/experiments/native-projection-rowqueue/active8_baseline_bridge.py",
+      "archive_sha256": "60d64b9f23165757647b1eb32b62e2e09053fff49cf15cef3d50f76e0f620082"
+    },
+    {
+      "source": "build/native-cpu/check_active8_extended_quality_v1.py",
+      "source_sha256": "7c6e00dff657ceb52e205499ea280dc4198418ee54eb5d0f92e6f78d7ea62402",
+      "archive": "tools/experiments/native-projection-rowqueue/check_active8_extended_quality_v1.py",
+      "archive_sha256": "7c6e00dff657ceb52e205499ea280dc4198418ee54eb5d0f92e6f78d7ea62402"
+    },
+    {
+      "source": "build/native-cpu/check-seeded-stream-regression-v1.py",
+      "source_sha256": "d1a59bcb04d03936677d4dfa7bfe0f48281b642c8ab34e3b857f358298651a43",
+      "archive": "tools/experiments/native-projection-rowqueue/check-seeded-stream-regression-v1.py",
+      "archive_sha256": "d1a59bcb04d03936677d4dfa7bfe0f48281b642c8ab34e3b857f358298651a43"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-exact-gate.json",
+      "source_sha256": "c3308fa7a830d313c400f7585a3227cc35c934b0fc52fbc93f3e199f6fefae95",
+      "archive": "reports/native-cpu-rowqueue-exact-gate.json",
+      "archive_sha256": "c3308fa7a830d313c400f7585a3227cc35c934b0fc52fbc93f3e199f6fefae95"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-timeboundary-exact-gate.json",
+      "source_sha256": "7b2bb024eceff67fe28a2059348b5e457b90b5ad9ae18de6c88d2dadb1111718",
+      "archive": "reports/native-cpu-rowqueue-timeboundary-exact-gate.json",
+      "archive_sha256": "7b2bb024eceff67fe28a2059348b5e457b90b5ad9ae18de6c88d2dadb1111718"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-newboundary-relative-exact-gate.json",
+      "source_sha256": "ead78c5ca5007c726599753d513136a4c254482d25354351b96a9fae5208444b",
+      "archive": "reports/native-cpu-rowqueue-newboundary-relative-exact-gate.json",
+      "archive_sha256": "ead78c5ca5007c726599753d513136a4c254482d25354351b96a9fae5208444b"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-exact-gate.json",
+      "source_sha256": "5a2e9941e102f1ce10c92f0c16b6d1fab69fd1c224f7701c038cf73174fbbb4b",
+      "archive": "reports/native-cpu-rowqueue-step-edge-exact-gate.json",
+      "archive_sha256": "5a2e9941e102f1ce10c92f0c16b6d1fab69fd1c224f7701c038cf73174fbbb4b"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-boundary511-logits/report.json",
+      "source_sha256": "46392488dfbdff7da70239df3c76c8b91117049dc9a8da7aa35e1815fe27118b",
+      "archive": "reports/native-cpu-rowqueue-capture-boundary511-logits.json",
+      "archive_sha256": "46392488dfbdff7da70239df3c76c8b91117049dc9a8da7aa35e1815fe27118b"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-boundary512-logits/report.json",
+      "source_sha256": "d3e156b4a385aa356350dd997f779a5df4295d2a0b59aad7524407f2538bdf43",
+      "archive": "reports/native-cpu-rowqueue-capture-boundary512-logits.json",
+      "archive_sha256": "d3e156b4a385aa356350dd997f779a5df4295d2a0b59aad7524407f2538bdf43"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-boundary513-logits/report.json",
+      "source_sha256": "d4a3b7917b7baaab030dac0dcdf0a6f142c679c2ff7302bd743841827d87ca13",
+      "archive": "reports/native-cpu-rowqueue-capture-boundary513-logits.json",
+      "archive_sha256": "d4a3b7917b7baaab030dac0dcdf0a6f142c679c2ff7302bd743841827d87ca13"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-newboundary63-relative-logits/report.json",
+      "source_sha256": "f2acdb2ba04dfbc1a1a75b62db9a6960c6f430e820b08798f0f7236daf756a32",
+      "archive": "reports/native-cpu-rowqueue-capture-newboundary63-relative-logits.json",
+      "archive_sha256": "f2acdb2ba04dfbc1a1a75b62db9a6960c6f430e820b08798f0f7236daf756a32"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-newboundary64-relative-logits/report.json",
+      "source_sha256": "f3fa6eafc88a882872e4e38c029250e7fbe105d5aac32cd20ac6c179745d7993",
+      "archive": "reports/native-cpu-rowqueue-capture-newboundary64-relative-logits.json",
+      "archive_sha256": "f3fa6eafc88a882872e4e38c029250e7fbe105d5aac32cd20ac6c179745d7993"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-30-candidate-logits/report.json",
+      "source_sha256": "3c9eff2e0602c0aed08523dda5845badbea54e5e4194fbdac4fa4543f1ae13a6",
+      "archive": "reports/native-cpu-rowqueue-capture-step-edge-30-candidate-logits.json",
+      "archive_sha256": "3c9eff2e0602c0aed08523dda5845badbea54e5e4194fbdac4fa4543f1ae13a6"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-31-candidate-logits/report.json",
+      "source_sha256": "c786e851330d3cb40d785d9e135aea9597135102c56c17f501a341a1854e640d",
+      "archive": "reports/native-cpu-rowqueue-capture-step-edge-31-candidate-logits.json",
+      "archive_sha256": "c786e851330d3cb40d785d9e135aea9597135102c56c17f501a341a1854e640d"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-32-candidate-logits/report.json",
+      "source_sha256": "1975ed96617284a51269b670f5459ec54f73f6522dc632600e5548cb04620895",
+      "archive": "reports/native-cpu-rowqueue-capture-step-edge-32-candidate-logits.json",
+      "archive_sha256": "1975ed96617284a51269b670f5459ec54f73f6522dc632600e5548cb04620895"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-62-candidate-logits/report.json",
+      "source_sha256": "def9a4c3f1defdc65a4ab83c3eea8c9a29ba572646f07dd677e26af6b142641c",
+      "archive": "reports/native-cpu-rowqueue-capture-step-edge-62-candidate-logits.json",
+      "archive_sha256": "def9a4c3f1defdc65a4ab83c3eea8c9a29ba572646f07dd677e26af6b142641c"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-63-candidate-logits/report.json",
+      "source_sha256": "94f76e705d8fb8e3105ee9679dc7b42b223743c26c6e64e8bc18a3281ff84de8",
+      "archive": "reports/native-cpu-rowqueue-capture-step-edge-63-candidate-logits.json",
+      "archive_sha256": "94f76e705d8fb8e3105ee9679dc7b42b223743c26c6e64e8bc18a3281ff84de8"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-64-candidate-logits/report.json",
+      "source_sha256": "efd8542cf8bf5c21977f15d6639165cc97bf8672d41899d2c938dd991c516c74",
+      "archive": "reports/native-cpu-rowqueue-capture-step-edge-64-candidate-logits.json",
+      "archive_sha256": "efd8542cf8bf5c21977f15d6639165cc97bf8672d41899d2c938dd991c516c74"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-timeboundary-candidate-31/report.json",
+      "source_sha256": "ad7618e8cf39b2178df31fb1814d73a08898a1287a3ac5607f37b90ad7b1292d",
+      "archive": "reports/native-cpu-rowqueue-capture-timeboundary-candidate-31.json",
+      "archive_sha256": "ad7618e8cf39b2178df31fb1814d73a08898a1287a3ac5607f37b90ad7b1292d"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-timeboundary-candidate-32/report.json",
+      "source_sha256": "b31a0247676ba26287ae10782c4416032f765a81f65b58401ee5ef4dbb06b057",
+      "archive": "reports/native-cpu-rowqueue-capture-timeboundary-candidate-32.json",
+      "archive_sha256": "b31a0247676ba26287ae10782c4416032f765a81f65b58401ee5ef4dbb06b057"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-timeboundary-candidate-33/report.json",
+      "source_sha256": "357c70df471b7027710ce6128703ca7bf4edb49450fe330415f5b09be7dd7018",
+      "archive": "reports/native-cpu-rowqueue-capture-timeboundary-candidate-33.json",
+      "archive_sha256": "357c70df471b7027710ce6128703ca7bf4edb49450fe330415f5b09be7dd7018"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-timeboundary-candidate-63/report.json",
+      "source_sha256": "07473b5dd628f8d4038612e76546af7862fcf5cfffd64d25881bd9f7150df364",
+      "archive": "reports/native-cpu-rowqueue-capture-timeboundary-candidate-63.json",
+      "archive_sha256": "07473b5dd628f8d4038612e76546af7862fcf5cfffd64d25881bd9f7150df364"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-timeboundary-candidate-64/report.json",
+      "source_sha256": "eba4a5c5810b57b4e2be5154f780787088e00b6fe4c76155e1c91eb557c4e5d2",
+      "archive": "reports/native-cpu-rowqueue-capture-timeboundary-candidate-64.json",
+      "archive_sha256": "eba4a5c5810b57b4e2be5154f780787088e00b6fe4c76155e1c91eb557c4e5d2"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-timeboundary-candidate-65/report.json",
+      "source_sha256": "667d870d53a999176ef02402cff16d00cd1a0486d0df152da1a884b557ed7960",
+      "archive": "reports/native-cpu-rowqueue-capture-timeboundary-candidate-65.json",
+      "archive_sha256": "667d870d53a999176ef02402cff16d00cd1a0486d0df152da1a884b557ed7960"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-tiny-logits/report.json",
+      "source_sha256": "f1115d7035d1aa8f7e75032a5d55da6208e42c89ec59f150e0b98be3a64b97a7",
+      "archive": "reports/native-cpu-rowqueue-capture-tiny-logits.json",
+      "archive_sha256": "f1115d7035d1aa8f7e75032a5d55da6208e42c89ec59f150e0b98be3a64b97a7"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-fixtures/continuation-30.json",
+      "source_sha256": "5dab34484ee6d808af06415be56274d705c81a00ec556b45bbd33ccb4db835d5",
+      "archive": "tools/experiments/native-projection-rowqueue/step-edge-fixtures/continuation-30.json",
+      "archive_sha256": "5dab34484ee6d808af06415be56274d705c81a00ec556b45bbd33ccb4db835d5"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-fixtures/continuation-31.json",
+      "source_sha256": "a721793abc627accebd556e04e69ce954e203480e2474e6af1a00b27d51eb07f",
+      "archive": "tools/experiments/native-projection-rowqueue/step-edge-fixtures/continuation-31.json",
+      "archive_sha256": "a721793abc627accebd556e04e69ce954e203480e2474e6af1a00b27d51eb07f"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-fixtures/continuation-32.json",
+      "source_sha256": "3c59a51bcaf7b6097953852f95fd910a29bd514bf8d768a46f3221a03a8874aa",
+      "archive": "tools/experiments/native-projection-rowqueue/step-edge-fixtures/continuation-32.json",
+      "archive_sha256": "3c59a51bcaf7b6097953852f95fd910a29bd514bf8d768a46f3221a03a8874aa"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-fixtures/continuation-62.json",
+      "source_sha256": "ecc33a8cbf2477a5fdd5b2e6dd4d30d4593d0946cb2e8d89d394247092853d6c",
+      "archive": "tools/experiments/native-projection-rowqueue/step-edge-fixtures/continuation-62.json",
+      "archive_sha256": "ecc33a8cbf2477a5fdd5b2e6dd4d30d4593d0946cb2e8d89d394247092853d6c"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-fixtures/continuation-63.json",
+      "source_sha256": "752eeef3523e81c04be290c042b5d87681f57f96da2613e1e5f0b0f9a1898319",
+      "archive": "tools/experiments/native-projection-rowqueue/step-edge-fixtures/continuation-63.json",
+      "archive_sha256": "752eeef3523e81c04be290c042b5d87681f57f96da2613e1e5f0b0f9a1898319"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-fixtures/continuation-64.json",
+      "source_sha256": "e4cb23ed278a6c2b5b07f5a74299f2aea666176c7de6be28234390ff9973fc41",
+      "archive": "tools/experiments/native-projection-rowqueue/step-edge-fixtures/continuation-64.json",
+      "archive_sha256": "e4cb23ed278a6c2b5b07f5a74299f2aea666176c7de6be28234390ff9973fc41"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-fixtures/manifest.json",
+      "source_sha256": "108935b1247bd374cb3c320a9ba6b378ecee3c08c738fcd088afe9602889f55e",
+      "archive": "tools/experiments/native-projection-rowqueue/step-edge-fixtures/manifest.json",
+      "archive_sha256": "108935b1247bd374cb3c320a9ba6b378ecee3c08c738fcd088afe9602889f55e"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-fixtures/prompt-30.json",
+      "source_sha256": "88fe822c42bd18e4622900e18f8d0e76468a3cd7a4e6507a721e85b3552d5e79",
+      "archive": "tools/experiments/native-projection-rowqueue/step-edge-fixtures/prompt-30.json",
+      "archive_sha256": "88fe822c42bd18e4622900e18f8d0e76468a3cd7a4e6507a721e85b3552d5e79"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-fixtures/prompt-31.json",
+      "source_sha256": "2238ac10aa872daec1a1dc10e50d55dd1bf2a2fb71af6285bcb43b23585211e7",
+      "archive": "tools/experiments/native-projection-rowqueue/step-edge-fixtures/prompt-31.json",
+      "archive_sha256": "2238ac10aa872daec1a1dc10e50d55dd1bf2a2fb71af6285bcb43b23585211e7"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-fixtures/prompt-32.json",
+      "source_sha256": "de4d0f870e456d049771abee5742a041c4dd646c5cf58ddc428412ca7a0dc471",
+      "archive": "tools/experiments/native-projection-rowqueue/step-edge-fixtures/prompt-32.json",
+      "archive_sha256": "de4d0f870e456d049771abee5742a041c4dd646c5cf58ddc428412ca7a0dc471"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-fixtures/prompt-62.json",
+      "source_sha256": "abae11096dcd63ebb20c937647e395fd1fe10fac34029e81ebb47eee92a126e9",
+      "archive": "tools/experiments/native-projection-rowqueue/step-edge-fixtures/prompt-62.json",
+      "archive_sha256": "abae11096dcd63ebb20c937647e395fd1fe10fac34029e81ebb47eee92a126e9"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-fixtures/prompt-63.json",
+      "source_sha256": "f5a0298de61e181346cc5dfab048df071ca0f29a45d4b57ad3fb640e78709ff3",
+      "archive": "tools/experiments/native-projection-rowqueue/step-edge-fixtures/prompt-63.json",
+      "archive_sha256": "f5a0298de61e181346cc5dfab048df071ca0f29a45d4b57ad3fb640e78709ff3"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-step-edge-fixtures/prompt-64.json",
+      "source_sha256": "175a98f3f9499aa857338eedd08e74b2fde8eade07c25bc949e2eae557460c7e",
+      "archive": "tools/experiments/native-projection-rowqueue/step-edge-fixtures/prompt-64.json",
+      "archive_sha256": "175a98f3f9499aa857338eedd08e74b2fde8eade07c25bc949e2eae557460c7e"
+    }
+  ],
+  "limitations": [
+    "The100-array relative matrix does not repair inherited absolute63/64 failures.",
+    "Initial36 candidate arrays and immutable baseline20 step controls reused; no claim of136 distinct arrays.",
+    "Lifecycle qualification is still in progress and is not included here.",
+    "Byte-exact snapshots retain original execution paths. Raw arrays/weights/binaries are excluded."
+  ]
+}

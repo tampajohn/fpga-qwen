@@ -18,7 +18,7 @@ most short-context model wall time:
    without changing physical worker counts or per-output arithmetic. Initial correctness checks and a fixed five-context exploratory screen passed
    their advancement rules. Full qualification and independent confirmation
    remain required; no block-size tuning or context threshold is selected.
-2. **Eight-row hidden-projection kernel.** A separate source-only candidate shares
+2. **Eight-row hidden-projection kernel.** A separate isolated candidate shares
    activation loads across eight rows while retaining each output's arithmetic
    order, original static scheduling and vocabulary kernel. Register pressure and
    spills must be inspected before assuming any benefit. It is not composed with
@@ -55,7 +55,9 @@ rollback artifacts, current documentation and published evidence.
   with all median request ratios at least 0.95. This is promising exploratory
   evidence, not an established speedup: unfavorable contexts/pairs are retained,
   and full qualification plus independent confirmation are still required.
-  The eight-row hidden-projection alternative remains source-only.
+  The [eight-row hidden-projection alternative](native_projection_dot8.md) passed
+  compiled inspection, an extracted-helper fixture and an initial 16-array check
+  on one 85-token prompt. It remains queued, without full qualification or timing.
 - [Controlled numerical diagnostics](native_kv_rounding_diagnosis.md) reproduce
   the native and oracle operations exactly on captured inputs. Smaller local
   discrepancies and fewer changed FP16 bins did not consistently improve error

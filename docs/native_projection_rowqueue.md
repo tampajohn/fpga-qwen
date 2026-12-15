@@ -11,8 +11,8 @@ Buffered profiles motivated examining projections, but did not establish that
 static worker partitions were the bottleneck. Dynamic claims add contention and
 change cache ownership; small output matrices have only 16 blocks to distribute.
 This is a scheduling hypothesis, with no promised speedup or core placement.
-It is separate from the parked eight-worker attention candidate and the source-only
-eight-row hidden-projection kernel experiment.
+It is separate from the parked eight-worker attention candidate and the separate
+[eight-row hidden-projection kernel experiment](native_projection_dot8.md).
 
 The standalone concurrency test passed 960 jobs and checked 13,108,000 rows with
 1/6/8/12/64 workers. It covers empty/odd ranges, matrix boundaries, idle wakeup,

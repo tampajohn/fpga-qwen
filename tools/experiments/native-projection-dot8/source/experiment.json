@@ -1,0 +1,29 @@
+{
+  "prepared_only": true,
+  "executed": false,
+  "base_build": "build-20",
+  "baseline_source_sha256": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/engine/core.cpp": "e9e07fad8f5f5930eb8fb05f4cfa9eb736a544ae44685660747c25f918fcd884",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/engine/core.hpp": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/engine/main.cpp": "4d9b8ef4bba56188e2fd456ac2fa15f520209c5e958e7b19c16f7dedb04f9e47"
+  },
+  "source_sha256": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-source/core.cpp": "716f3bd33b0712084b503d45739920a0954efce0ee0d0efef9a15bee39540356",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-source/core.hpp": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-source/main.cpp": "4d9b8ef4bba56188e2fd456ac2fa15f520209c5e958e7b19c16f7dedb04f9e47"
+  },
+  "policy": "Fixed8 rows ordinary B1 hidden projections only, original dot4/scalar tails, original static worker/matrix ownership.",
+  "unchanged": "Vocabulary dot4, B>1 SGEMM/fallback, B2, Pool, FP16 weights/KV, per-output FP32 arithmetic. No rowqueue/active8 composition.",
+  "register_budget": "16 accumulator vectors +2 activation vectors + approximately2 transient weight/conversion vectors at source level. Compiled spill inspection required.",
+  "kernel_fixture_sha256": "f10a8b5c5b700db6f1c6d8bff99bd1e0e92d3e51b2178d55281c0748a492cad7",
+  "limitations": [
+    "No runtime correctness or performance evidence.",
+    "No weight/DRAM-byte reduction.",
+    "Eight row streams and register pressure may outweigh savings.",
+    "Known absolute63/64 oracle gaps remain."
+  ],
+  "standalone_sources_sha256": {
+    "build/native-cpu/projection-dot8-hidden-v1-tests/kernels.inc": "f10a8b5c5b700db6f1c6d8bff99bd1e0e92d3e51b2178d55281c0748a492cad7",
+    "build/native-cpu/projection-dot8-hidden-v1-tests/kernel_compare.cpp": "b779a0e400a887deff70cb75ac4c84f11fbb402f603fd007366ab521dfc751ca"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "completed": true,
+  "candidate_live": false,
+  "performance_measured": false,
+  "full_qualification": false,
+  "absolute_oracle_pass_claimed": false,
+  "initial_relative_arrays": 16,
+  "standalone_cases_root_observed": 1152,
+  "records": [
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-source/candidate.patch",
+      "archive": "tools/experiments/native-projection-dot8/source/candidate.patch",
+      "sha256": "957e22a98a593674521f829ff45baa498ce31ae46cf632ff75d7dc82f5ce6240",
+      "bytes": 4360
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-source/core.cpp",
+      "archive": "tools/experiments/native-projection-dot8/source/core.cpp",
+      "sha256": "716f3bd33b0712084b503d45739920a0954efce0ee0d0efef9a15bee39540356",
+      "bytes": 54728
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-source/core.hpp",
+      "archive": "tools/experiments/native-projection-dot8/source/core.hpp",
+      "sha256": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357",
+      "bytes": 2318
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-source/design.md",
+      "archive": "tools/experiments/native-projection-dot8/source/design.md",
+      "sha256": "fb9c0a6d6a78e930b6ceaf0701409d452628fc2d9a150e71c9b5312902d423e7",
+      "bytes": 3618
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-source/experiment.json",
+      "archive": "tools/experiments/native-projection-dot8/source/experiment.json",
+      "sha256": "54e83ad0038c8345af5e9f7db890026d75b028b761ce3c9d8612910664adbd54",
+      "bytes": 2157
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-source/main.cpp",
+      "archive": "tools/experiments/native-projection-dot8/source/main.cpp",
+      "sha256": "4d9b8ef4bba56188e2fd456ac2fa15f520209c5e958e7b19c16f7dedb04f9e47",
+      "bytes": 12410
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-tests/kernel_compare.cpp",
+      "archive": "tools/experiments/native-projection-dot8/tests/kernel_compare.cpp",
+      "sha256": "b779a0e400a887deff70cb75ac4c84f11fbb402f603fd007366ab521dfc751ca",
+      "bytes": 1967
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-tests/kernels.inc",
+      "archive": "tools/experiments/native-projection-dot8/tests/kernels.inc",
+      "sha256": "f10a8b5c5b700db6f1c6d8bff99bd1e0e92d3e51b2178d55281c0748a492cad7",
+      "bytes": 4129
+    },
+    {
+      "source": "build/native-cpu/inspect_projection_dot8_assembly_v1.py",
+      "archive": "tools/experiments/native-projection-dot8/inspect_projection_dot8_assembly_v1.py",
+      "sha256": "b6f01e96c74f88e22ced576548e3ecfd212fb5bc9eafaf315efcb094fb1e2aa3",
+      "bytes": 4060
+    },
+    {
+      "source": "tools/capture_native_cpu_logits.py",
+      "archive": "tools/experiments/native-projection-dot8/validation-helpers/capture_native_cpu_logits.py",
+      "sha256": "0734158bf38e8a8d34cc43655a58d56bc206f09ce2e8e569e2c14707232205de",
+      "bytes": 8694
+    },
+    {
+      "source": "tools/compare_native_cpu_captures.py",
+      "archive": "tools/experiments/native-projection-dot8/validation-helpers/compare_native_cpu_captures.py",
+      "sha256": "63669a5601cda5f75f1ff1814d290a0e38f1790e4b1980fd898f726609df71d5",
+      "bytes": 4011
+    },
+    {
+      "source": "tools/native_cpu_chat.py",
+      "archive": "tools/experiments/native-projection-dot8/validation-helpers/native_cpu_chat.py",
+      "sha256": "154729079992e9c8c0df6e43077789ea73b8f85decb0a000f40e4cc3853b5882",
+      "bytes": 16904
+    },
+    {
+      "source": "tools/build_native_cpu.py",
+      "archive": "tools/experiments/native-projection-dot8/validation-helpers/build_native_cpu.py",
+      "sha256": "922bf254ac791ed365344a9d8fb353ce12578426600d561d97c4a6146d52c3e5",
+      "bytes": 3718
+    },
+    {
+      "source": "engine/INTERFACE.md",
+      "archive": "tools/experiments/native-projection-dot8/validation-helpers/INTERFACE.md",
+      "sha256": "509db0a60c4ee0a7d8d235003bbe81c5ca77b695a44c5b79a8690bbe3b58b154",
+      "bytes": 7418
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-assembly-review.json",
+      "archive": "reports/native-cpu-dot8-assembly-review.json",
+      "sha256": "e09ffae9b6f058f815c6263b01e3dcd52146c000846e21aba6460086c2b2adf6",
+      "bytes": 129390
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-standalone-observation.json",
+      "archive": "reports/native-cpu-dot8-standalone-observation.json",
+      "sha256": "63d34870cc91904c92d694dbe3c0992bfcdb83ab7763086ce13886d510594b49",
+      "bytes": 2131
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-initial85-exact.json",
+      "archive": "reports/native-cpu-dot8-initial85-exact.json",
+      "sha256": "13c7a6bbdb7f3cd17c7a32cbb01e8e13c59844d790c931f549ebc4522a44b279",
+      "bytes": 16745
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-build/manifest.json",
+      "archive": "reports/native-cpu-dot8-build.json",
+      "sha256": "b528bdb103d4aa4d0ff1eae1bb4dec67a3eb95b5c82ba6614fcab38a03cc2bda",
+      "bytes": 2660
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-build/build.log",
+      "archive": "tools/experiments/native-projection-dot8/build.log",
+      "sha256": "a57841c6bd941b518fb8b607201a786c09c875a4dc093d9632e810553be978bc",
+      "bytes": 866
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-initial85-logits/report.json",
+      "archive": "reports/native-cpu-dot8-initial85-candidate-capture.json",
+      "sha256": "decf14b7959b4b887b4473dabf9ba6978f3c39c1a49b18794ea78ae125247332",
+      "bytes": 135516
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/report.json",
+      "archive": "reports/native-cpu-dot8-initial85-reference-capture.json",
+      "sha256": "43f25aaa897e19ee8aa17754fe3fb7ac4d91762c57c2866e47ff6dedbf306b8d",
+      "bytes": 135623
+    }
+  ],
+  "limitations": [
+    "Source metadata prepared_only flags are historical; build manifest and later reports show subsequent steps.",
+    "Standalone evidence is retrospective root-reported observation with post-run hashes, not compile-time attestation.",
+    "Initial full-model check is one85-token fixture,8predictions twice, not broad historical/boundary/lifecycle/quality gates.",
+    "Raw float arrays, weights and executables remain local; capture report paths/hashes retain their identities.",
+    "Snapshots preserve original execution paths and may need restoration to those paths before reproduction."
+  ]
+}

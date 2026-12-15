@@ -1,0 +1,52 @@
+{
+  "completed": true,
+  "passed": true,
+  "evidence_type": "Retrospective record of root tool observations transmitted to archive agent; not directly observed or rerun by archive agent.",
+  "compile_command": [
+    ".venv/bin/python",
+    "tools/benchmark_guard.py",
+    "--name",
+    "Compile hidden dot8 kernel equivalence test",
+    "--",
+    "/usr/bin/clang++",
+    "-std=c++20",
+    "-O3",
+    "-mcpu=native",
+    "-flto=thin",
+    "-ffp-contract=fast",
+    "-fno-math-errno",
+    "build/native-cpu/projection-dot8-hidden-v1-tests/kernel_compare.cpp",
+    "-o",
+    "build/native-cpu/projection-dot8-hidden-v1-kernel-compare"
+  ],
+  "compile_session": 77537,
+  "compile_exit_code_reported_by_root": 0,
+  "run_command": [
+    ".venv/bin/python",
+    "tools/benchmark_guard.py",
+    "--name",
+    "Hidden dot8 kernel exact equivalence",
+    "--",
+    "build/native-cpu/projection-dot8-hidden-v1-kernel-compare"
+  ],
+  "run_chunk_reported_by_root": "cd891c",
+  "run_exit_code_reported_by_root": 0,
+  "stdout_reported_by_root": {
+    "passed": true,
+    "cases": 1152,
+    "scope": "extracted helpers and emulated slices; not Model routing"
+  },
+  "current_artifact_sha256": {
+    "build/native-cpu/projection-dot8-hidden-v1-tests/kernel_compare.cpp": "b779a0e400a887deff70cb75ac4c84f11fbb402f603fd007366ab521dfc751ca",
+    "build/native-cpu/projection-dot8-hidden-v1-tests/kernels.inc": "f10a8b5c5b700db6f1c6d8bff99bd1e0e92d3e51b2178d55281c0748a492cad7",
+    "build/native-cpu/projection-dot8-hidden-v1-source/core.cpp": "716f3bd33b0712084b503d45739920a0954efce0ee0d0efef9a15bee39540356",
+    "build/native-cpu/projection-dot8-hidden-v1-kernel-compare": "8ab927f1baece33bf819aebc330c5a916e4f7793e1a366881534ad4f2c9d689e"
+  },
+  "extracted_helpers_current_source_exact": true,
+  "limitations": [
+    "Hashes captured after run; this is not compile-time provenance attestation.",
+    "Root reported no captured stderr beyond shell missing-brew warning.",
+    "Finite standalone fixture does not cover complete Model routing, arbitrary inputs, thread publication or full-network quality.",
+    "No timing/performance claim."
+  ]
+}
