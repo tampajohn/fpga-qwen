@@ -1,0 +1,55 @@
+{
+  "completed": true,
+  "decision": "advance_to_full_qualification",
+  "advancement_gate_passed": true,
+  "geometric_mean_five_median_decode_ratios": 1.0862361154608118,
+  "every_median_request_at_least_point95": true,
+  "performance_claim_eligible": false,
+  "release_authorized": false,
+  "full_release_qualification": false,
+  "all_raw_pairs_retained": true,
+  "records": [
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-standard-discovery.json",
+      "archive": "reports/native-cpu-rowqueue-standard-discovery.json",
+      "sha256": "f345635364f847f466ee392df5e95fc577c278999ea9e3fa41d31d5171e097d6",
+      "bytes": 96317,
+      "captured_hash_matches": true
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-extended-discovery.json",
+      "archive": "reports/native-cpu-rowqueue-extended-discovery.json",
+      "sha256": "41ada0e256cc317de856f5c9de0f315b895d8e6b30f53b44ce2fc498433992d1",
+      "bytes": 325220,
+      "captured_hash_matches": true
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-discovery-controller.json",
+      "archive": "reports/native-cpu-rowqueue-discovery-controller.json",
+      "sha256": "bad161ce7f33f120cbdc958023bf35ff80b075b6df2808415364c2a048d17dbe",
+      "bytes": 7001,
+      "captured_hash_matches": true
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-discovery-decision.json",
+      "archive": "reports/native-cpu-rowqueue-discovery-decision.json",
+      "sha256": "ad8635169f1eca6f7376aa78ed81a2b32a245afa4be3625d00259fceacecd30c",
+      "bytes": 6509,
+      "captured_hash_matches": null
+    },
+    {
+      "source": "build/native-cpu/run_projection_rowqueue_discovery_v1.py",
+      "archive": "tools/experiments/native-projection-rowqueue/run_projection_rowqueue_discovery_v1.py",
+      "sha256": "45eedd0b7ee2c436d746205712ee487b4b523084795c5cee0024254bfb5fd817",
+      "bytes": 10737,
+      "captured_hash_matches": true
+    }
+  ],
+  "limitations": [
+    "Three pairs are exploratory; no confidence or performance claim.",
+    "Standard32 and extended128 are separate sequential runs, each baseline-first alternating three pairs.",
+    "All pairs and contexts retained; no block-size tuning, thresholds, affinity or exclusions.",
+    "Favorable triage requires full qualification and fresh independent confirmation before any release.",
+    "Known build20 absolute63/64 oracle failures remain unresolved."
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "completed": true,
+  "decision": "advance_to_full_qualification",
+  "advancement_gate_passed": true,
+  "geometric_mean_five_median_decode_ratios": 1.0862361154608118,
+  "every_median_request_at_least_point95": true,
+  "contexts": [
+    {
+      "profile": "short",
+      "context_tokens": 85,
+      "output_tokens": 32,
+      "raw_pairs": [
+        {
+          "round": 0,
+          "reference_before_candidate": true,
+          "ratios": {
+            "decode": 1.286547123709334,
+            "ttft": 1.009015635619668,
+            "request": 1.1944933300261888
+          }
+        },
+        {
+          "round": 1,
+          "reference_before_candidate": false,
+          "ratios": {
+            "decode": 1.3764477861174107,
+            "ttft": 0.9993251690949658,
+            "request": 1.2529047655114216
+          }
+        },
+        {
+          "round": 2,
+          "reference_before_candidate": true,
+          "ratios": {
+            "decode": 1.0946910835316341,
+            "ttft": 0.9929023126892702,
+            "request": 1.0626839025102606
+          }
+        }
+      ],
+      "median_paired_ratios": {
+        "decode": 1.286547123709334,
+        "ttft": 0.9993251690949658,
+        "request": 1.1944933300261888
+      }
+    },
+    {
+      "profile": "long",
+      "context_tokens": 452,
+      "output_tokens": 32,
+      "raw_pairs": [
+        {
+          "round": 0,
+          "reference_before_candidate": true,
+          "ratios": {
+            "decode": 1.0986195427237297,
+            "ttft": 1.039346326279399,
+            "request": 1.0597182537255139
+          }
+        },
+        {
+          "round": 1,
+          "reference_before_candidate": false,
+          "ratios": {
+            "decode": 1.075386047802113,
+            "ttft": 1.024318832842674,
+            "request": 1.0420791269252816
+          }
+        },
+        {
+          "round": 2,
+          "reference_before_candidate": true,
+          "ratios": {
+            "decode": 0.9778166402656557,
+            "ttft": 0.9719406859576335,
+            "request": 0.9740271858452063
+          }
+        }
+      ],
+      "median_paired_ratios": {
+        "decode": 1.075386047802113,
+        "ttft": 1.024318832842674,
+        "request": 1.0420791269252816
+      }
+    },
+    {
+      "profile": "context1024",
+      "context_tokens": 1024,
+      "output_tokens": 128,
+      "raw_pairs": [
+        {
+          "round": 0,
+          "reference_before_candidate": true,
+          "ratios": {
+            "decode": 0.9969556308164012,
+            "ttft": 0.977682814933361,
+            "request": 0.9867714779567246
+          }
+        },
+        {
+          "round": 1,
+          "reference_before_candidate": false,
+          "ratios": {
+            "decode": 1.0468446044904447,
+            "ttft": 0.9761444608531076,
+            "request": 1.0081652161752863
+          }
+        },
+        {
+          "round": 2,
+          "reference_before_candidate": true,
+          "ratios": {
+            "decode": 0.9707528943608434,
+            "ttft": 0.8357671012146671,
+            "request": 0.8974731655241202
+          }
+        }
+      ],
+      "median_paired_ratios": {
+        "decode": 0.9969556308164012,
+        "ttft": 0.9761444608531076,
+        "request": 0.9867714779567246
+      }
+    },
+    {
+      "profile": "context2048",
+      "context_tokens": 2048,
+      "output_tokens": 128,
+      "raw_pairs": [
+        {
+          "round": 0,
+          "reference_before_candidate": true,
+          "ratios": {
+            "decode": 1.1798283310364206,
+            "ttft": 0.9678559893627615,
+            "request": 1.0256719560836043
+          }
+        },
+        {
+          "round": 1,
+          "reference_before_candidate": false,
+          "ratios": {
+            "decode": 1.0525507904422704,
+            "ttft": 1.0182337451071417,
+            "request": 1.027779447313769
+          }
+        },
+        {
+          "round": 2,
+          "reference_before_candidate": true,
+          "ratios": {
+            "decode": 0.9577101884689175,
+            "ttft": 0.8481342683133762,
+            "request": 0.8769978373197259
+          }
+        }
+      ],
+      "median_paired_ratios": {
+        "decode": 1.0525507904422704,
+        "ttft": 0.9678559893627615,
+        "request": 1.0256719560836043
+      }
+    },
+    {
+      "profile": "context3968",
+      "context_tokens": 3968,
+      "output_tokens": 128,
+      "raw_pairs": [
+        {
+          "round": 0,
+          "reference_before_candidate": true,
+          "ratios": {
+            "decode": 1.3027900952067784,
+            "ttft": 0.9594533599528937,
+            "request": 1.0109857859542302
+          }
+        },
+        {
+          "round": 1,
+          "reference_before_candidate": false,
+          "ratios": {
+            "decode": 1.0416269384349972,
+            "ttft": 0.9639416321578941,
+            "request": 0.9766829294136736
+          }
+        },
+        {
+          "round": 2,
+          "reference_before_candidate": true,
+          "ratios": {
+            "decode": 1.0123628169350056,
+            "ttft": 1.0028390160415543,
+            "request": 1.004810618228711
+          }
+        }
+      ],
+      "median_paired_ratios": {
+        "decode": 1.0416269384349972,
+        "ttft": 0.9639416321578941,
+        "request": 1.004810618228711
+      }
+    }
+  ],
+  "raw_report_sha256": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-standard-discovery.json": "f345635364f847f466ee392df5e95fc577c278999ea9e3fa41d31d5171e097d6",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-extended-discovery.json": "41ada0e256cc317de856f5c9de0f315b895d8e6b30f53b44ce2fc498433992d1"
+  },
+  "controller_report_sha256": "bad161ce7f33f120cbdc958023bf35ff80b075b6df2808415364c2a048d17dbe",
+  "analyzer_sha256": "45eedd0b7ee2c436d746205712ee487b4b523084795c5cee0024254bfb5fd817",
+  "performance_claim_eligible": false,
+  "release_authorized": false,
+  "absolute_oracle_pass_claimed": false,
+  "limitations": [
+    "Three pairs are exploratory; no confidence or performance claim.",
+    "Standard32 and extended128 are separate sequential runs, each baseline-first alternating three pairs.",
+    "All pairs and contexts retained; no block-size tuning, thresholds, affinity or exclusions.",
+    "Favorable triage requires full qualification and fresh independent confirmation before any release.",
+    "Known build20 absolute63/64 oracle failures remain unresolved."
+  ]
+}

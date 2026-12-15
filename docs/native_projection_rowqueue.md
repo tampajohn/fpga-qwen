@@ -48,3 +48,35 @@ retained in the reports. Snapshots preserve original execution paths and are not
 relocated runnable controllers.
 
 Build20 remains the selected release; this candidate is not deployed.
+
+## Completed exploratory screen: proceed to full qualification
+
+The complete [standard32](../reports/native-cpu-rowqueue-standard-discovery.json)
+and [extended128](../reports/native-cpu-rowqueue-extended-discovery.json) reports
+retain all three alternating pairs per context. The [decision record](../reports/native-cpu-rowqueue-discovery-decision.json)
+applies the fixed triage rule: the geometric mean of the five median paired
+decode ratios was **1.086236**, and every median complete-request ratio was at
+least 0.95. This permits further qualification; it does not establish a speedup.
+
+| Prompt tokens | Decode median ratio | TTFT median ratio | Complete-request median ratio |
+|---:|---:|---:|---:|
+|85|1.2865|0.9993|1.1945|
+|452|1.0754|1.0243|1.0421|
+|1024|0.9970|0.9761|0.9868|
+|2048|1.0526|0.9679|1.0257|
+|3968|1.0416|0.9639|1.0048|
+
+Ratios above 1 favor the candidate. These are medians of paired ratios, not
+quotients of aggregate medians. The 1024-token median decode/request result and
+several TTFT medians remain unfavorable. Individual pairs include slower requests
+at 452/1024/2048/3968; none were removed. Standard and extended suites ran
+sequentially, each starting baseline first. Three pairs and uncontrolled host
+activity do not support confidence, equivalence or general performance claims.
+
+The [controller report](../reports/native-cpu-rowqueue-discovery-controller.json)
+and [discovery archive](../reports/native-cpu-rowqueue-discovery-archive.json) bind
+the frozen source and full raw reports without modifying their contents. The next
+step is full functional qualification followed, if it passes, by an independent
+confirmation. No exploratory samples will be pooled into that confirmation; no
+block-size or context-threshold tuning follows from these results. Build20 remains
+the selected release; the row queue is not deployed.
