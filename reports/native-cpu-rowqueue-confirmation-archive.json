@@ -1,0 +1,59 @@
+{
+  "completed": true,
+  "status": "parked_for_promotion",
+  "primary_gain_detected": true,
+  "regression_bound_passed": false,
+  "advance_to_next_evaluation": false,
+  "release_authorized": false,
+  "absolute_oracle_pass_claimed": false,
+  "records": [
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-standard-confirmation.json",
+      "source_sha256": "254cd5c77136a9284ea49c55012f586419647d12deec39b9bf66aa37b0389068",
+      "archive": "reports/native-cpu-rowqueue-standard-confirmation.json",
+      "archive_sha256": "254cd5c77136a9284ea49c55012f586419647d12deec39b9bf66aa37b0389068"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-extended-confirmation.json",
+      "source_sha256": "2b5e875ce31c839a531d505af7885960e9008472d8b1995ff8552e5715f7aec0",
+      "archive": "reports/native-cpu-rowqueue-extended-confirmation.json",
+      "archive_sha256": "2b5e875ce31c839a531d505af7885960e9008472d8b1995ff8552e5715f7aec0"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-confirmation-controller.json",
+      "source_sha256": "fa280c1ef59ffda500825821ff8043e834920f3a46dac437ac7024c3e2decba6",
+      "archive": "reports/native-cpu-rowqueue-confirmation-controller.json",
+      "archive_sha256": "fa280c1ef59ffda500825821ff8043e834920f3a46dac437ac7024c3e2decba6"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-confirmation-analysis.json",
+      "source_sha256": "0f132c03b1d6f09454ec2f85dc264271e9f5c9ef9eee92d2df76ab1cc530eacb",
+      "archive": "reports/native-cpu-rowqueue-confirmation-analysis.json",
+      "archive_sha256": "0f132c03b1d6f09454ec2f85dc264271e9f5c9ef9eee92d2df76ab1cc530eacb"
+    },
+    {
+      "source": "build/native-cpu/rowqueue_confirmation_design_v1.md",
+      "source_sha256": "474f4e135856817c8d68c48dd7a973b3582d51ad13baa2f093eb6b8499c0559b",
+      "archive": "tools/experiments/native-projection-rowqueue/rowqueue_confirmation_design_v1.md",
+      "archive_sha256": "474f4e135856817c8d68c48dd7a973b3582d51ad13baa2f093eb6b8499c0559b"
+    },
+    {
+      "source": "build/native-cpu/run_projection_rowqueue_confirmation_v1.py",
+      "source_sha256": "a643f2ca028ef1231886079ff6b7e61e22b2d7ce3df32c59c21a37888830c501",
+      "archive": "tools/experiments/native-projection-rowqueue/run_projection_rowqueue_confirmation_v1.py",
+      "archive_sha256": "a643f2ca028ef1231886079ff6b7e61e22b2d7ce3df32c59c21a37888830c501"
+    },
+    {
+      "source": "build/native-cpu/analyze_projection_rowqueue_confirmation_v1.py",
+      "source_sha256": "3b50d450052d60a722350d18b5b25f7bcc4427b71cdcac0654876e66d767281b",
+      "archive": "tools/experiments/native-projection-rowqueue/analyze_projection_rowqueue_confirmation_v1.py",
+      "archive_sha256": "3b50d450052d60a722350d18b5b25f7bcc4427b71cdcac0654876e66d767281b"
+    }
+  ],
+  "limitations": [
+    "Positive aggregate result is retained; failed regression bounds at85/1024/2048 prevent advancement under the preset criterion.",
+    "This is not evidence of universal slowdown. No context threshold or block policy was retuned.",
+    "All20 pairs per separate suite are preserved, without discovery pooling or outlier removal.",
+    "No new tuned-llama or browser-release performance claim; selected build20 unchanged."
+  ]
+}

@@ -1,5 +1,11 @@
 # Experimental projection row queue
 
+**Parked for promotion after independent confirmation.** The five-context
+aggregate decode ratio was1.0603 with95% interval[1.0090,1.1085], but the preset
+per-context regression bounds were not met. Build20 remains selected. This is
+positive aggregate evidence with unresolved context-specific risks, not a
+universal slowdown. The complete result and all metric intervals appear below.
+
 This isolated build20 candidate changes how workers claim ordinary single-token
 projection rows. Each job has one atomic cursor: workers claim fixed blocks of
 64 rows for hidden projections or 256 rows for the vocabulary head. The physical
@@ -57,7 +63,7 @@ binds the final lifecycle, seeded and qualification reports to the initial,
 exact-matrix and completed lifecycle-stage inventories. The
 [confirmation design](../tools/experiments/native-projection-rowqueue/rowqueue_confirmation_design_v1.md)
 specifies twenty fresh paired rounds per standard/extended suite, separate from
-the exploratory observations. Confirmation has not yet established a result.
+the exploratory observations. Both suites completed; the result is below.
 
 Build20 remains the selected release; this candidate is not deployed.
 
@@ -87,8 +93,51 @@ activity do not support confidence, equivalence or general performance claims.
 
 The [controller report](../reports/native-cpu-rowqueue-discovery-controller.json)
 and [discovery archive](../reports/native-cpu-rowqueue-discovery-archive.json) bind
-the frozen source and full raw reports without modifying their contents. The next
-step is independent confirmation after completed functional qualification.
-No exploratory samples will be pooled into that confirmation; no
+the frozen source and full raw reports without modifying their contents.
+Independent confirmation followed completed functional qualification.
+No exploratory samples were pooled into that confirmation; no
 block-size or context-threshold tuning follows from these results. Build20 remains
 the selected release; the row queue is not deployed.
+
+## Independent confirmation: aggregate gain, advancement gate failed
+
+The complete [standard32](../reports/native-cpu-rowqueue-standard-confirmation.json)
+and [extended128](../reports/native-cpu-rowqueue-extended-confirmation.json) runs
+each retained20 fresh paired rounds. The
+[frozen analysis](../reports/native-cpu-rowqueue-confirmation-analysis.json) found
+an equal-weight geometric mean of five context median decode ratios of
+**1.0603437**, with95% percentile interval **[1.0089501,1.1084954]**. This supports
+an aggregate gain for this measured comparison; it is not a universal6% gain or
+a comparison against llama.
+
+Every table cell gives the median paired speed ratio followed by its99% interval.
+Ratios above1 favor the candidate. Decode uses candidate/reference throughput;
+TTFT and request use reference/candidate latency.
+
+| Prompt tokens | Decode ratio [99% interval] | TTFT ratio [99% interval] | Request ratio [99% interval] |
+|---:|---:|---:|---:|
+|85|0.9870 [0.8698,1.0640]|1.0060 [0.9420,1.0958]|0.9903 [0.9011,1.0529]|
+|452|1.0903 [1.0103,1.3615]|0.9987 [0.9366,1.0586]|1.0223 [1.0045,1.2472]|
+|1024|1.0391 [0.9258,1.1484]|1.0037 [0.9746,1.0263]|1.0103 [0.9567,1.0651]|
+|2048|0.9992 [0.8369,1.1347]|0.9916 [0.9720,1.0079]|0.9775 [0.9419,1.0379]|
+|3968|1.1998 [1.0086,1.4840]|0.9993 [0.9858,1.0129]|1.0270 [0.9809,1.0755]|
+
+The frozen advancement rule required the primary95% lower bound above1 and
+**every decode and request99% lower bound above0.95**. The first condition passed.
+The second failed at85 tokens for decode/request,1024 for decode, and2048 for
+decode/request. These intervals leave material regressions unexcluded; they do
+not prove those regressions occur universally. TTFT intervals are reported in
+full and were not part of that advancement rule.
+
+The analyzer resamples whole paired rounds jointly within each suite and draws
+the two sequential suites independently. Five99% intervals give nominal95%
+Bonferroni coverage within each metric family, not simultaneous coverage across
+all three families. Twenty pairs and percentile bootstrap do not eliminate
+host activity, thermal, placement, sleep or cross-suite dependence. All observations
+remain included and no discovery samples enter the confirmation estimates.
+
+The [confirmation archive](../reports/native-cpu-rowqueue-confirmation-archive.json)
+binds both raw reports, controller, analysis and frozen sources. The candidate is
+**parked for promotion under the preregistered criteria**. No retuned context
+threshold, block size, selective rerun or release follows from this result.
+Work continues on the separate eight-row projection candidate.

@@ -10,22 +10,14 @@ runs, numerical calculations and benchmarks run serially under the browser-visib
 benchmark guard. Candidates use isolated source/build directories; live sources
 and release defaults change only after validation.
 
-The current source hypotheses target projections, where buffered profiling found
-most short-context model wall time:
+The current candidate targets projections, where buffered profiling found most
+short-context model wall time. The **eight-row hidden-projection kernel** shares
+activation loads across eight rows while retaining each output's arithmetic
+order, original static scheduling and vocabulary kernel. It is separate from the
+row queue and attention-worker experiments; their timing results are not pooled
+or multiplied into a predicted benefit.
 
-1. **Fixed projection row queue.** Workers claim 64-row hidden-projection blocks
-   and 256-row vocabulary blocks through a per-job cursor. This tests scheduling
-   without changing physical worker counts or per-output arithmetic. Full relative
-   qualification and a fixed five-context exploratory screen passed their gates.
-   Independent confirmation remains required; no block-size tuning or context
-   threshold is selected.
-2. **Eight-row hidden-projection kernel.** A separate isolated candidate shares
-   activation loads across eight rows while retaining each output's arithmetic
-   order, original static scheduling and vocabulary kernel. Register pressure and
-   spills must be inspected before assuming any benefit. It is not composed with
-   the row queue or attention-worker experiments.
-
-The attention-worker, greedy-selector and numerical-repair investigations below
+The rowqueue, attention-worker, greedy-selector and numerical-repair investigations below
 are parked. Their evidence remains useful, but they are not ongoing release work.
 
 Every candidate needs source/binary-bound correctness evidence before performance
@@ -52,11 +44,13 @@ rollback artifacts, current documentation and published evidence.
 - The [projection row queue](native_projection_rowqueue.md) passed its standalone
   concurrency test, compiled arithmetic inspection, full 100-array relative
   comparison, B2 API36, prefix28, suffix35+7, CLI5, conversation trajectories and
-  seeded streams. Strict answer scores remain4/9 and10/18. Its three-pair exploratory
-  screen met the fixed advancement rule: geometric mean decode ratio 1.086236,
-  with all median request ratios at least 0.95. This is promising exploratory
-  evidence, not an established speedup: unfavorable contexts/pairs are retained,
-  and independent confirmation remains required.
+  seeded streams. Strict answer scores remain4/9 and10/18. Independent20-pair
+  confirmation found aggregate decode ratio1.0603 with95% interval[1.0090,1.1085],
+  preserving a positive measured aggregate result. However, the preset decode/request
+  regression bounds failed at85/1024/2048; the candidate is parked for promotion.
+  This is unresolved context-specific uncertainty, not universal slowdown. All
+  context/metric99% intervals and raw pairs remain available, and no context
+  threshold was retuned.
   The [eight-row hidden-projection alternative](native_projection_dot8.md) passed
   compiled inspection, an extracted-helper fixture and an initial 16-array check
   on one 85-token prompt. It remains queued, without full qualification or timing.
