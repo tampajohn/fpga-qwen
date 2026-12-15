@@ -5,29 +5,27 @@ FP16 weights/KV, unchanged numerical limits, and original kernels. It does not
 restart the previous four-hour timebox or imply that inherited numerical failures
 have been fixed.
 
-Three investigations run in parallel at the source/review level. Builds, model
+Investigations run in parallel at the source/review level. Builds, model
 runs, numerical calculations and benchmarks run serially under the browser-visible
 benchmark guard. Candidates use isolated source/build directories; live sources
 and release defaults change only after validation.
 
-1. **Operation-specific worker scheduling.** The earlier same-binary 8-versus-12
-   test improved near-4K decode but regressed the 452-token complete request.
-   Investigate eight useful workers for ordinary B1 attention while retaining
-   twelve for projections and the vocabulary head. This is a new hypothesis,
-   not an extrapolated gain or an adaptive context threshold. Inspect publication,
-   completion, exception and empty-range handling before compiling. Measure a
-   held-out context grid as well as historical workloads; freeze the policy before
-   measurements and retain all results.
-2. **Numerical diagnosis before finer prefix blocks.** Existing traces locate
-   the first batch/sequential divergence at layer-zero Q/K/V projections after
-   identical normalized inputs. Better local projection error did not resolve
-   every full-network fixture. Analyze FP16 KV rounding and matched-input attention
-   perturbations before proposing another arithmetic change. Diagnostic references
-   do not replace the independent network oracle or its fixed acceptance limits.
-3. **Decode overhead.** Inspect protocol round trips, sampling, and worker
-   synchronization. Measure components before changing streaming or cancellation
-   semantics. Any amortized protocol must preserve per-token output, EOS, seeded
-   sampling, suffix verification and cancellation behavior.
+The current source hypotheses target projections, where buffered profiling found
+most short-context model wall time:
+
+1. **Fixed projection row queue.** Workers claim 64-row hidden-projection blocks
+   and 256-row vocabulary blocks through a per-job cursor. This tests scheduling
+   without changing physical worker counts or per-output arithmetic. Correctness
+   qualification precedes a fixed five-context exploratory screen; no block-size
+   tuning or context threshold is selected from results.
+2. **Eight-row hidden-projection kernel.** A separate source-only candidate shares
+   activation loads across eight rows while retaining each output's arithmetic
+   order, original static scheduling and vocabulary kernel. Register pressure and
+   spills must be inspected before assuming any benefit. It is not composed with
+   the row queue or attention-worker experiments.
+
+The attention-worker, greedy-selector and numerical-repair investigations below
+are parked. Their evidence remains useful, but they are not ongoing release work.
 
 Every candidate needs source/binary-bound correctness evidence before performance
 claims. Arithmetic-preserving changes must retain exact baseline trajectories,
@@ -50,10 +48,10 @@ rollback artifacts, current documentation and published evidence.
   ratio 0.9294, 95% interval [0.8402, 1.0061]. The run spanned long gaps and
   substantial host activity; all observations are retained. This candidate is
   parked, with no context threshold fitted or promotion authorized.
-- Fresh buffered component profiles locate most short-context model wall time
-  in projection phases. An independent row-block scheduling hypothesis will
-  test load distribution without changing per-output arithmetic or assuming
-  particular core placement.
+- The [projection row queue](native_projection_rowqueue.md) passed its standalone
+  concurrency test, compiled arithmetic inspection and initial 36-array full-logit
+  comparison, plus the full 36-case B2 API matrix. Exploratory timing is next.
+  The eight-row hidden-projection alternative remains source-only.
 - [Controlled numerical diagnostics](native_kv_rounding_diagnosis.md) reproduce
   the native and oracle operations exactly on captured inputs. Smaller local
   discrepancies and fewer changed FP16 bins did not consistently improve error

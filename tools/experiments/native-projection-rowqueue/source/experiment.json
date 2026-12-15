@@ -1,0 +1,25 @@
+{
+  "prepared_only": true,
+  "executed": false,
+  "base_build": "build-20",
+  "baseline_source_sha256": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/engine/core.cpp": "e9e07fad8f5f5930eb8fb05f4cfa9eb736a544ae44685660747c25f918fcd884",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/engine/core.hpp": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/engine/main.cpp": "4d9b8ef4bba56188e2fd456ac2fa15f520209c5e958e7b19c16f7dedb04f9e47"
+  },
+  "source_sha256": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-source/core.cpp": "136b6b0a515408cecdd68999e54400605d02fa53e98cbd2cbe80692dca67f9cc",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-source/core.hpp": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-source/main.cpp": "4d9b8ef4bba56188e2fd456ac2fa15f520209c5e958e7b19c16f7dedb04f9e47"
+  },
+  "policy": "Fixed64-row blocks for B1 hidden projections/grouped projections;256-row blocks for vocabulary head. No context threshold, sweep, affinity, calibration or worker-count change.",
+  "scope": "No Pool change; callback ignores static ranges and claims via one cacheline-isolated relaxed atomic per job. B>1 SGEMM/fallback and B2 paths unchanged. Final B1 vocabulary head also runs after prefill with its existing6-worker pool.",
+  "limitations": [
+    "Projection wall dominance does not prove static-core imbalance; this is an exploratory scheduling hypothesis.",
+    "O/down have only16blocks at64 rows, limiting balancing granularity.",
+    "Approximately5970 useful claims/token plus up to1692 terminal claims with12workers; shared cursor traffic is new overhead.",
+    "All physical workers still acknowledge completion; late wakeups/park waits are not removed.",
+    "Rows stream contiguously inside each block but static per-worker ownership is not preserved across calls.",
+    "Requires full relative gates; does not repair known baseline63/64 absolute oracle failures."
+  ]
+}

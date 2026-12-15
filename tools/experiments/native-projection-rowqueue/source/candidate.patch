@@ -1,0 +1,47 @@
+--- a/engine/core.cpp
++++ b/engine/core.cpp
+@@ -105,6 +105,19 @@
+         job_=nullptr;job_context_=nullptr;if(error_)std::rethrow_exception(error_);
+     }
+ };
++// Fixed row blocks; relaxed fetch_add assigns unique disjoint ranges.
++// Existing Pool publication/completion owns all callback/cursor lifetimes.
++template<class Fn> void projection_blocks(Pool& pool,size_t rows,size_t block,Fn fn) {
++    struct alignas(128) Cursor {std::atomic<size_t> next{0};};
++    Cursor cursor;
++    pool.run(rows,[&](size_t,size_t,int worker){
++        for(;;) {
++            const size_t begin=cursor.next.fetch_add(block,std::memory_order_relaxed);
++            if(begin>=rows)break;
++            fn(begin,std::min(rows,begin+block),worker);
++        }
++    });
++}
+ struct Mapping {
+     void* data=MAP_FAILED;size_t length=0;
+     explicit Mapping(const std::string& path) {
+@@ -293,11 +306,13 @@
+         if(batch>1&&!w.wide.empty()) {
+             cblas_sgemm(CblasRowMajor,CblasNoTrans,CblasTrans,batch,w.rows,w.cols,1.0f,x,w.cols,w.wide.data(),w.cols,0.0f,y,w.rows);
+         } else {
+-            pool.run(size_t(batch)*w.rows,[&](size_t begin,size_t end,int){
++            auto rows=[&](size_t begin,size_t end,int){
+                 size_t i=begin;
+                 if(batch==1)for(;i+4<=end;i+=4)dot4(x,w.half+i*w.cols,w.cols,y+i);
+                 for(;i<end;++i)y[i]=dot(x+(i/w.rows)*w.cols,w.half+(i%w.rows)*w.cols,w.cols);
+-            });
++            };
++            if(batch==1)projection_blocks(pool,w.rows,w.rows==vocabulary?256:64,rows);
++            else pool.run(size_t(batch)*w.rows,rows);
+         }
+     }
+     // Independent projections sharing one input can share one worker launch.
+@@ -306,7 +321,7 @@
+                                           const float* input,
+                                           const std::array<float*,N>& outputs,Pool& pool) {
+         size_t total=0;for(const Tensor* w:weights)total+=w->rows;
+-        pool.run(total,[&](size_t begin,size_t end,int){
++        projection_blocks(pool,total,64,[&](size_t begin,size_t end,int){
+             size_t offset=0;
+             for(size_t segment=0;segment<N;++segment) {
+                 const Tensor& w=*weights[segment];const size_t limit=offset+w.rows;

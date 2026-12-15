@@ -1,0 +1,275 @@
+{
+  "completed": true,
+  "candidate_live": false,
+  "performance_measured": false,
+  "initial_relative_arrays": 36,
+  "api_cases": 36,
+  "full_release_qualification": false,
+  "absolute_oracle_pass_claimed": false,
+  "records": [
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-source/candidate.patch",
+      "source_sha256": "37e79f52fe8c0c7800a348f21be1deebb3962eaf71fd0555693deb2a3751b25a",
+      "archive": "tools/experiments/native-projection-rowqueue/source/candidate.patch",
+      "archive_sha256": "37e79f52fe8c0c7800a348f21be1deebb3962eaf71fd0555693deb2a3751b25a"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-source/core.cpp",
+      "source_sha256": "136b6b0a515408cecdd68999e54400605d02fa53e98cbd2cbe80692dca67f9cc",
+      "archive": "tools/experiments/native-projection-rowqueue/source/core.cpp",
+      "archive_sha256": "136b6b0a515408cecdd68999e54400605d02fa53e98cbd2cbe80692dca67f9cc"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-source/core.hpp",
+      "source_sha256": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357",
+      "archive": "tools/experiments/native-projection-rowqueue/source/core.hpp",
+      "archive_sha256": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-source/design.md",
+      "source_sha256": "f76d4b43fef4a3ff040fbceedbb6c3525bf75985a6e899026753fcfb96718d62",
+      "archive": "tools/experiments/native-projection-rowqueue/source/design.md",
+      "archive_sha256": "f76d4b43fef4a3ff040fbceedbb6c3525bf75985a6e899026753fcfb96718d62"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-source/experiment.json",
+      "source_sha256": "a267786e00c6cc97dddf95ed799090f8957cd48eb885fa5a1d76e6d101c0f3bd",
+      "archive": "tools/experiments/native-projection-rowqueue/source/experiment.json",
+      "archive_sha256": "a267786e00c6cc97dddf95ed799090f8957cd48eb885fa5a1d76e6d101c0f3bd"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-source/main.cpp",
+      "source_sha256": "4d9b8ef4bba56188e2fd456ac2fa15f520209c5e958e7b19c16f7dedb04f9e47",
+      "archive": "tools/experiments/native-projection-rowqueue/source/main.cpp",
+      "archive_sha256": "4d9b8ef4bba56188e2fd456ac2fa15f520209c5e958e7b19c16f7dedb04f9e47"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-tests/preparation.json",
+      "source_sha256": "a3f9d18131fd1d4eb9fc3cc2bccf48848231ad8b681d6a04b4ca0cccc6c2f60d",
+      "archive": "tools/experiments/native-projection-rowqueue/tests/preparation.json",
+      "archive_sha256": "a3f9d18131fd1d4eb9fc3cc2bccf48848231ad8b681d6a04b4ca0cccc6c2f60d"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-tests/rowqueue_stress.cpp",
+      "source_sha256": "e9d5d45f54fbe18ec0a292f4ab2c8b7c46dfd616ce842a9a5eb42e5ab04813f6",
+      "archive": "tools/experiments/native-projection-rowqueue/tests/rowqueue_stress.cpp",
+      "archive_sha256": "e9d5d45f54fbe18ec0a292f4ab2c8b7c46dfd616ce842a9a5eb42e5ab04813f6"
+    },
+    {
+      "source": "build/native-cpu/prepare-projection-rowqueue-v1.py",
+      "source_sha256": "59fa82ebac3464eced0dbef51b77763adfc72945ea9d747b5cd9cb95ce157deb",
+      "archive": "tools/experiments/native-projection-rowqueue/prepare-projection-rowqueue-v1.py",
+      "archive_sha256": "59fa82ebac3464eced0dbef51b77763adfc72945ea9d747b5cd9cb95ce157deb"
+    },
+    {
+      "source": "build/native-cpu/run_projection_rowqueue_validation_v1.py",
+      "source_sha256": "4ceaa02bebeb71eeee720eb26a7eac951cb2e6fa997e9c3e10701697e1b4c9a8",
+      "archive": "tools/experiments/native-projection-rowqueue/run_projection_rowqueue_validation_v1.py",
+      "archive_sha256": "4ceaa02bebeb71eeee720eb26a7eac951cb2e6fa997e9c3e10701697e1b4c9a8"
+    },
+    {
+      "source": "build/native-cpu/inspect_projection_rowqueue_assembly_v1.py",
+      "source_sha256": "6de08ab419d6cf1536597fdf854dd3bc48650dad3db059bca1b042274389101d",
+      "archive": "tools/experiments/native-projection-rowqueue/inspect_projection_rowqueue_assembly_v1.py",
+      "archive_sha256": "6de08ab419d6cf1536597fdf854dd3bc48650dad3db059bca1b042274389101d"
+    },
+    {
+      "source": "build/native-cpu/run_projection_rowqueue_discovery_v1.py",
+      "source_sha256": "45eedd0b7ee2c436d746205712ee487b4b523084795c5cee0024254bfb5fd817",
+      "archive": "tools/experiments/native-projection-rowqueue/run_projection_rowqueue_discovery_v1.py",
+      "archive_sha256": "45eedd0b7ee2c436d746205712ee487b4b523084795c5cee0024254bfb5fd817"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-build/manifest.json",
+      "source_sha256": "e791014ad7e2e3d021636b8b08ce089d09d928a600bce2de5bf3a42c8ad2f7a1",
+      "archive": "reports/native-cpu-rowqueue-build.json",
+      "archive_sha256": "e791014ad7e2e3d021636b8b08ce089d09d928a600bce2de5bf3a42c8ad2f7a1"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-stress-observation.json",
+      "source_sha256": "05470b7117ac3a74da70e360003521b39eb3ec3f9bd789f50792c71248d7972f",
+      "archive": "reports/native-cpu-rowqueue-stress-observation.json",
+      "archive_sha256": "05470b7117ac3a74da70e360003521b39eb3ec3f9bd789f50792c71248d7972f"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-assembly-review.json",
+      "source_sha256": "cb6b300b276cea92d0272650ae68169cfc20d6cf0bb5cbc59fa6aea06918f66d",
+      "archive": "reports/native-cpu-rowqueue-assembly-review.json",
+      "archive_sha256": "cb6b300b276cea92d0272650ae68169cfc20d6cf0bb5cbc59fa6aea06918f66d"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-validation.json",
+      "source_sha256": "c739ef103c3026b7ff41983e1a45ca8fadc4409a9de14d641f4da9b930bd7789",
+      "archive": "reports/native-cpu-rowqueue-initial-validation.json",
+      "archive_sha256": "c739ef103c3026b7ff41983e1a45ca8fadc4409a9de14d641f4da9b930bd7789"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-exact.json",
+      "source_sha256": "7132863fbec5962d25abe5f07b8346619d27d8129e0275bcb698d50e3fbfe4a8",
+      "archive": "reports/native-cpu-rowqueue-initial-exact.json",
+      "archive_sha256": "7132863fbec5962d25abe5f07b8346619d27d8129e0275bcb698d50e3fbfe4a8"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-verify-api/report.json",
+      "source_sha256": "6c272fcb2764fab8e4a4026d2ec03daea7c0666336789f073b4e3027d67c793d",
+      "archive": "reports/native-cpu-rowqueue-verify-api.json",
+      "archive_sha256": "6c272fcb2764fab8e4a4026d2ec03daea7c0666336789f073b4e3027d67c793d"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-build/build.log",
+      "source_sha256": "d4f61d9ab9d3ef3fe41187dcfd5d3e480f8039a0e39b82608100106f31447d15",
+      "archive": "tools/experiments/native-projection-rowqueue/build.log",
+      "archive_sha256": "d4f61d9ab9d3ef3fe41187dcfd5d3e480f8039a0e39b82608100106f31447d15"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-verify-api/build.log",
+      "source_sha256": "9c0869bfe6fbcfb517da11b79978a63304801656a52c12cd66835dfd674a32ae",
+      "archive": "tools/experiments/native-projection-rowqueue/api-logs/build.log",
+      "archive_sha256": "9c0869bfe6fbcfb517da11b79978a63304801656a52c12cd66835dfd674a32ae"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-verify-api/workers-1.log",
+      "source_sha256": "9a7bde8cf6ac9be2f3d8f2e49e29b679bebb67d4948719d0c89b3dfe145f410b",
+      "archive": "tools/experiments/native-projection-rowqueue/api-logs/workers-1.log",
+      "archive_sha256": "9a7bde8cf6ac9be2f3d8f2e49e29b679bebb67d4948719d0c89b3dfe145f410b"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-verify-api/workers-1.stderr.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive": "tools/experiments/native-projection-rowqueue/api-logs/workers-1.stderr.log",
+      "archive_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-verify-api/workers-12.log",
+      "source_sha256": "adc1407130e2c0cdef0ed43cba3db99e807775264234be986f4a8361274f0294",
+      "archive": "tools/experiments/native-projection-rowqueue/api-logs/workers-12.log",
+      "archive_sha256": "adc1407130e2c0cdef0ed43cba3db99e807775264234be986f4a8361274f0294"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-verify-api/workers-12.stderr.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive": "tools/experiments/native-projection-rowqueue/api-logs/workers-12.stderr.log",
+      "archive_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-verify-api/workers-64.log",
+      "source_sha256": "eb82d0378473574fa4ff527d5c0b195239dbe73a428fddfd9ec6ce5f7af39d73",
+      "archive": "tools/experiments/native-projection-rowqueue/api-logs/workers-64.log",
+      "archive_sha256": "eb82d0378473574fa4ff527d5c0b195239dbe73a428fddfd9ec6ce5f7af39d73"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-verify-api/workers-64.stderr.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive": "tools/experiments/native-projection-rowqueue/api-logs/workers-64.stderr.log",
+      "archive_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/report.json",
+      "source_sha256": "43f25aaa897e19ee8aa17754fe3fb7ac4d91762c57c2866e47ff6dedbf306b8d",
+      "archive": "reports/native-cpu-rowqueue-initial-85-reference.json",
+      "archive_sha256": "43f25aaa897e19ee8aa17754fe3fb7ac4d91762c57c2866e47ff6dedbf306b8d"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-85-candidate-logits/report.json",
+      "source_sha256": "28902ec6d5019bc2bb7ea3832848fac4979b1f0e5845a935c8d435c7b00b6359",
+      "archive": "reports/native-cpu-rowqueue-initial-85-candidate.json",
+      "archive_sha256": "28902ec6d5019bc2bb7ea3832848fac4979b1f0e5845a935c8d435c7b00b6359"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-452-reference-logits/report.json",
+      "source_sha256": "76d2db04ee9d4793eb29f0b76a9ddab2c97acb14f85be0fea14c71a962ceecc8",
+      "archive": "reports/native-cpu-rowqueue-initial-452-reference.json",
+      "archive_sha256": "76d2db04ee9d4793eb29f0b76a9ddab2c97acb14f85be0fea14c71a962ceecc8"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-452-candidate-logits/report.json",
+      "source_sha256": "8726843dea79f72fd0c07ef09f8b65480331000a1728fa0bec0b9f0dca6a7281",
+      "archive": "reports/native-cpu-rowqueue-initial-452-candidate.json",
+      "archive_sha256": "8726843dea79f72fd0c07ef09f8b65480331000a1728fa0bec0b9f0dca6a7281"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-1024-reference-logits/report.json",
+      "source_sha256": "6f8fa3141a748144c4875d925be023fa10751bc29ad49c84ddf119a4edb4952f",
+      "archive": "reports/native-cpu-rowqueue-initial-1024-reference.json",
+      "archive_sha256": "6f8fa3141a748144c4875d925be023fa10751bc29ad49c84ddf119a4edb4952f"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-1024-candidate-logits/report.json",
+      "source_sha256": "65b96135bd7ea8ea3916c862fb17d6f1b205d2044c09ef847a866284a3eabdd2",
+      "archive": "reports/native-cpu-rowqueue-initial-1024-candidate.json",
+      "archive_sha256": "65b96135bd7ea8ea3916c862fb17d6f1b205d2044c09ef847a866284a3eabdd2"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-2048-reference-logits/report.json",
+      "source_sha256": "8ee1ca74100660e9e3f86886a0e76aaab25fc2dba6b352eab5e65514bf38e3b2",
+      "archive": "reports/native-cpu-rowqueue-initial-2048-reference.json",
+      "archive_sha256": "8ee1ca74100660e9e3f86886a0e76aaab25fc2dba6b352eab5e65514bf38e3b2"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-2048-candidate-logits/report.json",
+      "source_sha256": "c96db8c52eb583fc12e650725457cdb9eb410a5f2901bf38041a7da6752155e3",
+      "archive": "reports/native-cpu-rowqueue-initial-2048-candidate.json",
+      "archive_sha256": "c96db8c52eb583fc12e650725457cdb9eb410a5f2901bf38041a7da6752155e3"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-3968-reference-logits/report.json",
+      "source_sha256": "6d02a811efbc98cb0c38e902ca579f3dfe3fb1d2d7df5f6f6b1d9ee229fea667",
+      "archive": "reports/native-cpu-rowqueue-initial-3968-reference.json",
+      "archive_sha256": "6d02a811efbc98cb0c38e902ca579f3dfe3fb1d2d7df5f6f6b1d9ee229fea667"
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-3968-candidate-logits/report.json",
+      "source_sha256": "240c49a8bb4f4f489309668f481aa049bc029b45a3090c3cc396bae35c5a47e4",
+      "archive": "reports/native-cpu-rowqueue-initial-3968-candidate.json",
+      "archive_sha256": "240c49a8bb4f4f489309668f481aa049bc029b45a3090c3cc396bae35c5a47e4"
+    },
+    {
+      "source": "tools/capture_native_cpu_logits.py",
+      "source_sha256": "0734158bf38e8a8d34cc43655a58d56bc206f09ce2e8e569e2c14707232205de",
+      "archive": "tools/experiments/native-projection-rowqueue/validation-helpers/capture_native_cpu_logits.py",
+      "archive_sha256": "0734158bf38e8a8d34cc43655a58d56bc206f09ce2e8e569e2c14707232205de"
+    },
+    {
+      "source": "tools/compare_native_cpu_captures.py",
+      "source_sha256": "63669a5601cda5f75f1ff1814d290a0e38f1790e4b1980fd898f726609df71d5",
+      "archive": "tools/experiments/native-projection-rowqueue/validation-helpers/compare_native_cpu_captures.py",
+      "archive_sha256": "63669a5601cda5f75f1ff1814d290a0e38f1790e4b1980fd898f726609df71d5"
+    },
+    {
+      "source": "tools/native_cpu_chat.py",
+      "source_sha256": "154729079992e9c8c0df6e43077789ea73b8f85decb0a000f40e4cc3853b5882",
+      "archive": "tools/experiments/native-projection-rowqueue/validation-helpers/native_cpu_chat.py",
+      "archive_sha256": "154729079992e9c8c0df6e43077789ea73b8f85decb0a000f40e4cc3853b5882"
+    },
+    {
+      "source": "tools/benchmark_guard.py",
+      "source_sha256": "f41def8aa43339a14e681bbaa70cfac3270ebc0e91d2c8d0c7b087275620391c",
+      "archive": "tools/experiments/native-projection-rowqueue/validation-helpers/benchmark_guard.py",
+      "archive_sha256": "f41def8aa43339a14e681bbaa70cfac3270ebc0e91d2c8d0c7b087275620391c"
+    },
+    {
+      "source": "tools/benchmark_native_phase0.py",
+      "source_sha256": "2072dff376baf6e0476c7beddfae311483ea2a15a3af54af8622ad8bbbe17b7e",
+      "archive": "tools/experiments/native-projection-rowqueue/validation-helpers/benchmark_native_phase0.py",
+      "archive_sha256": "2072dff376baf6e0476c7beddfae311483ea2a15a3af54af8622ad8bbbe17b7e"
+    },
+    {
+      "source": "tools/check_native_verify.py",
+      "source_sha256": "4a2e84d35ac41c5d22990d450361f1b9df03a6859a64f9c1bdf84519212d970f",
+      "archive": "tools/experiments/native-projection-rowqueue/validation-helpers/check_native_verify.py",
+      "archive_sha256": "4a2e84d35ac41c5d22990d450361f1b9df03a6859a64f9c1bdf84519212d970f"
+    },
+    {
+      "source": "tools/native_verify_check.cpp",
+      "source_sha256": "4862807f53894745d1b865ad88492b0347f542c662782299efe692f610644726",
+      "archive": "tools/experiments/native-projection-rowqueue/validation-helpers/native_verify_check.cpp",
+      "archive_sha256": "4862807f53894745d1b865ad88492b0347f542c662782299efe692f610644726"
+    }
+  ],
+  "limitations": [
+    "Exact byte copies retain original absolute execution paths; archived snapshots are not relocated runnable controllers.",
+    "Raw full-logit arrays, engine binaries, model weights and checkpoint are not committed; reports retain original paths and hashes.",
+    "Standalone stress observation was recorded retrospectively; source hashes do not establish compile-time provenance.",
+    "Known baseline absolute63/64 failures remain; no promotion or performance claim."
+  ]
+}

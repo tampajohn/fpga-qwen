@@ -1,0 +1,8 @@
+{
+  "prepared_only": true,
+  "executed": false,
+  "candidate_core_sha256": "136b6b0a515408cecdd68999e54400605d02fa53e98cbd2cbe80692dca67f9cc",
+  "exact_pool_and_projection_blocks_sha256": "d13069962c905ef1be863aeed00d8bed0656d2a7c72416a616f340d1375ae398",
+  "test_source_sha256": "e9d5d45f54fbe18ec0a292f4ab2c8b7c46dfd616ce842a9a5eb42e5ab04813f6",
+  "scope": "Actual extracted baseline20 Pool plus candidate atomic block helper, concurrent exactly-once row coverage and independent segment ownership oracle. Includes empty/odd/segment-crossing/head rows, idle and exceptions/reuse. No model or timing test."
+}

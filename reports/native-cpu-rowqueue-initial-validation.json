@@ -1,0 +1,118 @@
+{
+  "completed": true,
+  "passed": true,
+  "performance_claim_eligible": false,
+  "release_authorized": false,
+  "absolute_oracle_pass_claimed": false,
+  "source_and_input_sha256": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/run_projection_rowqueue_validation_v1.py": "4ceaa02bebeb71eeee720eb26a7eac951cb2e6fa997e9c3e10701697e1b4c9a8",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-source/experiment.json": "a267786e00c6cc97dddf95ed799090f8957cd48eb885fa5a1d76e6d101c0f3bd",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-source/design.md": "f76d4b43fef4a3ff040fbceedbb6c3525bf75985a6e899026753fcfb96718d62",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/capture_native_cpu_logits.py": "0734158bf38e8a8d34cc43655a58d56bc206f09ce2e8e569e2c14707232205de",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/compare_native_cpu_captures.py": "63669a5601cda5f75f1ff1814d290a0e38f1790e4b1980fd898f726609df71d5",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/native_cpu_chat.py": "154729079992e9c8c0df6e43077789ea73b8f85decb0a000f40e4cc3853b5882",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/benchmark_guard.py": "f41def8aa43339a14e681bbaa70cfac3270ebc0e91d2c8d0c7b087275620391c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/benchmark_native_phase0.py": "2072dff376baf6e0476c7beddfae311483ea2a15a3af54af8622ad8bbbe17b7e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/check_native_verify.py": "4a2e84d35ac41c5d22990d450361f1b9df03a6859a64f9c1bdf84519212d970f",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/native_verify_check.cpp": "4862807f53894745d1b865ad88492b0347f542c662782299efe692f610644726",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/build-20/qwen_cpu": "d5ec2765f58e9e7406116319b5d8b181432e914dbfa3ff0a5c0a8fadfdc3371e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/build-20/manifest.json": "d6329dc58d1e1a02b49189384db1fedbb64a3622082bf91ae8a9505a393e5bca",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/prefill-query-row-pair-source/core.cpp": "e9e07fad8f5f5930eb8fb05f4cfa9eb736a544ae44685660747c25f918fcd884",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/prefill-query-row-pair-source/core.hpp": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/prefill-query-row-pair-source/main.cpp": "4d9b8ef4bba56188e2fd456ac2fa15f520209c5e958e7b19c16f7dedb04f9e47",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/build_native_cpu.py": "922bf254ac791ed365344a9d8fb353ce12578426600d561d97c4a6146d52c3e5",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-build/qwen_cpu": "16764d9cef5bd424682e37f2a54b7e94f2a1206a44ca261d48a580794ff2c117",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-build/manifest.json": "e791014ad7e2e3d021636b8b08ce089d09d928a600bce2de5bf3a42c8ad2f7a1",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-source/core.cpp": "136b6b0a515408cecdd68999e54400605d02fa53e98cbd2cbe80692dca67f9cc",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-source/core.hpp": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-source/main.cpp": "4d9b8ef4bba56188e2fd456ac2fa15f520209c5e958e7b19c16f7dedb04f9e47",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-phase0/prompt-short.json": "58e00bf8b3d31e4acefb5eb3fa2caa3874f426b931bbb3131e3565821b17a848",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/continuation-short.json": "abc3f175fd91c9e38ac5676d1b521204500433ed74f9bb8336b34f29f80d206c",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-phase0/prompt-long.json": "106e1ef1bc04a548f383d029847eed76700620aaf05b30a234883d7526fda1bc",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/continuation-long.json": "1c75b5e3b63d77e048de760ca8399fad596985327762b66703da0dab72e6d829",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/extended-tutorial-fixtures/context1024.json": "fc90b46b4b24fccca942392788ce4751bdadd317e5912658afea373f776fca93",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/extended-tutorial-fixtures/context1024-continuation1.json": "8792280eb847a0dd56652b17de623f0e952f4b078d09960946da7003a8bf7178",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/extended-tutorial-fixtures/context2048.json": "7e1d0a258217e57e33f40d00bb3c90424d9bf8ee56af12fbfd6406afe05223bd",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/extended-tutorial-fixtures/context2048-continuation1.json": "8792280eb847a0dd56652b17de623f0e952f4b078d09960946da7003a8bf7178",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/extended-tutorial-fixtures/context3968.json": "09efb528b8c9067981da834b757db999f83cab44a33960f5e32ff98863c82b9b",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/extended-tutorial-fixtures/context3968-continuation1.json": "8792280eb847a0dd56652b17de623f0e952f4b078d09960946da7003a8bf7178"
+  },
+  "executed": [
+    {
+      "stage": "capture",
+      "context": 85,
+      "arm": "reference",
+      "report": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/report.json"
+    },
+    {
+      "stage": "capture",
+      "context": 85,
+      "arm": "candidate",
+      "report": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-85-candidate-logits/report.json"
+    },
+    {
+      "stage": "capture",
+      "context": 452,
+      "arm": "reference",
+      "report": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-452-reference-logits/report.json"
+    },
+    {
+      "stage": "capture",
+      "context": 452,
+      "arm": "candidate",
+      "report": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-452-candidate-logits/report.json"
+    },
+    {
+      "stage": "capture",
+      "context": 1024,
+      "arm": "reference",
+      "report": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-1024-reference-logits/report.json"
+    },
+    {
+      "stage": "capture",
+      "context": 1024,
+      "arm": "candidate",
+      "report": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-1024-candidate-logits/report.json"
+    },
+    {
+      "stage": "capture",
+      "context": 2048,
+      "arm": "reference",
+      "report": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-2048-reference-logits/report.json"
+    },
+    {
+      "stage": "capture",
+      "context": 2048,
+      "arm": "candidate",
+      "report": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-2048-candidate-logits/report.json"
+    },
+    {
+      "stage": "capture",
+      "context": 3968,
+      "arm": "reference",
+      "report": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-3968-reference-logits/report.json"
+    },
+    {
+      "stage": "capture",
+      "context": 3968,
+      "arm": "candidate",
+      "report": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-3968-candidate-logits/report.json"
+    }
+  ],
+  "scope": "Fresh build20 full-logit comparison at85/452/1024/2048/3968 plus full B2 API matrix; exploratory prerequisites only.",
+  "limitations": [
+    "This is not the full historical100-array release gate, conversation quality, seeded sampler, prefix/suffix or browser acceptance.",
+    "Known build20 absolute63/64 oracle failures remain unresolved.",
+    "B2 API test compiles selected core with its own harness; it is not the chat executable."
+  ],
+  "exact": {
+    "report": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-initial-exact.json",
+    "sha256": "7132863fbec5962d25abe5f07b8346619d27d8129e0275bcb698d50e3fbfe4a8",
+    "compared_arrays": 36
+  },
+  "api": {
+    "report": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-rowqueue-v1-verify-api/report.json",
+    "sha256": "6c272fcb2764fab8e4a4026d2ec03daea7c0666336789f073b4e3027d67c793d",
+    "cases": 36
+  }
+}
