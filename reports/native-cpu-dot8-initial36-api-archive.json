@@ -1,0 +1,132 @@
+{
+  "completed": true,
+  "initial_relative_arrays": 36,
+  "api_cases": 36,
+  "full_qualification": false,
+  "performance_claim": false,
+  "release_authorized": false,
+  "prior_initial85_arrays_included_not_additional": true,
+  "records": [
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-initial-validation.json",
+      "archive": "reports/native-cpu-dot8-initial-validation.json",
+      "sha256": "4e62c32e2d9f3d0ef61950c09a4b3dfe24577446baba41c5929d3f7392666908",
+      "bytes": 9854
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-initial36-exact.json",
+      "archive": "reports/native-cpu-dot8-initial36-exact.json",
+      "sha256": "e402d112985df32ffc04cf60003ebd58ce99ccc46a1cf98ee8ae6c50f1a61604",
+      "bytes": 39068
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-verify-api/report.json",
+      "archive": "reports/native-cpu-dot8-verify-api.json",
+      "sha256": "30cc17566ff212061b5a01b52c96a523cfbaeff40967288a6fcb0e5668f41d1a",
+      "bytes": 8159
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-verify-api/build.log",
+      "archive": "tools/experiments/native-projection-dot8/verify-api-build.log",
+      "sha256": "72633c45c14687050f7ebdf48d235c9ef8178d1a4f54015740b61eb9b8dc3982",
+      "bytes": 877
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-initial-452-candidate-logits/report.json",
+      "archive": "reports/native-cpu-dot8-initial452-candidate-capture.json",
+      "sha256": "ff4bad0ecdf6520be50aaf8933641a525bdd23da6333e6da3c7cc3e39a895852",
+      "bytes": 135460
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-452-reference-logits/report.json",
+      "archive": "reports/native-cpu-dot8-initial452-reference-capture.json",
+      "sha256": "76d2db04ee9d4793eb29f0b76a9ddab2c97acb14f85be0fea14c71a962ceecc8",
+      "bytes": 135421
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-initial-1024-candidate-logits/report.json",
+      "archive": "reports/native-cpu-dot8-initial1024-candidate-capture.json",
+      "sha256": "07c6c45b7bdbeed0eeb8422772257fc8f720818045de490227d1783042eb7d79",
+      "bytes": 138396
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-1024-reference-logits/report.json",
+      "archive": "reports/native-cpu-dot8-initial1024-reference-capture.json",
+      "sha256": "6f8fa3141a748144c4875d925be023fa10751bc29ad49c84ddf119a4edb4952f",
+      "bytes": 138369
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-initial-2048-candidate-logits/report.json",
+      "archive": "reports/native-cpu-dot8-initial2048-candidate-capture.json",
+      "sha256": "bb3548fd28d6187bef16c079ebcb7cd0bf487c864e9b582725a186c4f8668859",
+      "bytes": 147612
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-2048-reference-logits/report.json",
+      "archive": "reports/native-cpu-dot8-initial2048-reference-capture.json",
+      "sha256": "8ee1ca74100660e9e3f86886a0e76aaab25fc2dba6b352eab5e65514bf38e3b2",
+      "bytes": 147585
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-initial-3968-candidate-logits/report.json",
+      "archive": "reports/native-cpu-dot8-initial3968-candidate-capture.json",
+      "sha256": "2419b0a44a2d4f1d5a804d070578b33f2cbb842725389e161205a2d402355072",
+      "bytes": 164892
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-3968-reference-logits/report.json",
+      "archive": "reports/native-cpu-dot8-initial3968-reference-capture.json",
+      "sha256": "6d02a811efbc98cb0c38e902ca579f3dfe3fb1d2d7df5f6f6b1d9ee229fea667",
+      "bytes": 164865
+    },
+    {
+      "source": "build/native-cpu/run_projection_dot8_validation_v1.py",
+      "archive": "tools/experiments/native-projection-dot8/run_projection_dot8_validation_v1.py",
+      "sha256": "2c15316dd19a34c2316a55de95b4a8c4aaa0b0760815f63f8e8bc46bd2569ddb",
+      "bytes": 7298
+    },
+    {
+      "source": "build/native-cpu/run-projection-dot8-hidden-v1-exact-gates.sh",
+      "archive": "tools/experiments/native-projection-dot8/run-projection-dot8-hidden-v1-exact-gates.sh",
+      "sha256": "c265dda49eadb537c4aff6fc241e440824c5622d9dd3b8ac894fd95bd8335c40",
+      "bytes": 6522
+    },
+    {
+      "source": "build/native-cpu/run-projection-dot8-hidden-v1-newboundary.py",
+      "archive": "tools/experiments/native-projection-dot8/run-projection-dot8-hidden-v1-newboundary.py",
+      "sha256": "0ae9a73f504a1eccadd82b6a98c346c648433afc725a78eecb05990a15114d40",
+      "bytes": 3770
+    },
+    {
+      "source": "build/native-cpu/run-projection-dot8-hidden-v1-step-edges.py",
+      "archive": "tools/experiments/native-projection-dot8/run-projection-dot8-hidden-v1-step-edges.py",
+      "sha256": "73f4fcbe4ea95a39b7e7d8d36ebaa7dc9539c3e1b4c1d6b6321c4040a4c841c1",
+      "bytes": 3739
+    },
+    {
+      "source": "build/native-cpu/active8_baseline_bridge.py",
+      "archive": "tools/experiments/native-projection-dot8/active8_baseline_bridge.py",
+      "sha256": "60d64b9f23165757647b1eb32b62e2e09053fff49cf15cef3d50f76e0f620082",
+      "bytes": 1623
+    },
+    {
+      "source": "tools/check_native_verify.py",
+      "archive": "tools/experiments/native-projection-dot8/validation-helpers/check_native_verify.py",
+      "sha256": "4a2e84d35ac41c5d22990d450361f1b9df03a6859a64f9c1bdf84519212d970f",
+      "bytes": 8414
+    },
+    {
+      "source": "tools/native_verify_check.cpp",
+      "archive": "tools/experiments/native-projection-dot8/validation-helpers/native_verify_check.cpp",
+      "sha256": "4862807f53894745d1b865ad88492b0347f542c662782299efe692f610644726",
+      "bytes": 6750
+    }
+  ],
+  "limitations": [
+    "Exact helpers are frozen source snapshots for subsequent root execution; archiving them is not an execution/pass claim.",
+    "Full100/boundary/lifecycle/quality/seeded qualification remains separate; no timing before full pass.",
+    "API compiles the same core/header with its own harness, not the chat executable.",
+    "Raw arrays, binaries and weights remain local.",
+    "Known baseline63/64 absolute numerical failures remain unresolved."
+  ]
+}

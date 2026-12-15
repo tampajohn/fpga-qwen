@@ -38,8 +38,19 @@ unchanged source, design, tests, inspection helper, build and capture metadata.
 Historical preparation flags remain unchanged; later artifacts record the build
 and initial checks. Raw float arrays, weights and binaries remain local.
 
-Dot8 remains queued behind rowqueue qualification. Broader exactness, actual63/64
-fixtures, B2 API, prefix/suffix/lifecycle, quality and seeded-stream checks still
-remain before release qualification. Known baseline absolute numerical failures
-are unresolved. No timing has been performed or improvement established, and
-build20 remains the selected release.
+The subsequent [initial validation controller](../reports/native-cpu-dot8-initial-validation.json)
+completed the five-context comparison: **36 complete vocabulary arrays** across
+85/452/1024/2048/3968 tokens, including the earlier16 rather than adding them
+again. New candidate captures reuse immutable fresh build20 controls; the
+[aggregate exact report](../reports/native-cpu-dot8-initial36-exact.json) retains
+all bindings. The [full B2 API matrix](../reports/native-cpu-dot8-verify-api.json)
+also passed36 prefix/commit cases with1/12/64 workers. API qualification compiles
+the same core/header with a dedicated harness, not the chat executable.
+
+The [initial36/API archive](../reports/native-cpu-dot8-initial36-api-archive.json)
+includes full capture/controller/API metadata and frozen historical exactness
+helpers. Archiving these helpers does not imply their tests passed. Broader
+100-array and lifecycle/quality/seeded qualification is now underway; timing is
+not permitted until that full qualification passes. Known baseline absolute
+numerical failures remain unresolved. No timing has been performed or improvement
+established, and build20 remains the selected release.
