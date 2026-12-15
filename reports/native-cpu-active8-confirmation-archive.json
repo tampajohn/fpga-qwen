@@ -1,0 +1,62 @@
+{
+  "status": "parked",
+  "release_authorized": false,
+  "baseline": "build20",
+  "candidate": "decode-attention-active8-v2",
+  "primary": {
+    "statistic": "Geometric mean of five context median paired decode ratios",
+    "point": 0.9294068071045918,
+    "percentile_95_ci": [
+      0.8402178408963599,
+      1.006078995219878
+    ]
+  },
+  "reason": "Independent confirmation does not establish a decode improvement, and per-context regression bounds are not satisfied. Retain build20; do not fit context thresholds or promote this candidate.",
+  "all_pairs_retained": true,
+  "discovery_samples_combined": false,
+  "host_start_utc": "2026-11-14T04:40:54Z",
+  "host_end_utc": "2026-11-14T16:09:05Z",
+  "limitations": [
+    "Run spans 2026-11-14 04:40:54Z to 16:09:05Z, with long gaps and substantial other host activity in recorded snapshots. This is not an uninterrupted quiet-host performance estimate.",
+    "All 20 paired rounds remain in the frozen analysis; no post-hoc filtering, reranking, or discovery pooling.",
+    "Unfavorable estimates justify parking this candidate, not a universal claim that eight attention workers are slower.",
+    "Relative correctness passed; inherited absolute numerical failures remain failures."
+  ],
+  "artifacts": [
+    {
+      "source": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/decode-attention-active8-v2-heldout-confirmation.json",
+      "archive": "reports/native-cpu-active8-heldout-confirmation.json",
+      "sha256": "b0d2136d2ad110e041a43d59837bb26936843ddafc3d8e413fd0e105a0dfe8e2",
+      "bytes": 2709783,
+      "matches_captured_source_hash": null
+    },
+    {
+      "source": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/decode-attention-active8-v2-heldout-confirmation-analysis.json",
+      "archive": "reports/native-cpu-active8-heldout-confirmation-analysis.json",
+      "sha256": "c691ba15c374d4bd5e40bc09fe2a8603609c043c286f07c8f2e139bbe400d22e",
+      "bytes": 69280,
+      "matches_captured_source_hash": null
+    },
+    {
+      "source": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/benchmark_active8_confirmation_v1.py",
+      "archive": "tools/experiments/native-active8/benchmark_active8_confirmation_v1.py",
+      "sha256": "e305fa833168712820a804e2fc12d6c8afa71b1db3410b76f95f5e2fbfdcaab1",
+      "bytes": 27264,
+      "matches_captured_source_hash": true
+    },
+    {
+      "source": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/analyze_active8_confirmation_v1.py",
+      "archive": "tools/experiments/native-active8/analyze_active8_confirmation_v1.py",
+      "sha256": "e1d6ac1ee6137a29a549272133285894eb2fd2f25f320223e26270f541b02900",
+      "bytes": 5155,
+      "matches_captured_source_hash": true
+    },
+    {
+      "source": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/decode-attention-active8-v2-source/design.md",
+      "archive": "tools/experiments/native-active8/confirmation-preregistered-design.md",
+      "sha256": "a55dba63f77d761e36368394bfa727808d767a452501d112d6b324fcd9d4fd13",
+      "bytes": 5748,
+      "matches_captured_source_hash": true
+    }
+  ]
+}

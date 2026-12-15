@@ -1,6 +1,6 @@
 # Performance work after build 20
 
-Build 20 remains the serving baseline. This follow-up keeps CPU-only execution,
+Build 20 remains the selected release baseline. This follow-up keeps CPU-only execution,
 FP16 weights/KV, unchanged numerical limits, and original kernels. It does not
 restart the previous four-hour timebox or imply that inherited numerical failures
 have been fixed.
@@ -42,12 +42,14 @@ rollback artifacts, current documentation and published evidence.
 
 - [Adapter and sampler diagnostics](native_decode_overhead.md) found less than
   1% command residual on the tested 452-token streams. Protocol batching is not
-  the current priority. Greedy selection has a separately tested SIMD prototype;
-  its standalone equivalence checks do not establish end-to-end improvement.
-- The fixed attention-worker candidate passed its initial exactness, API,
-  lifecycle, quality and seeded-stream checks. Its three-pair exploratory screen
-  narrowly met the predeclared triage rule but includes a slower 1536-token
-  decode case. Independent confirmation is required; no speed win is claimed.
+  the current priority. Greedy selection passed standalone equivalence checks, but its exploratory
+  end-to-end screen was unfavorable and noisy; that prototype is parked.
+- The [fixed attention-worker candidate](native_active_attention_workers.md)
+  passed relative exactness, API, lifecycle, quality and seeded-stream checks.
+  Independent 20-pair confirmation did not establish a gain: aggregate decode
+  ratio 0.9294, 95% interval [0.8402, 1.0061]. The run spanned long gaps and
+  substantial host activity; all observations are retained. This candidate is
+  parked, with no context threshold fitted or promotion authorized.
 - Fresh buffered component profiles locate most short-context model wall time
   in projection phases. An independent row-block scheduling hypothesis will
   test load distribution without changing per-output arithmetic or assuming
@@ -58,4 +60,6 @@ rollback artifacts, current documentation and published evidence.
   magnitude. Further speculative arithmetic repairs are parked; finer prefix
   blocks remain held under unchanged acceptance limits.
 
-Build 20 remains the deployed release. No follow-up candidate has been promoted.
+Build 20 remains the selected release. No follow-up candidate has been promoted.
+Runtime availability is a separate operational check; these artifacts do not
+assert that the localhost server is currently running.
