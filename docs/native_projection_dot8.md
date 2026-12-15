@@ -49,8 +49,18 @@ the same core/header with a dedicated harness, not the chat executable.
 
 The [initial36/API archive](../reports/native-cpu-dot8-initial36-api-archive.json)
 includes full capture/controller/API metadata and frozen historical exactness
-helpers. Archiving these helpers does not imply their tests passed. Broader
-100-array and lifecycle/quality/seeded qualification is now underway; timing is
-not permitted until that full qualification passes. Known baseline absolute
-numerical failures remain unresolved. No timing has been performed or improvement
-established, and build20 remains the selected release.
+helpers. Subsequent exactness checks passed **100 complete vocabulary arrays**:
+[historical56](../reports/native-cpu-dot8-exact-gate.json),
+[time-boundary12](../reports/native-cpu-dot8-timeboundary-exact-gate.json),
+[actual63/64 controls8](../reports/native-cpu-dot8-newboundary-relative-exact-gate.json),
+and [STEP-edge24](../reports/native-cpu-dot8-step-edge-exact-gate.json).
+The initial36, including the earlier16, are subsets of100, not additional arrays.
+Historical references are explicitly bound through build20's existing bridge;
+relative identity does not repair the known absolute numerical failures.
+
+The [exact100 archive](../reports/native-cpu-dot8-exact100-archive.json) preserves
+remaining capture metadata, fixtures and frozen lifecycle helper sources.
+Lifecycle/quality/seeded qualification remains underway; helper snapshots alone
+are not pass evidence. Timing is not permitted until full qualification passes.
+No timing has been performed or improvement established, and build20 remains the
+selected release.

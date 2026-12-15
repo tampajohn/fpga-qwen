@@ -1,0 +1,437 @@
+{
+  "completed": true,
+  "relative_arrays": 100,
+  "initial36_is_subset": true,
+  "breakdown": {
+    "historical": 56,
+    "time_boundaries": 12,
+    "actual63_64": 8,
+    "step_edges": 24
+  },
+  "full_lifecycle_qualification": false,
+  "performance_claim": false,
+  "release_authorized": false,
+  "absolute_oracle_pass_claimed": false,
+  "records": [
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-exact-gate.json",
+      "archive": "reports/native-cpu-dot8-exact-gate.json",
+      "sha256": "779fbff624c51487780fb996a0c109ed42f1bdf35649a10657bd7b9207686e9e",
+      "bytes": 58827
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-tiny-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/kv-head-major-time32-tiny-logits.json",
+      "sha256": "f4002583840b4ea5f0b5b421ffcc5cad18e03ea63b1711d45fb7619dea41d556",
+      "bytes": 130698
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-tiny-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/projection-dot8-hidden-v1-tiny-logits.json",
+      "sha256": "0ba1a0877a85d328182f7525c8195320ec9e0fa58be446c43a7e58bfbe02d20b",
+      "bytes": 130795
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-short-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/kv-head-major-time32-short-logits.json",
+      "sha256": "72b6b57e39a6995c41c78d4c16d83f66cacbedb75cdbc862457b42a692dd1b0f",
+      "bytes": 135279
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-initial85-logits/report.json",
+      "archive": "reports/native-cpu-dot8-initial85-candidate-capture.json",
+      "sha256": "decf14b7959b4b887b4473dabf9ba6978f3c39c1a49b18794ea78ae125247332",
+      "bytes": 135516
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-long-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/kv-head-major-time32-long-logits.json",
+      "sha256": "b48c7eaf750d73165738c8e85ca3e620c85c20afe001935ee066d329bda8e05c",
+      "bytes": 135193
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-initial-452-candidate-logits/report.json",
+      "archive": "reports/native-cpu-dot8-initial452-candidate-capture.json",
+      "sha256": "ff4bad0ecdf6520be50aaf8933641a525bdd23da6333e6da3c7cc3e39a895852",
+      "bytes": 135460
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-boundary511-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/kv-head-major-time32-boundary511-logits.json",
+      "sha256": "ef1ea602d813b9324d5993be5faa8854df0454630934248306b9455be3160cf0",
+      "bytes": 133929
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-boundary511-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/projection-dot8-hidden-v1-boundary511-logits.json",
+      "sha256": "72871c6007ca03a74dfe91eb15350de80b805dd41c2741086207a1aafb0f50b2",
+      "bytes": 134006
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-boundary512-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/kv-head-major-time32-boundary512-logits.json",
+      "sha256": "723452ef27c11dfb46e46b3b7c9b430d59fb9f73e167e9ec084c32ddbad95cbe",
+      "bytes": 133938
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-boundary512-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/projection-dot8-hidden-v1-boundary512-logits.json",
+      "sha256": "bd05f8414f15718d83001ab7917cd1f7e401e54151dd3e51ab7e8efe526c61ef",
+      "bytes": 134015
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-boundary513-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/kv-head-major-time32-boundary513-logits.json",
+      "sha256": "f96c65dcab7bb2290319a446a65dfe63e5dbcc5c4e933b860a28c3969abd8cd1",
+      "bytes": 133947
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-boundary513-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/projection-dot8-hidden-v1-boundary513-logits.json",
+      "sha256": "bb9ebb534f531a9288b4b92e12270df776112e3843440b2501e3efa6325ecf6e",
+      "bytes": 134024
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-context1024-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/kv-head-major-time32-context1024-logits.json",
+      "sha256": "f8faa01b3a1e2d811c37ae14a37f0b9c037380fa54ced2f024e65dedd0d32f95",
+      "bytes": 138253
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-initial-1024-candidate-logits/report.json",
+      "archive": "reports/native-cpu-dot8-initial1024-candidate-capture.json",
+      "sha256": "07c6c45b7bdbeed0eeb8422772257fc8f720818045de490227d1783042eb7d79",
+      "bytes": 138396
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-context2048-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/kv-head-major-time32-context2048-logits.json",
+      "sha256": "2d024b32c1435dc94567915f99d89211a0d33f38cb8e5c3b075db2367d6cb972",
+      "bytes": 147469
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-initial-2048-candidate-logits/report.json",
+      "archive": "reports/native-cpu-dot8-initial2048-candidate-capture.json",
+      "sha256": "bb3548fd28d6187bef16c079ebcb7cd0bf487c864e9b582725a186c4f8668859",
+      "bytes": 147612
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-context3968-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/kv-head-major-time32-context3968-logits.json",
+      "sha256": "d968c92cdd40da5f01cb4b7514da8119cee76fed474d4a8c8ea832a3f667b534",
+      "bytes": 164749
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-initial-3968-candidate-logits/report.json",
+      "archive": "reports/native-cpu-dot8-initial3968-candidate-capture.json",
+      "sha256": "2419b0a44a2d4f1d5a804d070578b33f2cbb842725389e161205a2d402355072",
+      "bytes": 164892
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-timeboundary-exact-gate.json",
+      "archive": "reports/native-cpu-dot8-timeboundary-exact-gate.json",
+      "sha256": "43753825903c1ad1bb9841d6a165483273443167c73a0f610588f86153fea2c0",
+      "bytes": 16087
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-timeboundary-candidate-31/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/kv-head-major-time32-timeboundary-candidate-31.json",
+      "sha256": "f4494d1b6b114eefd8ae826a663621f53ed9b3867628ea57dd828acc849a35e4",
+      "bytes": 128262
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-timeboundary-candidate-31/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/projection-dot8-hidden-v1-timeboundary-candidate-31.json",
+      "sha256": "f11229be28df1ce1c6e39ad42e8c5eadc24eb24ce6fddfb58750a43530d6f1fa",
+      "bytes": 128377
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-timeboundary-candidate-32/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/kv-head-major-time32-timeboundary-candidate-32.json",
+      "sha256": "3678bf783ff87ad5fb1a7fe0f27db6584f95929cbaa50924983245f8ccd73003",
+      "bytes": 128270
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-timeboundary-candidate-32/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/projection-dot8-hidden-v1-timeboundary-candidate-32.json",
+      "sha256": "caa2e6bcca4a552208d54ce81d01b7e68e3e15374be190a5b592654d7ce6d23b",
+      "bytes": 128385
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-timeboundary-candidate-33/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/kv-head-major-time32-timeboundary-candidate-33.json",
+      "sha256": "d866f0633050caf714ef88b4ea84fbf274399dd4c378033f3ba1d0374dfa19da",
+      "bytes": 128281
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-timeboundary-candidate-33/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/projection-dot8-hidden-v1-timeboundary-candidate-33.json",
+      "sha256": "0cc6f860f24e6e833dd5532a2e3c37281427257bba73340a7bbbfd85379698bf",
+      "bytes": 128396
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-timeboundary-candidate-63/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/kv-head-major-time32-timeboundary-candidate-63.json",
+      "sha256": "abd5e1efd0bec5d62f475e6e8ad37c40e2bf96559ddfca2dd1d438bca963fc84",
+      "bytes": 128566
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-timeboundary-candidate-63/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/projection-dot8-hidden-v1-timeboundary-candidate-63.json",
+      "sha256": "60ec58581ef42c965552423a6166a8a5036db1e7557dcc69feceb52d4dc8910e",
+      "bytes": 128681
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-timeboundary-candidate-64/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/kv-head-major-time32-timeboundary-candidate-64.json",
+      "sha256": "5bc77fd9a964eb69d416a3cc70c0288fa9167cea5480a3c40e56896db34fb7ba",
+      "bytes": 128573
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-timeboundary-candidate-64/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/projection-dot8-hidden-v1-timeboundary-candidate-64.json",
+      "sha256": "a0a2de0aef6736f9f5e9c06691ae6a50865c0e24dea70f4051fa236d9a035375",
+      "bytes": 128688
+    },
+    {
+      "source": "build/native-cpu/kv-head-major-time32-timeboundary-candidate-65/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/kv-head-major-time32-timeboundary-candidate-65.json",
+      "sha256": "ae489de6c3a13dec7b16443933def41c88014dd18dabef1fe70dc778e364adf5",
+      "bytes": 128582
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-timeboundary-candidate-65/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/projection-dot8-hidden-v1-timeboundary-candidate-65.json",
+      "sha256": "096060c6a682b8fcb0a89a2ec7bb0ba7eb1c0e5e612fa31ff9dca1caed56aaf8",
+      "bytes": 128697
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-newboundary-relative-exact-gate.json",
+      "archive": "reports/native-cpu-dot8-newboundary-relative-exact-gate.json",
+      "sha256": "d50e2b07a0996ca063e74597129be6cfb2860da9dcb62141a0093dbd33d74a55",
+      "bytes": 10078
+    },
+    {
+      "source": "build/native-cpu/build19-newboundary63-control/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/build19-newboundary63-control.json",
+      "sha256": "80a0fb7835b94c3c53098bcee96b91d96e6a2fe83e913baa0b70d7c470fe9a0b",
+      "bytes": 129516
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-newboundary63-relative-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/projection-dot8-hidden-v1-newboundary63-relative-logits.json",
+      "sha256": "efd44d6555f0a3952a0e65b5ec9d5ba68096761581beca86c6e3bb4d84ec202f",
+      "bytes": 129717
+    },
+    {
+      "source": "build/native-cpu/build19-original-prefix-control-boundary64/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/build19-original-prefix-control-boundary64.json",
+      "sha256": "f5db0ae22965e834cae3a61d38a881f2d04d254786527994ab39ebd04f52f55f",
+      "bytes": 129555
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-newboundary64-relative-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/projection-dot8-hidden-v1-newboundary64-relative-logits.json",
+      "sha256": "052c3c235dd768b554d25889050d5ec046fd8b228ec58da2341451554c5f9057",
+      "bytes": 129724
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-exact-gate.json",
+      "archive": "reports/native-cpu-dot8-step-edge-exact-gate.json",
+      "sha256": "779abe8b572f9c2a1f6523518f7075129e37d69f808d82a1eb7b7864c91bdce4",
+      "bytes": 30756
+    },
+    {
+      "source": "build/native-cpu/active8-v2-step-edge-30-reference-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/active8-v2-step-edge-30-reference-logits.json",
+      "sha256": "184132c6d7db76a9b68e90fc764069b614d802a40e29f11db2da4d4d3cae423f",
+      "bytes": 129203
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-30-candidate-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/projection-dot8-hidden-v1-step-edge-30-candidate-logits.json",
+      "sha256": "95c1886b56ecc06f3ad2819bb70d986c9ce122419a26c015752cd36dccdc2a09",
+      "bytes": 129380
+    },
+    {
+      "source": "build/native-cpu/active8-v2-step-edge-31-reference-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/active8-v2-step-edge-31-reference-logits.json",
+      "sha256": "1a062b9cc15363bec28397fe46bfd963c5741f501532b42c0803f5ee0f99aa5a",
+      "bytes": 129213
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-31-candidate-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/projection-dot8-hidden-v1-step-edge-31-candidate-logits.json",
+      "sha256": "c72f89d79bd31d6692d0d3170b650e40b9505b0571159cd079e48406e574d185",
+      "bytes": 129390
+    },
+    {
+      "source": "build/native-cpu/active8-v2-step-edge-32-reference-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/active8-v2-step-edge-32-reference-logits.json",
+      "sha256": "af347f38a0a8fcda0a15c2f55e45458430e27587c536d490dc824d6392121d6f",
+      "bytes": 129220
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-32-candidate-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/projection-dot8-hidden-v1-step-edge-32-candidate-logits.json",
+      "sha256": "c041008bb3c13b9639b49680b9fe20c8633b617dac8422c47168499710d4712f",
+      "bytes": 129397
+    },
+    {
+      "source": "build/native-cpu/active8-v2-step-edge-62-reference-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/active8-v2-step-edge-62-reference-logits.json",
+      "sha256": "ae88d27a866449206999e5db08dbc824c52e2f0738fbcd97292e69ffd7ff440d",
+      "bytes": 129517
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-62-candidate-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/projection-dot8-hidden-v1-step-edge-62-candidate-logits.json",
+      "sha256": "88ca837b69505e06a5f8cad770fb7c6b04850c971dddc4f4635885226bbe64c4",
+      "bytes": 129694
+    },
+    {
+      "source": "build/native-cpu/active8-v2-step-edge-63-reference-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/active8-v2-step-edge-63-reference-logits.json",
+      "sha256": "8a76cc0400ccba36d87c8e58be48af1204d5fd88e6932fb45e158c81597fa803",
+      "bytes": 129512
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-63-candidate-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/projection-dot8-hidden-v1-step-edge-63-candidate-logits.json",
+      "sha256": "eab378838b748553d0dfc06aaa642b74af71db17154b97a72c2986f7b1ebce94",
+      "bytes": 129689
+    },
+    {
+      "source": "build/native-cpu/active8-v2-step-edge-64-reference-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/active8-v2-step-edge-64-reference-logits.json",
+      "sha256": "476a37a8334b82a47239588eb9afe960d236a5dab5b02f502535c012f5da0508",
+      "bytes": 129519
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-64-candidate-logits/report.json",
+      "archive": "reports/native-cpu-dot8-exact-captures/projection-dot8-hidden-v1-step-edge-64-candidate-logits.json",
+      "sha256": "03ae3b939c6049d8e29325ddbb773fbc8292b3d681dc8d1a4016ec1a7ffd7173",
+      "bytes": 129696
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-fixtures/continuation-30.json",
+      "archive": "tools/experiments/native-projection-dot8/step-edge-fixtures/continuation-30.json",
+      "sha256": "5dab34484ee6d808af06415be56274d705c81a00ec556b45bbd33ccb4db835d5",
+      "bytes": 7
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-fixtures/continuation-31.json",
+      "archive": "tools/experiments/native-projection-dot8/step-edge-fixtures/continuation-31.json",
+      "sha256": "a721793abc627accebd556e04e69ce954e203480e2474e6af1a00b27d51eb07f",
+      "bytes": 7
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-fixtures/continuation-32.json",
+      "archive": "tools/experiments/native-projection-dot8/step-edge-fixtures/continuation-32.json",
+      "sha256": "3c59a51bcaf7b6097953852f95fd910a29bd514bf8d768a46f3221a03a8874aa",
+      "bytes": 6
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-fixtures/continuation-62.json",
+      "archive": "tools/experiments/native-projection-dot8/step-edge-fixtures/continuation-62.json",
+      "sha256": "ecc33a8cbf2477a5fdd5b2e6dd4d30d4593d0946cb2e8d89d394247092853d6c",
+      "bytes": 9
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-fixtures/continuation-63.json",
+      "archive": "tools/experiments/native-projection-dot8/step-edge-fixtures/continuation-63.json",
+      "sha256": "752eeef3523e81c04be290c042b5d87681f57f96da2613e1e5f0b0f9a1898319",
+      "bytes": 6
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-fixtures/continuation-64.json",
+      "archive": "tools/experiments/native-projection-dot8/step-edge-fixtures/continuation-64.json",
+      "sha256": "e4cb23ed278a6c2b5b07f5a74299f2aea666176c7de6be28234390ff9973fc41",
+      "bytes": 6
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-fixtures/manifest.json",
+      "archive": "tools/experiments/native-projection-dot8/step-edge-fixtures/manifest.json",
+      "sha256": "8d18538d87e0900773b6dd4c3ea8a7edd8c9e88ebef31f148cb88c77b6cbd266",
+      "bytes": 11370
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-fixtures/prompt-30.json",
+      "archive": "tools/experiments/native-projection-dot8/step-edge-fixtures/prompt-30.json",
+      "sha256": "88fe822c42bd18e4622900e18f8d0e76468a3cd7a4e6507a721e85b3552d5e79",
+      "bytes": 165
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-fixtures/prompt-31.json",
+      "archive": "tools/experiments/native-projection-dot8/step-edge-fixtures/prompt-31.json",
+      "sha256": "2238ac10aa872daec1a1dc10e50d55dd1bf2a2fb71af6285bcb43b23585211e7",
+      "bytes": 171
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-fixtures/prompt-32.json",
+      "archive": "tools/experiments/native-projection-dot8/step-edge-fixtures/prompt-32.json",
+      "sha256": "de4d0f870e456d049771abee5742a041c4dd646c5cf58ddc428412ca7a0dc471",
+      "bytes": 177
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-fixtures/prompt-62.json",
+      "archive": "tools/experiments/native-projection-dot8/step-edge-fixtures/prompt-62.json",
+      "sha256": "abae11096dcd63ebb20c937647e395fd1fe10fac34029e81ebb47eee92a126e9",
+      "bytes": 341
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-fixtures/prompt-63.json",
+      "archive": "tools/experiments/native-projection-dot8/step-edge-fixtures/prompt-63.json",
+      "sha256": "f5a0298de61e181346cc5dfab048df071ca0f29a45d4b57ad3fb640e78709ff3",
+      "bytes": 349
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-step-edge-fixtures/prompt-64.json",
+      "archive": "tools/experiments/native-projection-dot8/step-edge-fixtures/prompt-64.json",
+      "sha256": "175a98f3f9499aa857338eedd08e74b2fde8eade07c25bc949e2eae557460c7e",
+      "bytes": 354
+    },
+    {
+      "source": "build/native-cpu/run-projection-dot8-hidden-v1-exact-gates.sh",
+      "archive": "tools/experiments/native-projection-dot8/run-projection-dot8-hidden-v1-exact-gates.sh",
+      "sha256": "c265dda49eadb537c4aff6fc241e440824c5622d9dd3b8ac894fd95bd8335c40",
+      "bytes": 6522
+    },
+    {
+      "source": "build/native-cpu/run-projection-dot8-hidden-v1-newboundary.py",
+      "archive": "tools/experiments/native-projection-dot8/run-projection-dot8-hidden-v1-newboundary.py",
+      "sha256": "0ae9a73f504a1eccadd82b6a98c346c648433afc725a78eecb05990a15114d40",
+      "bytes": 3770
+    },
+    {
+      "source": "build/native-cpu/run-projection-dot8-hidden-v1-step-edges.py",
+      "archive": "tools/experiments/native-projection-dot8/run-projection-dot8-hidden-v1-step-edges.py",
+      "sha256": "73f4fcbe4ea95a39b7e7d8d36ebaa7dc9539c3e1b4c1d6b6321c4040a4c841c1",
+      "bytes": 3739
+    },
+    {
+      "source": "build/native-cpu/active8_baseline_bridge.py",
+      "archive": "tools/experiments/native-projection-dot8/active8_baseline_bridge.py",
+      "sha256": "60d64b9f23165757647b1eb32b62e2e09053fff49cf15cef3d50f76e0f620082",
+      "bytes": 1623
+    },
+    {
+      "source": "build/native-cpu/run_projection_dot8_qualification_v1.py",
+      "archive": "tools/experiments/native-projection-dot8/run_projection_dot8_qualification_v1.py",
+      "sha256": "07dc2a787c903d21f9c8149ed6512b9cf47cd4ae308b70da393f9cc169f32a74",
+      "bytes": 2782
+    },
+    {
+      "source": "build/native-cpu/check_projection_dot8_qualification_v1.py",
+      "archive": "tools/experiments/native-projection-dot8/check_projection_dot8_qualification_v1.py",
+      "sha256": "154e8b9400905455360dd0968c8a1ed826baecc0019b7361ce1c04253da97353",
+      "bytes": 2898
+    }
+  ],
+  "limitations": [
+    "100 includes the initial36 and earlier16 subsets; counts are not additive.",
+    "Historical controls are bound through existing build20 bridge; actual63/64 absolute failures remain failures.",
+    "Lifecycle helper copies are frozen source snapshots, not lifecycle execution/pass evidence.",
+    "Weights, binaries and raw float arrays remain local; capture metadata retains paths and hashes."
+  ]
+}

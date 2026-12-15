@@ -52,9 +52,10 @@ rollback artifacts, current documentation and published evidence.
   context/metric99% intervals and raw pairs remain available, and no context
   threshold was retuned.
   The [eight-row hidden-projection alternative](native_projection_dot8.md) passed
-  compiled inspection, an extracted-helper fixture, an initial 36-array check
-  across five contexts and the full API36 matrix. Broader exactness and lifecycle
-  qualification is underway; no timing is permitted before the full pass.
+  compiled inspection, an extracted-helper fixture, all100 relative full-logit
+  arrays and the full API36 matrix. The initial36 are included in100. Lifecycle,
+  quality and seeded qualification remain underway; no timing is permitted
+  before the full pass.
 - [Controlled numerical diagnostics](native_kv_rounding_diagnosis.md) reproduce
   the native and oracle operations exactly on captured inputs. Smaller local
   discrepancies and fewer changed FP16 bins did not consistently improve error
