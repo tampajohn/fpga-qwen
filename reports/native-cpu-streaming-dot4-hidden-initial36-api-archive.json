@@ -1,0 +1,206 @@
+{
+  "completed": true,
+  "initial_relative_arrays": 36,
+  "api_cases": 36,
+  "packed_metadata_passed": true,
+  "full_qualification": false,
+  "performance_claim": false,
+  "release_authorized": false,
+  "records": [
+    {
+      "source": "build/native-cpu/streaming-dot4-hidden-v1-initial-validation.json",
+      "archive": "reports/native-cpu-streaming-dot4-hidden-initial36-controller.json",
+      "sha256": "3c042bc15b472ac4361d3798183c2d15d7bf28a9cb9d4e22ac629fe9f41899c5",
+      "bytes": 9416,
+      "reused_existing_archive": false
+    },
+    {
+      "source": "build/native-cpu/streaming-dot4-hidden-v1-initial36-exact.json",
+      "archive": "reports/native-cpu-streaming-dot4-hidden-initial36-exact.json",
+      "sha256": "e80aefb9cbf6d9fb6f0d7998b0f9cdcc612951ff12890c97ae94fd86a69f2a60",
+      "bytes": 39353,
+      "reused_existing_archive": false
+    },
+    {
+      "source": "build/native-cpu/streaming-dot4-hidden-v1-packed-metadata.json",
+      "archive": "reports/native-cpu-streaming-dot4-hidden-packed-metadata.json",
+      "sha256": "f3ce3b7f8f90af860df9fca81bbdc362a46062f91b90d78b9a3c5c473d805d99",
+      "bytes": 4754,
+      "reused_existing_archive": false
+    },
+    {
+      "source": "build/native-cpu/streaming-dot4-hidden-v1-verify-api/report.json",
+      "archive": "reports/native-cpu-streaming-dot4-hidden-verify-api.json",
+      "sha256": "e6928e5ac86a5c41f9d8ebc15d785eaa2911a9ff5c5da281f3e78d1e562f8da3",
+      "bytes": 8178,
+      "reused_existing_archive": false
+    },
+    {
+      "source": "build/native-cpu/streaming-dot4-hidden-v1-build/manifest.json",
+      "archive": "reports/native-cpu-streaming-dot4-hidden-build.json",
+      "sha256": "234d6aec10758f6e41a0585e592d88b185e482d5386560c560aee2cd99b3fbe0",
+      "bytes": 2679,
+      "reused_existing_archive": false
+    },
+    {
+      "source": "build/native-cpu/streaming-dot4-hidden-v1-verify-api/build.log",
+      "archive": "tools/experiments/native-streaming-dot4-hidden/verify-api-build.log",
+      "sha256": "ee30fec7b20b772218e5fd31f096c526c4fcc5d1ff19e36194ef86981b6112d4",
+      "bytes": 876,
+      "reused_existing_archive": false
+    },
+    {
+      "source": "build/native-cpu/streaming-dot4-hidden-v1-build/build.log",
+      "archive": "tools/experiments/native-streaming-dot4-hidden/build.log",
+      "sha256": "30518bf166d8042ff2b7089aa5ff2a721a6ccb15d2e030ec22ab202f900ee06a",
+      "bytes": 865,
+      "reused_existing_archive": false
+    },
+    {
+      "source": "build/native-cpu/streaming-dot4-hidden-v1-initial-85-candidate-logits/report.json",
+      "archive": "reports/native-cpu-streaming-dot4-hidden-initial85-candidate-capture.json",
+      "sha256": "c2abe178c378f9488595856014b98f4bd7a7f1902871da54aedabde383da2969",
+      "bytes": 135838,
+      "reused_existing_archive": false
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-initial85-reference-capture.json",
+      "sha256": "43f25aaa897e19ee8aa17754fe3fb7ac4d91762c57c2866e47ff6dedbf306b8d",
+      "bytes": 135623,
+      "reused_existing_archive": true
+    },
+    {
+      "source": "build/native-cpu/streaming-dot4-hidden-v1-initial-452-candidate-logits/report.json",
+      "archive": "reports/native-cpu-streaming-dot4-hidden-initial452-candidate-capture.json",
+      "sha256": "e1457917126fe8ada2bfd1141b99f788f2866e627934a02ba9c7851cc31552d1",
+      "bytes": 135620,
+      "reused_existing_archive": false
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-452-reference-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-initial452-reference-capture.json",
+      "sha256": "76d2db04ee9d4793eb29f0b76a9ddab2c97acb14f85be0fea14c71a962ceecc8",
+      "bytes": 135421,
+      "reused_existing_archive": true
+    },
+    {
+      "source": "build/native-cpu/streaming-dot4-hidden-v1-initial-1024-candidate-logits/report.json",
+      "archive": "reports/native-cpu-streaming-dot4-hidden-initial1024-candidate-capture.json",
+      "sha256": "d6b3056cda4978127ddec3b646a1ba67893483f4c11bbecbc003293709b19fa0",
+      "bytes": 138560,
+      "reused_existing_archive": false
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-1024-reference-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-initial1024-reference-capture.json",
+      "sha256": "6f8fa3141a748144c4875d925be023fa10751bc29ad49c84ddf119a4edb4952f",
+      "bytes": 138369,
+      "reused_existing_archive": true
+    },
+    {
+      "source": "build/native-cpu/streaming-dot4-hidden-v1-initial-2048-candidate-logits/report.json",
+      "archive": "reports/native-cpu-streaming-dot4-hidden-initial2048-candidate-capture.json",
+      "sha256": "7dd70567e1b9f387fad28f80fc7970a2b49c416398245a0fa80e828ce6885c80",
+      "bytes": 147776,
+      "reused_existing_archive": false
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-2048-reference-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-initial2048-reference-capture.json",
+      "sha256": "8ee1ca74100660e9e3f86886a0e76aaab25fc2dba6b352eab5e65514bf38e3b2",
+      "bytes": 147585,
+      "reused_existing_archive": true
+    },
+    {
+      "source": "build/native-cpu/streaming-dot4-hidden-v1-initial-3968-candidate-logits/report.json",
+      "archive": "reports/native-cpu-streaming-dot4-hidden-initial3968-candidate-capture.json",
+      "sha256": "81302cc1c0ed7953cbea22893b4ac542cec1231078b731e3ae6aa885c5e09a19",
+      "bytes": 165056,
+      "reused_existing_archive": false
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-3968-reference-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-initial3968-reference-capture.json",
+      "sha256": "6d02a811efbc98cb0c38e902ca579f3dfe3fb1d2d7df5f6f6b1d9ee229fea667",
+      "bytes": 164865,
+      "reused_existing_archive": true
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-exact.json",
+      "archive": "tools/experiments/native-residual-epilogue/reference-metadata/projection-rowqueue-v1-initial-exact.json",
+      "sha256": "7132863fbec5962d25abe5f07b8346619d27d8129e0275bcb698d50e3fbfe4a8",
+      "bytes": 39197,
+      "reused_existing_archive": true
+    },
+    {
+      "source": "build/native-cpu/build-20/manifest.json",
+      "archive": "tools/experiments/native-residual-epilogue/reference-metadata/build20-manifest.json",
+      "sha256": "d6329dc58d1e1a02b49189384db1fedbb64a3622082bf91ae8a9505a393e5bca",
+      "bytes": 3149,
+      "reused_existing_archive": true
+    },
+    {
+      "source": "tools/capture_native_cpu_logits.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/capture_native_cpu_logits.py",
+      "sha256": "0734158bf38e8a8d34cc43655a58d56bc206f09ce2e8e569e2c14707232205de",
+      "bytes": 8694,
+      "reused_existing_archive": true
+    },
+    {
+      "source": "tools/compare_native_cpu_captures.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/compare_native_cpu_captures.py",
+      "sha256": "63669a5601cda5f75f1ff1814d290a0e38f1790e4b1980fd898f726609df71d5",
+      "bytes": 4011,
+      "reused_existing_archive": true
+    },
+    {
+      "source": "tools/check_native_verify.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/check_native_verify.py",
+      "sha256": "4a2e84d35ac41c5d22990d450361f1b9df03a6859a64f9c1bdf84519212d970f",
+      "bytes": 8414,
+      "reused_existing_archive": true
+    },
+    {
+      "source": "tools/native_verify_check.cpp",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/native_verify_check.cpp",
+      "sha256": "4862807f53894745d1b865ad88492b0347f542c662782299efe692f610644726",
+      "bytes": 6750,
+      "reused_existing_archive": true
+    },
+    {
+      "source": "tools/native_cpu_chat.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/native_cpu_chat.py",
+      "sha256": "154729079992e9c8c0df6e43077789ea73b8f85decb0a000f40e4cc3853b5882",
+      "bytes": 16904,
+      "reused_existing_archive": true
+    },
+    {
+      "source": "tools/benchmark_guard.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/benchmark_guard.py",
+      "sha256": "f41def8aa43339a14e681bbaa70cfac3270ebc0e91d2c8d0c7b087275620391c",
+      "bytes": 7197,
+      "reused_existing_archive": true
+    },
+    {
+      "source": "tools/benchmark_native_phase0.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/benchmark_native_phase0.py",
+      "sha256": "2072dff376baf6e0476c7beddfae311483ea2a15a3af54af8622ad8bbbe17b7e",
+      "bytes": 29177,
+      "reused_existing_archive": true
+    },
+    {
+      "source": "tools/build_native_cpu.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/build_native_cpu.py",
+      "sha256": "922bf254ac791ed365344a9d8fb353ce12578426600d561d97c4a6146d52c3e5",
+      "bytes": 3718,
+      "reused_existing_archive": true
+    }
+  ],
+  "limitations": [
+    "Only completed initial36/API36/ready metadata are recorded; running full qualification reports excluded.",
+    "Shared immutable baseline capture and helper archives are referenced rather than duplicated.",
+    "Ready eligibility does not prove every worker/range streamed; Pool/compiled review is separate.",
+    "Raw arrays, binaries and weights remain local. Known absolute63/64 failures unresolved."
+  ]
+}

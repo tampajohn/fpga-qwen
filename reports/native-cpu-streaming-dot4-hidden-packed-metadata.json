@@ -1,0 +1,64 @@
+{
+  "completed": true,
+  "passed": true,
+  "expected_packed_bytes": 880803840,
+  "required_streaming_hidden_enabled": true,
+  "hardware_specific": true,
+  "captures": [
+    {
+      "context": 85,
+      "report": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-initial-85-candidate-logits/report.json",
+      "streaming_hidden_enabled": true,
+      "packed_bytes": 880803840,
+      "reported_packing_seconds": 0.115288
+    },
+    {
+      "context": 452,
+      "report": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-initial-452-candidate-logits/report.json",
+      "streaming_hidden_enabled": true,
+      "packed_bytes": 880803840,
+      "reported_packing_seconds": 0.104454
+    },
+    {
+      "context": 1024,
+      "report": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-initial-1024-candidate-logits/report.json",
+      "streaming_hidden_enabled": true,
+      "packed_bytes": 880803840,
+      "reported_packing_seconds": 0.105878
+    },
+    {
+      "context": 2048,
+      "report": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-initial-2048-candidate-logits/report.json",
+      "streaming_hidden_enabled": true,
+      "packed_bytes": 880803840,
+      "reported_packing_seconds": 0.104541
+    },
+    {
+      "context": 3968,
+      "report": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-initial-3968-candidate-logits/report.json",
+      "streaming_hidden_enabled": true,
+      "packed_bytes": 880803840,
+      "reported_packing_seconds": 0.107205
+    }
+  ],
+  "inputs": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/check_streaming_dot4_hidden_metadata_v1.py": "19c717964ddb82674d574f1e1cb8ca610e023ef2cba6b2cdd3dda2041427f1de",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/check_streaming_dot4_hidden_qualification_v1.py": "b909c312c49be259e8d13b6b97d7ee099230f8ab7d18a0f69897ecc225e96da4",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-build/qwen_cpu": "fa77baf0248918c08cc02bc9dbb30e92bf5296a014dd1bd1f534caced181e349",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-build/manifest.json": "234d6aec10758f6e41a0585e592d88b185e482d5386560c560aee2cd99b3fbe0",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-initial-validation.json": "3c042bc15b472ac4361d3798183c2d15d7bf28a9cb9d4e22ac629fe9f41899c5",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-initial36-exact.json": "e80aefb9cbf6d9fb6f0d7998b0f9cdcc612951ff12890c97ae94fd86a69f2a60",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/core.cpp": "4980e0fa50dc4fe9600d3c0711d80c534f019b930d8bd27cfb65dee3b13d1e9f",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/core.hpp": "c00fcc4a5e3371b30bf56216d0e64506dab33b4e082ff615bc210802a567011e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/main.cpp": "c7838a8c90fe8088ec40303c40d9522fd481ab8bb29a27fcffe2253ba24f7f90",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/build_native_cpu.py": "922bf254ac791ed365344a9d8fb353ce12578426600d561d97c4a6146d52c3e5",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-initial-85-candidate-logits/report.json": "c2abe178c378f9488595856014b98f4bd7a7f1902871da54aedabde383da2969",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-initial-452-candidate-logits/report.json": "e1457917126fe8ada2bfd1141b99f788f2866e627934a02ba9c7851cc31552d1",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-initial-1024-candidate-logits/report.json": "d6b3056cda4978127ddec3b646a1ba67893483f4c11bbecbc003293709b19fa0",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-initial-2048-candidate-logits/report.json": "7dd70567e1b9f387fad28f80fc7970a2b49c416398245a0fa80e828ce6885c80",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-initial-3968-candidate-logits/report.json": "81302cc1c0ed7953cbea22893b4ac542cec1231078b731e3ae6aa885c5e09a19"
+  },
+  "performance_claim": false,
+  "release_authorized": false,
+  "scope": "Hardware-specific check requires SME eligibility true plus expected payload/positive finite packing time in all five fresh candidate processes. Ready eligibility is not proof every worker/range streamed. Not independent RSS/startup overhead/performance evidence."
+}
