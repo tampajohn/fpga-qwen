@@ -1,0 +1,58 @@
+{
+  "completed": true,
+  "passed": true,
+  "candidate": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-build/qwen_cpu",
+  "binary_sha256": "241d1967ae2e104ba074c1db3e5990ca8ddf5cc9dead8fab2e1abc2ae3f35912",
+  "candidate_manifest_sha256": "b528bdb103d4aa4d0ff1eae1bb4dec67a3eb95b5c82ba6614fcab38a03cc2bda",
+  "baseline_binary_sha256": "d5ec2765f58e9e7406116319b5d8b181432e914dbfa3ff0a5c0a8fadfdc3371e",
+  "baseline_manifest_sha256": "d6329dc58d1e1a02b49189384db1fedbb64a3622082bf91ae8a9505a393e5bca",
+  "full": true,
+  "reports": {
+    "exact-gate": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-exact-gate.json",
+      "sha256": "779fbff624c51487780fb996a0c109ed42f1bdf35649a10657bd7b9207686e9e"
+    },
+    "timeboundary-exact-gate": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-timeboundary-exact-gate.json",
+      "sha256": "43753825903c1ad1bb9841d6a165483273443167c73a0f610588f86153fea2c0"
+    },
+    "newboundary-relative-exact-gate": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-newboundary-relative-exact-gate.json",
+      "sha256": "d50e2b07a0996ca063e74597129be6cfb2860da9dcb62141a0093dbd33d74a55"
+    },
+    "step-edge-exact-gate": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-step-edge-exact-gate.json",
+      "sha256": "779abe8b572f9c2a1f6523518f7075129e37d69f808d82a1eb7b7864c91bdce4"
+    },
+    "api": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-verify-api/report.json",
+      "sha256": "30cc17566ff212061b5a01b52c96a523cfbaeff40967288a6fcb0e5668f41d1a"
+    },
+    "prefix": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-prefix-check/report.json",
+      "sha256": "52f35ef2b9f3ffa26015b258c6de117507a5829d5ebbf5675dca5e0c6a81519c"
+    },
+    "suffix": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-suffix-trajectories.json",
+      "sha256": "618128adcf0846fc1df882bbdb7e3f60dda9a634009315831a6c00ad858eb229"
+    },
+    "cli": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-suffix-cli/report.json",
+      "sha256": "884c87eb662df0ea04e35d8b7833583fdb936a1a87572bd2eeeae10b3fc6aa3c"
+    },
+    "quality": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-quality.json",
+      "sha256": "6596f159da90b89e3c95147083333f332a749300093013f37d70ef7013f96ae9"
+    },
+    "extended": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-extended-quality.json",
+      "sha256": "34988cb00107cd5149c3be82bc7e162dff223639f9e548b5e74ea4032b9d86fe"
+    },
+    "seeded": {
+      "path": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/projection-dot8-hidden-v1-seeded-stream/report.json",
+      "sha256": "df3a0db83e6e7818197e43aca54277d83c9e998ee081c23c3ec5236a6e132ae9"
+    }
+  },
+  "absolute_oracle_pass_claimed": false,
+  "release_authorized": false
+}

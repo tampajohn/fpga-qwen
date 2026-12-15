@@ -53,9 +53,10 @@ rollback artifacts, current documentation and published evidence.
   threshold was retuned.
   The [eight-row hidden-projection alternative](native_projection_dot8.md) passed
   compiled inspection, an extracted-helper fixture, all100 relative full-logit
-  arrays and the full API36 matrix. The initial36 are included in100. Lifecycle,
-  quality and seeded qualification remain underway; no timing is permitted
-  before the full pass.
+  arrays and the full API36 matrix. The initial36 are included in100. Full
+  prefix/suffix/lifecycle, quality and seeded qualification also passed, with
+  baseline scores4/9 and10/18 unchanged. Timing is the next separate step; no
+  speedup or release is implied by these relative checks.
 - [Controlled numerical diagnostics](native_kv_rounding_diagnosis.md) reproduce
   the native and oracle operations exactly on captured inputs. Smaller local
   discrepancies and fewer changed FP16 bins did not consistently improve error

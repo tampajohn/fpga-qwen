@@ -1,0 +1,157 @@
+{
+  "completed": true,
+  "full_relative_qualification_passed": true,
+  "release_authorized": false,
+  "performance_claim": false,
+  "absolute_oracle_pass_claimed": false,
+  "records": [
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-qualification.json",
+      "archive": "reports/native-cpu-dot8-qualification.json",
+      "sha256": "f24d5b72a397eabc8296e2c60d9f2bc54c7e293330984e9889d3b32e69884daa",
+      "bytes": 3257
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-qualification-controller.json",
+      "archive": "reports/native-cpu-dot8-qualification-controller.json",
+      "sha256": "59963080f8e6926cbbf9380795b0d1afb5be907be124b6c60c96fc2df0f727ea",
+      "bytes": 5405
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-prefix-check/report.json",
+      "archive": "reports/native-cpu-dot8-qualification-prefix.json",
+      "sha256": "52f35ef2b9f3ffa26015b258c6de117507a5829d5ebbf5675dca5e0c6a81519c",
+      "bytes": 282560
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-suffix-trajectories.json",
+      "archive": "reports/native-cpu-dot8-qualification-suffix.json",
+      "sha256": "618128adcf0846fc1df882bbdb7e3f60dda9a634009315831a6c00ad858eb229",
+      "bytes": 429729
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-suffix-cli/report.json",
+      "archive": "reports/native-cpu-dot8-qualification-cli.json",
+      "sha256": "884c87eb662df0ea04e35d8b7833583fdb936a1a87572bd2eeeae10b3fc6aa3c",
+      "bytes": 4232
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-quality.json",
+      "archive": "reports/native-cpu-dot8-qualification-quality.json",
+      "sha256": "6596f159da90b89e3c95147083333f332a749300093013f37d70ef7013f96ae9",
+      "bytes": 43386
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-extended-quality.json",
+      "archive": "reports/native-cpu-dot8-qualification-extended.json",
+      "sha256": "34988cb00107cd5149c3be82bc7e162dff223639f9e548b5e74ea4032b9d86fe",
+      "bytes": 107533
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-seeded-stream/report.json",
+      "archive": "reports/native-cpu-dot8-qualification-seeded.json",
+      "sha256": "df3a0db83e6e7818197e43aca54277d83c9e998ee081c23c3ec5236a6e132ae9",
+      "bytes": 406064
+    },
+    {
+      "source": "build/native-cpu/projection-dot8-hidden-v1-source/design.md",
+      "archive": "tools/experiments/native-projection-dot8/source/design.md",
+      "sha256": "fb9c0a6d6a78e930b6ceaf0701409d452628fc2d9a150e71c9b5312902d423e7",
+      "bytes": 3618
+    },
+    {
+      "source": "build/native-cpu/run_projection_dot8_qualification_v1.py",
+      "archive": "tools/experiments/native-projection-dot8/run_projection_dot8_qualification_v1.py",
+      "sha256": "07dc2a787c903d21f9c8149ed6512b9cf47cd4ae308b70da393f9cc169f32a74",
+      "bytes": 2782
+    },
+    {
+      "source": "build/native-cpu/check_projection_dot8_qualification_v1.py",
+      "archive": "tools/experiments/native-projection-dot8/check_projection_dot8_qualification_v1.py",
+      "sha256": "154e8b9400905455360dd0968c8a1ed826baecc0019b7361ce1c04253da97353",
+      "bytes": 2898
+    },
+    {
+      "source": "tools/check_native_cpu_prefix.py",
+      "archive": "tools/experiments/native-projection-dot8/validation-helpers/check_native_cpu_prefix.py",
+      "sha256": "485c4e7a448a122a017e7568c5dc871eddb877325e98aa504ed1eb6fd63e1e50",
+      "bytes": 12935
+    },
+    {
+      "source": "tools/check_native_suffix.py",
+      "archive": "tools/experiments/native-projection-dot8/validation-helpers/check_native_suffix.py",
+      "sha256": "0b701b30e77ee646c9ed1cbc6fd828384bccc4dca2afd080d9a7061648dd473d",
+      "bytes": 17692
+    },
+    {
+      "source": "tools/check_native_suffix_cli.py",
+      "archive": "tools/experiments/native-projection-dot8/validation-helpers/check_native_suffix_cli.py",
+      "sha256": "9d8cfc781a5523e865bc476b7ab6708c64c2c5f95467283ba4cb2edf80489b2a",
+      "bytes": 9112
+    },
+    {
+      "source": "tools/benchmark_native_cpu.py",
+      "archive": "tools/experiments/native-projection-dot8/validation-helpers/benchmark_native_cpu.py",
+      "sha256": "c8dae800fe3d5ab1ba01f9d4021f44d95377d913cc7ad5487313b7a58dd6c705",
+      "bytes": 19096
+    },
+    {
+      "source": "build/native-cpu/check_active8_extended_quality_v1.py",
+      "archive": "tools/experiments/native-projection-dot8/check_active8_extended_quality_v1.py",
+      "sha256": "7c6e00dff657ceb52e205499ea280dc4198418ee54eb5d0f92e6f78d7ea62402",
+      "bytes": 14513
+    },
+    {
+      "source": "build/native-cpu/check-seeded-stream-regression-v1.py",
+      "archive": "tools/experiments/native-projection-dot8/check-seeded-stream-regression-v1.py",
+      "sha256": "d1a59bcb04d03936677d4dfa7bfe0f48281b642c8ab34e3b857f358298651a43",
+      "bytes": 5030
+    },
+    {
+      "source": "tools/native_cpu_chat.py",
+      "archive": "tools/experiments/native-projection-dot8/validation-helpers/native_cpu_chat.py",
+      "sha256": "154729079992e9c8c0df6e43077789ea73b8f85decb0a000f40e4cc3853b5882",
+      "bytes": 16904
+    },
+    {
+      "source": "tools/chat_protocol.py",
+      "archive": "tools/experiments/native-projection-dot8/validation-helpers/chat_protocol.py",
+      "sha256": "626321aa06c9f050887912be39917a20013f33edae2f93f1bd2112955439652e",
+      "bytes": 4338
+    },
+    {
+      "source": "tools/suffix.py",
+      "archive": "tools/experiments/native-projection-dot8/validation-helpers/suffix.py",
+      "sha256": "06bd949ad8f1c4b96fa641b1bbde8a0e706519f26d4267e7e4e3342999a12ab7",
+      "bytes": 1799
+    },
+    {
+      "source": "tools/benchmark_guard.py",
+      "archive": "tools/experiments/native-projection-dot8/validation-helpers/benchmark_guard.py",
+      "sha256": "f41def8aa43339a14e681bbaa70cfac3270ebc0e91d2c8d0c7b087275620391c",
+      "bytes": 7197
+    }
+  ],
+  "scope": {
+    "exact_arrays": 100,
+    "api_cases": 36,
+    "prefix_cases": 28,
+    "suffix_initial_cases": 35,
+    "suffix_cached_cases": 7,
+    "cli_cases": 5,
+    "quality_correct_total": [
+      4,
+      9
+    ],
+    "extended_quality_correct_total": [
+      10,
+      18
+    ]
+  },
+  "limitations": [
+    "Quality pass is baseline trajectory/nonregression agreement, not all answers correct.",
+    "Known absolute63/64 NumPy failures remain unresolved.",
+    "Full relative qualification authorizes consideration of timing, not promotion or a performance claim.",
+    "Snapshots retain original path assumptions; no binaries, weights or float arrays are archived."
+  ]
+}

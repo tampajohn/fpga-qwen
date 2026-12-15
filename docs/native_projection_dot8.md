@@ -60,7 +60,20 @@ relative identity does not repair the known absolute numerical failures.
 
 The [exact100 archive](../reports/native-cpu-dot8-exact100-archive.json) preserves
 remaining capture metadata, fixtures and frozen lifecycle helper sources.
-Lifecycle/quality/seeded qualification remains underway; helper snapshots alone
-are not pass evidence. Timing is not permitted until full qualification passes.
-No timing has been performed or improvement established, and build20 remains the
-selected release.
+The subsequent [full relative qualification](../reports/native-cpu-dot8-qualification.json)
+and [completed controller](../reports/native-cpu-dot8-qualification-controller.json)
+passed. This includes [prefix28](../reports/native-cpu-dot8-qualification-prefix.json),
+[suffix35 plus7 cached cases and cancellation/restart](../reports/native-cpu-dot8-qualification-suffix.json),
+[CLI5](../reports/native-cpu-dot8-qualification-cli.json),
+[nine-case quality](../reports/native-cpu-dot8-qualification-quality.json),
+[eighteen-case quality](../reports/native-cpu-dot8-qualification-extended.json),
+and [seeded sampled streams](../reports/native-cpu-dot8-qualification-seeded.json).
+The [qualification archive](../reports/native-cpu-dot8-qualification-archive.json)
+binds complete results and the frozen executed helpers.
+
+Both engines scored **4/9 and10/18**, retaining all baseline wrong answers.
+Passing means trajectory agreement and no new regressions on these finite suites,
+not universal correctness or improved answer accuracy. Known absolute63/64
+numerical failures remain failures. Timing may now be considered, but no timing
+has yet been performed or improvement established. Build20 remains selected;
+qualification alone does not authorize release.
