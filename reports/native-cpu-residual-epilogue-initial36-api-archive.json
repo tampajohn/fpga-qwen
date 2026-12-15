@@ -1,0 +1,329 @@
+{
+  "completed": true,
+  "initial_relative_arrays": 36,
+  "api_cases": 36,
+  "full_qualification": false,
+  "performance_claim": false,
+  "release_authorized": false,
+  "records": [
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-initial-validation.json",
+      "archive": "reports/native-cpu-residual-epilogue-initial36-controller.json",
+      "sha256": "bcf72f9c2a212920f5bce871be413fbd2231388c7ae38d8e7a825cd5b19e72c2",
+      "bytes": 9394
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-initial36-exact.json",
+      "archive": "reports/native-cpu-residual-epilogue-initial36-exact.json",
+      "sha256": "779aff370ea6a5a94618e3269fcec5788b0591f3547256e0b338cbae3040e206",
+      "bytes": 39275
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-verify-api/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-verify-api.json",
+      "sha256": "a3df56c0233860d1401dd9e9e9f126784aef0d4428d4b3c7aeb33c94c1eed952",
+      "bytes": 8155
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-verify-api/build.log",
+      "archive": "tools/experiments/native-residual-epilogue/verify-api-build.log",
+      "sha256": "a7ab268a7e44d38ee9c15e7a5e749c676fe44bd7c3bec677b847066659bc8566",
+      "bytes": 875
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-build/manifest.json",
+      "archive": "reports/native-cpu-residual-epilogue-build.json",
+      "sha256": "3e69ec883e3dccbd5ccea1bd54391ca533884aa3de3fdc78fbc192b7c70d0175",
+      "bytes": 2655
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-build/build.log",
+      "archive": "tools/experiments/native-residual-epilogue/build.log",
+      "sha256": "f443891b39c802a1e2adde91a98a4f5664670f5f569c68c50e983a638b1bd304",
+      "bytes": 864
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-initial-85-candidate-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-initial85-candidate-capture.json",
+      "sha256": "fba4399810fefd48fd98fe52a92c17e00eb104d84203d615e9d812c6ff0d9e2d",
+      "bytes": 135678
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-85-reference-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-initial85-reference-capture.json",
+      "sha256": "43f25aaa897e19ee8aa17754fe3fb7ac4d91762c57c2866e47ff6dedbf306b8d",
+      "bytes": 135623
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-initial-452-candidate-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-initial452-candidate-capture.json",
+      "sha256": "84bcbaefc34e9d353b147cef5a72836b43049747932437acaafb4eca8cd8667a",
+      "bytes": 135468
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-452-reference-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-initial452-reference-capture.json",
+      "sha256": "76d2db04ee9d4793eb29f0b76a9ddab2c97acb14f85be0fea14c71a962ceecc8",
+      "bytes": 135421
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-initial-1024-candidate-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-initial1024-candidate-capture.json",
+      "sha256": "37f44e6c4ce6921d0c4bf30129a6b0afc8ee1b7b1b9fcffbb921cb7dfad04bed",
+      "bytes": 138412
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-1024-reference-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-initial1024-reference-capture.json",
+      "sha256": "6f8fa3141a748144c4875d925be023fa10751bc29ad49c84ddf119a4edb4952f",
+      "bytes": 138369
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-initial-2048-candidate-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-initial2048-candidate-capture.json",
+      "sha256": "dbc8b38ac54e5fdc2b2c50a9e6d17e5dd05ee7b8e20363c94741b572ae20977a",
+      "bytes": 147628
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-2048-reference-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-initial2048-reference-capture.json",
+      "sha256": "8ee1ca74100660e9e3f86886a0e76aaab25fc2dba6b352eab5e65514bf38e3b2",
+      "bytes": 147585
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-initial-3968-candidate-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-initial3968-candidate-capture.json",
+      "sha256": "62afe16b8fcf1fa52c62c8552f6af10d616de08406ba6e316fea2074ef100851",
+      "bytes": 164908
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-3968-reference-logits/report.json",
+      "archive": "reports/native-cpu-residual-epilogue-initial3968-reference-capture.json",
+      "sha256": "6d02a811efbc98cb0c38e902ca579f3dfe3fb1d2d7df5f6f6b1d9ee229fea667",
+      "bytes": 164865
+    },
+    {
+      "source": "build/native-cpu/run_residual_epilogue_validation_v1.py",
+      "archive": "tools/experiments/native-residual-epilogue/run_residual_epilogue_validation_v1.py",
+      "sha256": "b122db367c9174edacac7bc623bf0499451b230f1840699331ae19c7f35faa3d",
+      "bytes": 6723
+    },
+    {
+      "source": "build/native-cpu/run-residual-epilogue-b1-v1-exact-gates.sh",
+      "archive": "tools/experiments/native-residual-epilogue/run-residual-epilogue-b1-v1-exact-gates.sh",
+      "sha256": "5f048eac6efbca756e0ddba5cdd04fccec1be20f3d254493e59f6a469854b906",
+      "bytes": 6555
+    },
+    {
+      "source": "build/native-cpu/run-residual-epilogue-b1-v1-newboundary.py",
+      "archive": "tools/experiments/native-residual-epilogue/run-residual-epilogue-b1-v1-newboundary.py",
+      "sha256": "fc5fedaa61f86a914535af3edfb2c9c8a5c5e4995d6c2e92254f6e7d8a1dd901",
+      "bytes": 3768
+    },
+    {
+      "source": "build/native-cpu/run-residual-epilogue-b1-v1-step-edges.py",
+      "archive": "tools/experiments/native-residual-epilogue/run-residual-epilogue-b1-v1-step-edges.py",
+      "sha256": "c1eb439a9ede058f38989be3866026774e53ff39ecdaea285374d774f110b17b",
+      "bytes": 3755
+    },
+    {
+      "source": "build/native-cpu/run_residual_epilogue_qualification_v1.py",
+      "archive": "tools/experiments/native-residual-epilogue/run_residual_epilogue_qualification_v1.py",
+      "sha256": "ec37f9daf4ae415a39e20a80bba73ba998dae82b562051088aacc7758cad689f",
+      "bytes": 2812
+    },
+    {
+      "source": "build/native-cpu/check_residual_epilogue_qualification_v1.py",
+      "archive": "tools/experiments/native-residual-epilogue/check_residual_epilogue_qualification_v1.py",
+      "sha256": "61baa54505b28637679cfef5656745353d0f1f0ab63252c277463c879b2ccd57",
+      "bytes": 3302
+    },
+    {
+      "source": "build/native-cpu/active8_baseline_bridge.py",
+      "archive": "tools/experiments/native-residual-epilogue/active8_baseline_bridge.py",
+      "sha256": "60d64b9f23165757647b1eb32b62e2e09053fff49cf15cef3d50f76e0f620082",
+      "bytes": 1623
+    },
+    {
+      "source": "build/native-cpu/check_active8_extended_quality_v1.py",
+      "archive": "tools/experiments/native-residual-epilogue/check_active8_extended_quality_v1.py",
+      "sha256": "7c6e00dff657ceb52e205499ea280dc4198418ee54eb5d0f92e6f78d7ea62402",
+      "bytes": 14513
+    },
+    {
+      "source": "build/native-cpu/check-seeded-stream-regression-v1.py",
+      "archive": "tools/experiments/native-residual-epilogue/check-seeded-stream-regression-v1.py",
+      "sha256": "d1a59bcb04d03936677d4dfa7bfe0f48281b642c8ab34e3b857f358298651a43",
+      "bytes": 5030
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-adapters.md",
+      "archive": "tools/experiments/native-residual-epilogue/residual-epilogue-b1-v1-adapters.md",
+      "sha256": "ef9adea5555f8aa2ed4f4b486a4d0d7e608eda13b0080a1e84b9623569a51ea7",
+      "bytes": 2787
+    },
+    {
+      "source": "build/native-cpu/prepare_residual_epilogue_b1_v1.py",
+      "archive": "tools/experiments/native-residual-epilogue/prepare_residual_epilogue_b1_v1.py",
+      "sha256": "7b3a9216703b320e8a8c85299c9a59145f6994b215fad9ca3451da115c4ce1b3",
+      "bytes": 3960
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-source/candidate.patch",
+      "archive": "tools/experiments/native-residual-epilogue/source/candidate.patch",
+      "sha256": "ff85f41dc3f5b3f8b5a03e18e4c263fadc64fbf051f20c4e997a8d8417e462dc",
+      "bytes": 4292
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-source/core.cpp",
+      "archive": "tools/experiments/native-residual-epilogue/source/core.cpp",
+      "sha256": "6bd9cf6f48cf89fa82bba85c24c3d4565d7b0a8f28a5e614c40936a50745a0dd",
+      "bytes": 53739
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-source/core.hpp",
+      "archive": "tools/experiments/native-residual-epilogue/source/core.hpp",
+      "sha256": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357",
+      "bytes": 2318
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-source/design.md",
+      "archive": "tools/experiments/native-residual-epilogue/source/design.md",
+      "sha256": "7b56ff373582ea8a38e56980c3ce34a581b755633a632b82e55fe5185bb5348f",
+      "bytes": 4103
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-source/experiment.json",
+      "archive": "tools/experiments/native-residual-epilogue/source/experiment.json",
+      "sha256": "97ded6d304e6bad4cd68ea08a98899de52d7f2f5433e5931a69b9e01d043a159",
+      "bytes": 1828
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-source/main.cpp",
+      "archive": "tools/experiments/native-residual-epilogue/source/main.cpp",
+      "sha256": "4d9b8ef4bba56188e2fd456ac2fa15f520209c5e958e7b19c16f7dedb04f9e47",
+      "bytes": 12410
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-tests/kernel_compare.cpp",
+      "archive": "tools/experiments/native-residual-epilogue/tests/kernel_compare.cpp",
+      "sha256": "51cc75c7c83cad42f2b854d420453406a69ed995b227e39d544d9bab8c2abd43",
+      "bytes": 3294
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-tests/kernels.inc",
+      "archive": "tools/experiments/native-residual-epilogue/tests/kernels.inc",
+      "sha256": "2c2605f429b6e389a73d9b669396d0fa7deeea0fbb728b0eacd57182e002925b",
+      "bytes": 2831
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-tests/preparation.json",
+      "archive": "tools/experiments/native-residual-epilogue/tests/preparation.json",
+      "sha256": "a0fec6daf4f9ec0646c031b0893f18203077bc87a3e46b614f544fc3a7944dc4",
+      "bytes": 1139
+    },
+    {
+      "source": "tools/capture_native_cpu_logits.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/capture_native_cpu_logits.py",
+      "sha256": "0734158bf38e8a8d34cc43655a58d56bc206f09ce2e8e569e2c14707232205de",
+      "bytes": 8694
+    },
+    {
+      "source": "tools/compare_native_cpu_captures.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/compare_native_cpu_captures.py",
+      "sha256": "63669a5601cda5f75f1ff1814d290a0e38f1790e4b1980fd898f726609df71d5",
+      "bytes": 4011
+    },
+    {
+      "source": "tools/check_native_verify.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/check_native_verify.py",
+      "sha256": "4a2e84d35ac41c5d22990d450361f1b9df03a6859a64f9c1bdf84519212d970f",
+      "bytes": 8414
+    },
+    {
+      "source": "tools/native_verify_check.cpp",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/native_verify_check.cpp",
+      "sha256": "4862807f53894745d1b865ad88492b0347f542c662782299efe692f610644726",
+      "bytes": 6750
+    },
+    {
+      "source": "tools/native_cpu_chat.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/native_cpu_chat.py",
+      "sha256": "154729079992e9c8c0df6e43077789ea73b8f85decb0a000f40e4cc3853b5882",
+      "bytes": 16904
+    },
+    {
+      "source": "tools/benchmark_guard.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/benchmark_guard.py",
+      "sha256": "f41def8aa43339a14e681bbaa70cfac3270ebc0e91d2c8d0c7b087275620391c",
+      "bytes": 7197
+    },
+    {
+      "source": "tools/benchmark_native_phase0.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/benchmark_native_phase0.py",
+      "sha256": "2072dff376baf6e0476c7beddfae311483ea2a15a3af54af8622ad8bbbe17b7e",
+      "bytes": 29177
+    },
+    {
+      "source": "tools/build_native_cpu.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/build_native_cpu.py",
+      "sha256": "922bf254ac791ed365344a9d8fb353ce12578426600d561d97c4a6146d52c3e5",
+      "bytes": 3718
+    },
+    {
+      "source": "tools/check_native_cpu_prefix.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/check_native_cpu_prefix.py",
+      "sha256": "485c4e7a448a122a017e7568c5dc871eddb877325e98aa504ed1eb6fd63e1e50",
+      "bytes": 12935
+    },
+    {
+      "source": "tools/check_native_suffix.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/check_native_suffix.py",
+      "sha256": "0b701b30e77ee646c9ed1cbc6fd828384bccc4dca2afd080d9a7061648dd473d",
+      "bytes": 17692
+    },
+    {
+      "source": "tools/check_native_suffix_cli.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/check_native_suffix_cli.py",
+      "sha256": "9d8cfc781a5523e865bc476b7ab6708c64c2c5f95467283ba4cb2edf80489b2a",
+      "bytes": 9112
+    },
+    {
+      "source": "tools/benchmark_native_cpu.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/benchmark_native_cpu.py",
+      "sha256": "c8dae800fe3d5ab1ba01f9d4021f44d95377d913cc7ad5487313b7a58dd6c705",
+      "bytes": 19096
+    },
+    {
+      "source": "tools/chat_protocol.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/chat_protocol.py",
+      "sha256": "626321aa06c9f050887912be39917a20013f33edae2f93f1bd2112955439652e",
+      "bytes": 4338
+    },
+    {
+      "source": "tools/suffix.py",
+      "archive": "tools/experiments/native-residual-epilogue/validation-helpers/suffix.py",
+      "sha256": "06bd949ad8f1c4b96fa641b1bbde8a0e706519f26d4267e7e4e3342999a12ab7",
+      "bytes": 1799
+    },
+    {
+      "source": "build/native-cpu/build-20/manifest.json",
+      "archive": "tools/experiments/native-residual-epilogue/reference-metadata/build20-manifest.json",
+      "sha256": "d6329dc58d1e1a02b49189384db1fedbb64a3622082bf91ae8a9505a393e5bca",
+      "bytes": 3149
+    },
+    {
+      "source": "build/native-cpu/projection-rowqueue-v1-initial-exact.json",
+      "archive": "tools/experiments/native-residual-epilogue/reference-metadata/projection-rowqueue-v1-initial-exact.json",
+      "sha256": "7132863fbec5962d25abe5f07b8346619d27d8129e0275bcb698d50e3fbfe4a8",
+      "bytes": 39197
+    }
+  ],
+  "limitations": [
+    "Only initial36 and API36 are claimed completed here. Full100 and lifecycle qualification remain separate.",
+    "Frozen adapters are source snapshots, not evidence that pending stages passed.",
+    "API test compiles the candidate core/header with a dedicated harness, not the chat executable.",
+    "Raw arrays, binaries and weights remain local.",
+    "Known build20 absolute63/64 numerical failures remain unresolved."
+  ]
+}

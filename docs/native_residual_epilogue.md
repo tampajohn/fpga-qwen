@@ -14,7 +14,27 @@ or a speed improvement. The [initial evidence](../reports/native-cpu-residual-ep
 records their scope and provenance; the [frozen design](../tools/experiments/native-residual-epilogue/design.md)
 defines the remaining gates.
 
-Full model qualification is in progress. No timing or release claim is made.
+The [initial model controller](../reports/native-cpu-residual-epilogue-initial36-controller.json)
+completed successfully. Its [exact comparison](../reports/native-cpu-residual-epilogue-initial36-exact.json)
+matched **36 complete vocabulary arrays** across 85/452/1024/2048/3968-token
+prompts, using two repeats and decode12/prefill6. All candidate captures are fresh;
+the immutable reference captures come from pristine Build 20, even though their
+local paths contain the earlier rowqueue experiment name.
+
+The [full B2 API matrix](../reports/native-cpu-residual-epilogue-verify-api.json)
+also passed **36 prefix/commit cases**, with workers1/12/64, prefixes
+0/1/511/512/513/3966, and commit lengths1/2. This test compiles the candidate's
+core/header with a dedicated harness; it is separate from the chat executable.
+
+The [archive inventory](../reports/native-cpu-residual-epilogue-initial36-api-archive.json)
+binds the completed controller, capture metadata, API results, build manifest,
+and unchanged source/design/test/adapter snapshots. Raw arrays, binaries and
+weights remain local. The full relative gate will contain100 arrays, including
+these36 rather than adding them again.
+
+Full model qualification is still pending, including the remaining boundaries,
+prefix/suffix lifecycle, conversation quality and seeded trajectories. No timing
+or release claim is made.
 Build 20 remains the serving default. Its existing absolute numerical failures
 at actual contexts 63/64 remain unresolved; relative equality must not be
 reported as passing those absolute tolerances.

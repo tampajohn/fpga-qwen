@@ -1,0 +1,12 @@
+{
+  "prepared_only": true,
+  "executed": false,
+  "source_sha256": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/prepare_residual_epilogue_b1_v1.py": "7b3a9216703b320e8a8c85299c9a59145f6994b215fad9ca3451da115c4ce1b3",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-source/design.md": "7b56ff373582ea8a38e56980c3ce34a581b755633a632b82e55fe5185bb5348f",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-source/candidate.patch": "ff85f41dc3f5b3f8b5a03e18e4c263fadc64fbf051f20c4e997a8d8417e462dc",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-source/experiment.json": "97ded6d304e6bad4cd68ea08a98899de52d7f2f5433e5931a69b9e01d043a159",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-tests/kernel_compare.cpp": "51cc75c7c83cad42f2b854d420453406a69ed995b227e39d544d9bab8c2abd43",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-tests/kernels.inc": "2c2605f429b6e389a73d9b669396d0fa7deeea0fbb728b0eacd57182e002925b"
+  }
+}

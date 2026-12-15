@@ -1,0 +1,24 @@
+{
+  "prepared_only": true,
+  "executed": false,
+  "baseline": "build-20",
+  "baseline_source_sha256": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/engine/core.cpp": "e9e07fad8f5f5930eb8fb05f4cfa9eb736a544ae44685660747c25f918fcd884",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/engine/core.hpp": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/engine/main.cpp": "4d9b8ef4bba56188e2fd456ac2fa15f520209c5e958e7b19c16f7dedb04f9e47"
+  },
+  "source_sha256": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-source/core.cpp": "6bd9cf6f48cf89fa82bba85c24c3d4565d7b0a8f28a5e614c40936a50745a0dd",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-source/core.hpp": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-source/main.cpp": "4d9b8ef4bba56188e2fd456ac2fa15f520209c5e958e7b19c16f7dedb04f9e47"
+  },
+  "kernel_fixture_sha256": "2c2605f429b6e389a73d9b669396d0fa7deeea0fbb728b0eacd57182e002925b",
+  "scope": "Ordinary B1 O/down projection residual epilogues only; no composition",
+  "arithmetic": "Original dot4/scalar per-output FMA/reduction followed by separate FP32 addition of existing x; no add into accumulators.",
+  "unchanged": "Static Pool and barriers, row grouping, B>1 original project+residual pass, B2, vocabulary head, weight layout, storage, compiler flags.",
+  "limitations": [
+    "No performance estimate: component profiler did not isolate residual cost.",
+    "Removes temporary output traffic and coordinator passes, not projection weight bytes.",
+    "Known absolute63/64 oracle gaps persist; requires full relative qualification before timing."
+  ]
+}

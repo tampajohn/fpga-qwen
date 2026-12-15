@@ -1,0 +1,170 @@
+{
+  "completed": true,
+  "passed": true,
+  "full_acceptance_matrix_passed": true,
+  "smoke": false,
+  "gpu": false,
+  "pytorch": false,
+  "performance_claim_eligible": false,
+  "guard_before": {
+    "directory": "/Users/jadams/workspace/sandbox/fpga-qwen/build/benchmark-status",
+    "metadata": {
+      "name": "Residual epilogue full B2 API acceptance",
+      "pid": 42379,
+      "run_id": "38954fe0cbcac396e861ef5a2265568d",
+      "started_at": "2026-12-15T21:38:52.033110+00:00"
+    }
+  },
+  "workers": [
+    1,
+    12,
+    64
+  ],
+  "prefill_workers": 6,
+  "prefixes": [
+    0,
+    1,
+    511,
+    512,
+    513,
+    3966
+  ],
+  "commits": [
+    1,
+    2
+  ],
+  "runs": [
+    {
+      "workers": 1,
+      "command": [
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-verify-api/native_verify_check",
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin",
+        "1"
+      ],
+      "completed": true,
+      "returncode": 0,
+      "stdout_sha256": "9a7bde8cf6ac9be2f3d8f2e49e29b679bebb67d4948719d0c89b3dfe145f410b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "completed": true,
+        "passed": true,
+        "workers": 1,
+        "prefill_workers": 6,
+        "prefix_commit_cases": 12,
+        "edge_cases_passed": true
+      }
+    },
+    {
+      "workers": 12,
+      "command": [
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-verify-api/native_verify_check",
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin",
+        "12"
+      ],
+      "completed": true,
+      "returncode": 0,
+      "stdout_sha256": "adc1407130e2c0cdef0ed43cba3db99e807775264234be986f4a8361274f0294",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "completed": true,
+        "passed": true,
+        "workers": 12,
+        "prefill_workers": 6,
+        "prefix_commit_cases": 12,
+        "edge_cases_passed": true
+      }
+    },
+    {
+      "workers": 64,
+      "command": [
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-verify-api/native_verify_check",
+        "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin",
+        "64"
+      ],
+      "completed": true,
+      "returncode": 0,
+      "stdout_sha256": "eb82d0378473574fa4ff527d5c0b195239dbe73a428fddfd9ec6ce5f7af39d73",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "completed": true,
+        "passed": true,
+        "workers": 64,
+        "prefill_workers": 6,
+        "prefix_commit_cases": 12,
+        "edge_cases_passed": true
+      }
+    }
+  ],
+  "prefix_token_formula": "32 + (index * 37) % 1000",
+  "verification_ids": [
+    9707,
+    11
+  ],
+  "ordinary_continuation_ids": [
+    42,
+    99
+  ],
+  "scope": "Direct core API: both full-vocabulary logits and normalized hidden rows must match two sequential steps bit-for-bit. Commit rollback is checked with different ordinary continuation IDs.",
+  "limitations": [
+    "Synthetic predetermined valid-token prefixes, not conversation-quality fixtures.",
+    "Validation errors must preserve state/pending views. Reset and truncate must abort pending work.",
+    "Execution-error reset contract is source-reviewed separately; no OOM, hardware fault, or failure injection is attempted.",
+    "No CLI sampler, browser integration, drafting acceptance rate, or performance claim."
+  ],
+  "inputs": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin": "033d4fad0de8d0af88070a0ba96f325ac811811789721a5632dcf8f413afeec9",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin.index": "c2fa52ca4b3e65c7c1be989dfe472ec0661e474f9ed43e3825563299123452b7",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/weights.bin.manifest.json": "0627290518a5f7d559b4978e36b407e912a27af0e6c1fb772b056f9eee05685e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-verify-api/native_verify_check": "bda639289b80c06552aac4edf782dc73e3d3abb37aac3e0d5233db77c019db1b"
+  },
+  "source_directory": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-source",
+  "source_scope": "Selected core.cpp/core.hpp frozen beside the unchanged API test harness; this gate builds its own executable, not the chat binary.",
+  "source_hashes": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-source/core.cpp": "6bd9cf6f48cf89fa82bba85c24c3d4565d7b0a8f28a5e614c40936a50745a0dd",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-source/core.hpp": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/native_verify_check.cpp": "4862807f53894745d1b865ad88492b0347f542c662782299efe692f610644726",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/check_native_verify.py": "4a2e84d35ac41c5d22990d450361f1b9df03a6859a64f9c1bdf84519212d970f",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/benchmark_native_phase0.py": "2072dff376baf6e0476c7beddfae311483ea2a15a3af54af8622ad8bbbe17b7e",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/benchmark_guard.py": "f41def8aa43339a14e681bbaa70cfac3270ebc0e91d2c8d0c7b087275620391c"
+  },
+  "frozen_source_hashes": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-verify-api/source/core.cpp": "6bd9cf6f48cf89fa82bba85c24c3d4565d7b0a8f28a5e614c40936a50745a0dd",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-verify-api/source/core.hpp": "70cce7277ce0c6932c509b734e9b65172280de6be46df237b802f1a0c0991357",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-verify-api/source/native_verify_check.cpp": "4862807f53894745d1b865ad88492b0347f542c662782299efe692f610644726"
+  },
+  "removed_environment_names": [],
+  "requested_veclib_maximum_threads": 6,
+  "thread_scope": "Core decode workers explicit; prefill workers6. Accelerate thread request is not a pinning guarantee.",
+  "build": {
+    "command": [
+      "/usr/bin/clang++",
+      "-std=c++20",
+      "-O3",
+      "-mcpu=native",
+      "-flto=thin",
+      "-ffp-contract=fast",
+      "-fno-math-errno",
+      "-pthread",
+      "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-verify-api/source/core.cpp",
+      "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-verify-api/source/native_verify_check.cpp",
+      "-framework",
+      "Accelerate",
+      "-o",
+      "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-verify-api/native_verify_check"
+    ],
+    "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.4.0\nThread model: posix\nInstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin\n",
+    "returncode": 0,
+    "binary": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-verify-api/native_verify_check",
+    "binary_sha256": "bda639289b80c06552aac4edf782dc73e3d3abb37aac3e0d5233db77c019db1b",
+    "linked_libraries": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/residual-epilogue-b1-v1-verify-api/native_verify_check:\n\t/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)\n\t/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 2100.43.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)\n"
+  },
+  "guard_after": {
+    "directory": "/Users/jadams/workspace/sandbox/fpga-qwen/build/benchmark-status",
+    "metadata": {
+      "name": "Residual epilogue full B2 API acceptance",
+      "pid": 42379,
+      "run_id": "38954fe0cbcac396e861ef5a2265568d",
+      "started_at": "2026-12-15T21:38:52.033110+00:00"
+    }
+  }
+}
