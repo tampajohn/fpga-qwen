@@ -149,8 +149,14 @@ async function checkStatus() {
     ready = status.ready;
     benchmarkRunning = status.benchmark?.running === true;
     $('benchmark-banner').hidden = !benchmarkRunning;
+    const progress = status.benchmark?.progress;
+    const progressText = progress && typeof progress.phase === 'string'
+      && Number.isInteger(progress.completed_rounds) && Number.isInteger(progress.total_rounds)
+      && progress.total_rounds > 0 && progress.completed_rounds >= 0
+      && progress.completed_rounds <= progress.total_rounds
+      ? ` · ${progress.phase} · ${progress.completed_rounds}/${progress.total_rounds} rounds completed` : '';
     $('benchmark-banner').textContent = benchmarkRunning
-      ? `Benchmark running: ${status.benchmark.name || 'CPU benchmark'}. Sending is paused; your draft is kept.` : '';
+      ? `Benchmark running: ${status.benchmark.name || 'CPU benchmark'}${progressText}. Sending is paused; your draft is kept.` : '';
     const lastRun = status.benchmark?.last_run;
     $('benchmark-last').hidden = benchmarkRunning || !lastRun;
     $('benchmark-last').textContent = lastRun

@@ -16,6 +16,7 @@ from chat_protocol import ChatProtocol
 from conversation_eval import CASES, evaluate_response, suite_fingerprint
 from experiment import ROOT, locate_model
 from native_cpu_chat import NativeCPUChat, EOS
+from benchmark_guard import BenchmarkGate
 
 
 def extended_prompts(protocol, count):
@@ -245,8 +246,12 @@ def main():
                     raise RuntimeError('Historical prompt lengths changed')
                 report['prompts'] = {name:dict(ids=ids,count=len(ids)) for name,ids in prompts.items()}
             expected = {}
+            progress = BenchmarkGate(args.guard_state_dir)
+            progress.publish_progress('Preflight', 0, rounds)
             def visit(config,phase,round_index=None,order_index=None):
                 guard(args.guard_state_dir)
+                progress.publish_progress('Preflight' if phase == 'preflight' else f'Round {round_index + 1}: {config["name"]}',
+                                          0 if round_index is None else round_index, rounds)
                 tag = phase if round_index is None else f'round-{round_index:03d}'
                 record = dict(config=config['name'],phase=phase,round=round_index,order_index=order_index,profiles={})
                 report['preflight' if phase=='preflight' else 'visits'].append(record)
@@ -269,6 +274,7 @@ def main():
             for index in range(rounds):
                 order = configs if index%2==0 else list(reversed(configs))
                 for position,config in enumerate(order):visit(config,'scored',index,position)
+                progress.publish_progress('Rounds complete' if index + 1 == rounds else 'Between rounds', index + 1, rounds)
             summarize(report)
             report['paired_sampling_complete'] = args.mode=='confirmation'
         if build is not None: verify_build(build)

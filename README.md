@@ -152,7 +152,10 @@ in the same conversation; partial tails are recomputed. Prefixes shorter than a
 complete block are processed fresh. Supporting releases offer one-token n-gram
 drafting in Greedy mode, off by default; Chat mode disables it. Stop
 terminates the active native process, and the next request starts with fresh KV state. Benchmark jobs block generation and
-show a banner through browser polling.
+show a banner through browser polling. When `tools/benchmark_native_cpu.py` runs
+directly under `tools/benchmark_guard.py`, the banner also shows its phase and
+completed paired rounds. Other controllers retain the running banner. Progress
+is best-effort telemetry, not an ETA; the process lock controls when sending resumes.
 
 Installed llama.cpp choices remain available; the default launcher also offers
 installed simulator choices. The browser llama.cpp entries currently use the
