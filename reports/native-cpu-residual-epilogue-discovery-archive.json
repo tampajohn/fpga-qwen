@@ -1,0 +1,52 @@
+{
+  "completed": true,
+  "status": "parked",
+  "advancement_gate_passed": false,
+  "release_authorized": false,
+  "absolute_oracle_pass_claimed": false,
+  "performance_claim_eligible": false,
+  "records": [
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-standard-discovery.json",
+      "archive": "reports/native-cpu-residual-epilogue-standard-discovery.json",
+      "sha256": "d2fdc10e788d29fd1db54919ade3c4b2fff46a7bea10b1d5e58458179c8645fc",
+      "bytes": 95049
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-extended-discovery.json",
+      "archive": "reports/native-cpu-residual-epilogue-extended-discovery.json",
+      "sha256": "a1f5e1eff0789cd24b75f53067b316a03fb905b9775ddc9e8a60e5b2884c47b0",
+      "bytes": 324199
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-discovery-controller.json",
+      "archive": "reports/native-cpu-residual-epilogue-discovery-controller.json",
+      "sha256": "6c61b7a15df826c80e67fded0510976102061d7fd291287dc801fc226bfcfe67",
+      "bytes": 13820
+    },
+    {
+      "source": "build/native-cpu/residual-epilogue-b1-v1-discovery-decision.json",
+      "archive": "reports/native-cpu-residual-epilogue-discovery-decision.json",
+      "sha256": "23cbaa679ba4ae27e571211aabe89902591ecf4ad757f8195468458f708f73fd",
+      "bytes": 6497
+    },
+    {
+      "source": "build/native-cpu/run_residual_epilogue_discovery_v1.py",
+      "archive": "tools/experiments/native-residual-epilogue/run_residual_epilogue_discovery_v1.py",
+      "sha256": "596788f21d8b7ed95a52c0c1ee34222566f89273ba5df542a5b17dd77ce143ed",
+      "bytes": 12161
+    },
+    {
+      "source": "build/native-cpu/residual_epilogue_discovery_design_v1.md",
+      "archive": "tools/experiments/native-residual-epilogue/residual_epilogue_discovery_design_v1.md",
+      "sha256": "d8932835df6b233352949bc0347bac65784e872bb3327752f4e531e0c0e0a710",
+      "bytes": 2781
+    }
+  ],
+  "limitations": [
+    "All raw pairs and context results retained, including favorable452-token results.",
+    "Three exploratory pairs do not prove universal slowdown or provide confidence intervals.",
+    "No selective rerun, context threshold, parameter sweep or composition authorized.",
+    "Known absolute63/64 numerical failures remain unresolved."
+  ]
+}

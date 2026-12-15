@@ -1,5 +1,9 @@
 # B1 residual epilogue experiment
 
+**Parked after the fixed exploratory screen.** Full relative qualification
+passed, but both preregistered performance advancement conditions failed.
+Build 20 remains selected; no follow-up release is authorized.
+
 This isolated Build 20 candidate writes O/down projection results directly into
 the existing residual destination after completing each original dot reduction.
 It removes the intermediate output store/reload and two coordinator addition
@@ -44,11 +48,37 @@ preserves the reports, remaining capture metadata and STEP fixtures.
 These are finite equivalence and nonregression checks. Both engines retain the
 baseline wrong answers; no answer-quality improvement or universal correctness
 is claimed. The [fixed discovery design](../tools/experiments/native-residual-epilogue/residual_epilogue_discovery_design_v1.md)
-and controller are prepared for three paired rounds at each standard and extended
-workload. Full qualification is a prerequisite. Advancement requires a geometric
+and controller specified three paired rounds at each standard and extended
+workload. Full qualification preceded timing. Advancement required a geometric
 mean of five median decode ratios above1 and every median request ratio at
 least0.95; a favorable screen would permit independent confirmation only.
-No timing result or release claim is made in this qualification record.
+
+The completed [standard](../reports/native-cpu-residual-epilogue-standard-discovery.json)
+and [extended](../reports/native-cpu-residual-epilogue-extended-discovery.json)
+reports retain all visits, token streams and outliers. Standard85/452 used32
+outputs and extended1024/2048/3968 used128, with12 decode/6 prefill workers,
+one warmup per visit/profile, and baseline-first alternating pairs.
+
+The [decision](../reports/native-cpu-residual-epilogue-discovery-decision.json)
+reports aggregate decode ratio **0.9321127**, below1; the median request floor
+also failed. All context results, including the favorable452-token case, remain:
+
+| Prompt tokens | Decode median ratio | TTFT median ratio | Request median ratio |
+|---:|---:|---:|---:|
+|85|0.8432|0.9233|0.8667|
+|452|1.2237|1.0066|1.0828|
+|1024|0.8330|1.0228|0.9135|
+|2048|0.8778|0.9885|0.9444|
+|3968|0.9327|0.9950|1.0009|
+
+Ratios above1 favor the candidate: candidate/reference decode throughput and
+reference/candidate TTFT/request latency. These are medians of paired ratios.
+Three pairs and uncontrolled host activity do not establish confidence intervals
+or universal slowdown. The [controller](../reports/native-cpu-residual-epilogue-discovery-controller.json)
+and [archive](../reports/native-cpu-residual-epilogue-discovery-archive.json) retain
+the complete evidence and unchanged design. The fixed candidate is parked;
+no selective rerun, context threshold, parameter sweep or composition follows.
+
 Build 20 remains the serving default. Its existing absolute numerical failures
 at actual contexts 63/64 remain unresolved; relative equality must not be
 reported as passing those absolute tolerances.

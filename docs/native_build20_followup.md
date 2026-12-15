@@ -16,7 +16,7 @@ preregistered criteria. Their results remain separate from each other and from
 the attention-worker experiment; timing ratios are not pooled or multiplied into
 a predicted benefit.
 
-The dot8, rowqueue, attention-worker, greedy-selector and numerical-repair
+The residual-epilogue, dot8, rowqueue, attention-worker, greedy-selector and numerical-repair
 investigations below are parked. Their evidence remains useful, but they are not
 ongoing release work.
 
@@ -66,6 +66,13 @@ rollback artifacts, current documentation and published evidence.
   discrepancies and fewer changed FP16 bins did not consistently improve error
   magnitude. Further speculative arithmetic repairs are parked; finer prefix
   blocks remain held under unchanged acceptance limits.
+- The [B1 residual epilogue](native_residual_epilogue.md) passed its896-case
+  helper comparison, compiled inspection, full100-array/API36 and lifecycle,
+  quality and seeded qualification. Its fixed three-pair screen failed both
+  advancement rules: aggregate decode ratio0.9321127 and a failed0.95 median
+  request floor. The favorable452-token result and every raw pair are retained.
+  This exploratory result parks the candidate; it does not prove universal
+  slowdown. No context threshold, selective rerun or parameter sweep follows.
 
 Build 20 remains the selected release. No follow-up candidate has been promoted.
 Runtime availability is a separate operational check; these artifacts do not
