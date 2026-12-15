@@ -1,0 +1,46 @@
+{
+  "completed": true,
+  "passed": true,
+  "scope": "Local compiler/runtime capability only; no model correctness or performance claim",
+  "observed_stdout": {
+    "passed": true,
+    "streaming_f32_lanes": 16
+  },
+  "hardware_checks": {
+    "hw.optional.arm.FEAT_SME": 1,
+    "hw.optional.arm.FEAT_SME2": 1,
+    "hw.optional.arm.FEAT_SME_F32F32": "unknown OID, not a negative capability result"
+  },
+  "compile_command": [
+    "/usr/bin/clang++",
+    "-std=c++20",
+    "-O3",
+    "-mcpu=native",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/sme-capability-probe-v1.cpp",
+    "-o",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/sme-capability-probe-v1"
+  ],
+  "compiler_observed_after_execution": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.4.0\nThread model: posix\nInstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin\n",
+  "compile_exit_code_observed": 0,
+  "run_exit_code_observed": 0,
+  "provenance": "Retrospective record of root-observed guarded compile and run; hashes collected after execution, not compile-time attestation.",
+  "artifact_sha256": {
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/sme-capability-probe-v1.cpp": "46529fecefe2d2b0e721216e85458d4714b488c925ba0ba2b2c817878336bcf9",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/sme-capability-probe-v1": "95a30a91fa37b7421379f10e3764f86e7b9f637bdae2503e0c8608b21f2dca94",
+    "/Users/jadams/workspace/sandbox/fpga-qwen/tools/experiments/native-streaming-simd/sme-capability-probe-v1.cpp": "46529fecefe2d2b0e721216e85458d4714b488c925ba0ba2b2c817878336bcf9"
+  },
+  "compiled_streaming_instructions_observed": [
+    "smstart sm",
+    "fmad z0.s, p0/m, z1.s, z2.s",
+    "cntw x0",
+    "smstop sm"
+  ],
+  "limitations": [
+    "Small finite FMA probe only; no FP16 conversion, model routing, numerical boundary, speed or energy claim.",
+    "No candidate installed in the serving engine."
+  ],
+  "references": [
+    "https://arm-software.github.io/acle/main/acle.html",
+    "https://learn.arm.com/learning-paths/cross-platform/multiplying-matrices-with-sme2/3-streaming-mode/"
+  ]
+}
