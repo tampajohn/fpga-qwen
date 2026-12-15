@@ -1,0 +1,97 @@
+{
+  "completed": true,
+  "scope": "Standalone actual Pool and compiled model worker inspection; model qualification pending",
+  "standalone": {
+    "passed": true,
+    "streaming_enabled": true,
+    "cases": 240,
+    "pool_jobs": 1680,
+    "streamed_ranges": 1644,
+    "fallback_ranges": 8688,
+    "guard_page_cases": 24,
+    "invalid_shape_cases": 7,
+    "size_t_overflow_unreachable_for_positive_int_dimensions": true,
+    "forced_wrong_vl_tested": false,
+    "fpcr": 0,
+    "compile_exit_code": 0,
+    "run_exit_code": 0,
+    "provenance": "Retrospective root-observed guarded compile/run; hashes after execution"
+  },
+  "build": {
+    "completed": true,
+    "gpu": false,
+    "pytorch": false,
+    "guard": {
+      "directory": "/Users/jadams/workspace/sandbox/fpga-qwen/build/benchmark-status",
+      "metadata": {
+        "name": "Build isolated streaming SIMD hidden projection candidate",
+        "pid": 53928,
+        "run_id": "8c4aa045c0e599a1fb8df81978b0a546",
+        "started_at": "2026-12-15T21:54:22.484526+00:00"
+      }
+    },
+    "command": [
+      "/usr/bin/clang++",
+      "-std=c++20",
+      "-O3",
+      "-mcpu=native",
+      "-flto=thin",
+      "-ffp-contract=fast",
+      "-fno-math-errno",
+      "-pthread",
+      "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/core.cpp",
+      "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/main.cpp",
+      "-framework",
+      "Accelerate",
+      "-o",
+      "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-build/qwen_cpu"
+    ],
+    "source_directory": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source",
+    "source_sha256": {
+      "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/core.cpp": "4980e0fa50dc4fe9600d3c0711d80c534f019b930d8bd27cfb65dee3b13d1e9f",
+      "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/core.hpp": "c00fcc4a5e3371b30bf56216d0e64506dab33b4e082ff615bc210802a567011e",
+      "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-source/main.cpp": "c7838a8c90fe8088ec40303c40d9522fd481ab8bb29a27fcffe2253ba24f7f90",
+      "/Users/jadams/workspace/sandbox/fpga-qwen/tools/build_native_cpu.py": "922bf254ac791ed365344a9d8fb353ce12578426600d561d97c4a6146d52c3e5"
+    },
+    "removed_environment_keys": [],
+    "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.4.0\nThread model: posix\nInstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin\n",
+    "started_at": "2026-12-15T21:54:22Z",
+    "exit_code": 0,
+    "binary": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-build/qwen_cpu",
+    "binary_sha256": "fa77baf0248918c08cc02bc9dbb30e92bf5296a014dd1bd1f534caced181e349",
+    "linked_libraries": "/Users/jadams/workspace/sandbox/fpga-qwen/build/native-cpu/streaming-dot4-hidden-v1-build/qwen_cpu:\n\t/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)\n\t/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 2100.43.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)\n"
+  },
+  "assembly_review": {
+    "two_independent_16_lane_fmla_chains": true,
+    "even_odd_half_conversion": true,
+    "replicated_activation_loads": true,
+    "separate_low_high_then_pairwise_reduction": true,
+    "column_loop_has_no_stack_spills_or_calls": true,
+    "one_normal_streaming_transition_pair_per_range": true,
+    "worker_lane_guard_before_output_writes": true,
+    "limitations": [
+      "64byte reduction scratch per4rows remains",
+      "ABI saves and stack-canary overhead remain outside column loop",
+      "Wrong hardware vector length execution untested"
+    ]
+  },
+  "artifact_sha256": {
+    "tools/experiments/native-streaming-dot4-hidden/streaming-range.asm": "e24f04095a18d078232b7f391ae1e6d620a3e6e78bf0f745a218f71db326d071",
+    "tools/experiments/native-streaming-dot4-hidden/prepare_streaming_dot4_hidden_v1.py": "c4fc25326bf6f6f82e1d0fce235cda083340bab9bee2e29912be9025fa887d07",
+    "tools/experiments/native-streaming-dot4-hidden/source/candidate.patch": "4d978c5cfabb1665fcc3836454b33cb8dbc4db7f39a0be0f8ce548a74869a2c5",
+    "tools/experiments/native-streaming-dot4-hidden/source/core.cpp": "4980e0fa50dc4fe9600d3c0711d80c534f019b930d8bd27cfb65dee3b13d1e9f",
+    "tools/experiments/native-streaming-dot4-hidden/source/design.md": "419b533e03c718cce049f80fe4f537d2a36eddc530ddb7b9f58c1ac9ab634a3d",
+    "tools/experiments/native-streaming-dot4-hidden/source/main.cpp": "c7838a8c90fe8088ec40303c40d9522fd481ab8bb29a27fcffe2253ba24f7f90",
+    "tools/experiments/native-streaming-dot4-hidden/source/core.hpp": "c00fcc4a5e3371b30bf56216d0e64506dab33b4e082ff615bc210802a567011e",
+    "tools/experiments/native-streaming-dot4-hidden/tests/pool.inc": "2cd26673ad6b54e8a7096664a59237119f280c30e6611616bc25bb94f4283a04",
+    "tools/experiments/native-streaming-dot4-hidden/tests/kernels.inc": "e783482cc561b5a4b43f8a0d573ab67bb6e1b55f9eb5ee93d61a3afcaf6f942c",
+    "tools/experiments/native-streaming-dot4-hidden/tests/pool_compare.cpp": "fde79fcb72a17939c40392165ca60667db22fb7c91b29de1fba42f767cff2fd9",
+    "tools/experiments/native-streaming-dot4-hidden/tests/ADDITIONAL-COVERAGE.md": "f27e90f0a6ce4ee212d090c33b7524770b1ea9e4b1b73a0187e0eaec21f46232",
+    "tools/experiments/native-streaming-dot4-hidden/tests/streaming_helpers.inc": "2498426833fddb7575c35226f22220e21bfab970a4ca21932da82114a5dfab26",
+    "build/native-cpu/streaming-dot4-hidden-v1-pool-compare": "43f8befd5290b88b88af619171e630ee9732b206e9b290c37764618944a47ea5",
+    "build/native-cpu/streaming-dot4-hidden-v1-model.asm": "0ffe3863debddb58640d448025bb16de4419b1eba635b53c12e8b35db13a8934",
+    "build/native-cpu/streaming-dot4-hidden-v1-build/manifest.json": "234d6aec10758f6e41a0585e592d88b185e482d5386560c560aee2cd99b3fbe0"
+  },
+  "performance_claim_eligible": false,
+  "release_authorized": false
+}

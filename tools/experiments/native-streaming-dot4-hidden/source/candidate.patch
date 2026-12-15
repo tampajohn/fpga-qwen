@@ -1,0 +1,176 @@
+--- a/engine/core.cpp
++++ b/engine/core.cpp
+@@ -2,6 +2,8 @@
+ #include "core.hpp"
+ #include <Accelerate/Accelerate.h>
+ #include <arm_neon.h>
++#include <arm_sme.h>
++#include <sys/sysctl.h>
+ #include <algorithm>
+ #include <array>
+ #include <bit>
+@@ -115,7 +117,7 @@
+     }
+     ~Mapping(){if(data!=MAP_FAILED)munmap(data,length);}
+ };
+-struct Tensor {int rows=0,cols=0;const Half* half=nullptr;const float* norm=nullptr;std::vector<float> wide;};
++struct Tensor {int rows=0,cols=0;const Half* half=nullptr;const float* norm=nullptr;std::vector<float> wide;std::vector<Half> packed_streaming;};
+ float dot(const float* x,const Half* w,int n) {
+     float32x4_t a=vdupq_n_f32(0),b=a;
+     for(int j=0;j<n;j+=8) {
+@@ -145,6 +147,73 @@
+     y[0]=vaddvq_f32(vaddq_f32(a0,b0));y[1]=vaddvq_f32(vaddq_f32(a1,b1));
+     y[2]=vaddvq_f32(vaddq_f32(a2,b2));y[3]=vaddvq_f32(vaddq_f32(a3,b3));
+ }
++// Fixed independent SME candidate. No ZA, approximate arithmetic, or composition.
++bool streaming_hidden_supported() {
++    int supported=0;size_t length=sizeof(supported);
++    return sysctlbyname("hw.optional.arm.FEAT_SME",&supported,&length,nullptr,0)==0 && supported!=0;
++}
++__arm_locally_streaming __attribute__((noinline))
++bool streaming_hidden_has_16_lanes() {return svcntw()==16;}
++
++// Exact halfword bits: [rowblock4][columnblock8][row4][low/high interleave].
++std::vector<Half> pack_streaming_hidden(const Half* canonical,int rows,int cols) {
++    require(canonical!=nullptr && rows>0 && cols>0 && rows%4==0 && cols%8==0,"Invalid streaming pack dimensions");
++    const size_t nr=static_cast<size_t>(rows),nc=static_cast<size_t>(cols);
++    require(nr<=std::numeric_limits<size_t>::max()/nc,"Streaming pack element overflow");
++    const size_t count=nr*nc;std::vector<Half> result;
++    require(count<=std::numeric_limits<size_t>::max()/sizeof(Half) && count<=result.max_size(),"Streaming pack allocation overflow");
++    result.resize(count);
++    for(size_t row=0;row<nr;row+=4)for(size_t col=0;col<nc;col+=8)
++        for(size_t r=0;r<4;++r)for(size_t k=0;k<4;++k) {
++            const size_t destination=row*nc+(col/8)*32+r*8+k*2;
++            std::memcpy(result.data()+destination,canonical+(row+r)*nc+col+k,sizeof(Half));
++            std::memcpy(result.data()+destination+1,canonical+(row+r)*nc+col+4+k,sizeof(Half));
++        }
++    return result;
++}
++
++// One transition pair for the entire aligned MATRIX-LOCAL worker/matrix range.
++// Returns false before any output write when this worker's streaming VL differs.
++__arm_locally_streaming __attribute__((noinline))
++bool project_streaming_aligned(const float* input,const Half* packed,int cols,
++                               float* output,size_t begin,size_t end) {
++    if(svcntw()!=16)return false;
++    const svbool_t pg=svptrue_b32();
++    alignas(64) float reduced[16];
++    for(size_t row=begin;row<end;row+=4) {
++        svfloat32_t a=svdup_f32(0.0f),b=svdup_f32(0.0f);
++        const Half* weights=packed+row*cols;
++        for(int j=0;j<cols;j+=8) {
++            const svfloat16_t w=svld1_f16(svptrue_b16(),weights+size_t(j/8)*32);
++            const svfloat32_t low=svcvt_f32_f16_x(pg,w),high=svcvtlt_f32_f16_x(pg,w);
++            a=svmla_f32_m(pg,a,svld1rq_f32(pg,input+j),low);
++            b=svmla_f32_m(pg,b,svld1rq_f32(pg,input+j+4),high);
++        }
++        svst1_f32(pg,reduced,svadd_f32_x(pg,a,b));
++        for(int r=0;r<4;++r)
++            output[row+r]=(reduced[4*r]+reduced[4*r+1])+(reduced[4*r+2]+reduced[4*r+3]);
++    }
++    return true;
++}
++
++// No output aliases input or weights. Disabled/unsupported execution retains
++// the original slice grouping. On success only scalar seams follow the stream.
++bool project_streaming_hidden_range(const float* input,const Half* canonical,const Half* packed,
++                                    int cols,float* output,size_t begin,size_t end,bool enabled) {
++    if(begin>=end)return false;
++    const size_t aligned_begin=begin+(4-begin%4)%4,aligned_end=end-end%4;
++    if(enabled && packed!=nullptr && aligned_begin<aligned_end &&
++       project_streaming_aligned(input,packed,cols,output,aligned_begin,aligned_end)) {
++        for(size_t row=begin;row<aligned_begin;++row)output[row]=dot(input,canonical+row*cols,cols);
++        for(size_t row=aligned_end;row<end;++row)output[row]=dot(input,canonical+row*cols,cols);
++        return true;
++    }
++    size_t row=begin;
++    for(;row+4<=end;row+=4)dot4(input,canonical+row*cols,cols,output+row);
++    for(;row<end;++row)output[row]=dot(input,canonical+row*cols,cols);
++    return false;
++}
++
+ // Two GQA queries share K conversion; each keeps the original dot's two
+ // accumulators and identical per-lane FMA and final reduction order.
+ void dot_query_pair(const float* q0,const float* q1,const Half* key,float& out0,float& out1) {
+@@ -219,6 +288,7 @@
+ }
+ struct Model::Impl {
+     Options options;Mapping mapping;std::map<std::string,Tensor> tensors;
++    bool streaming_hidden_enabled=false;size_t streaming_hidden_bytes=0;double streaming_hidden_seconds=0;
+     std::unique_ptr<Pool> decode_pool,prefill_pool;
+     std::vector<Half> keys,values;std::vector<float> cosines,sines,output;
+     // Retain allocation capacity across prefill chunks and decode steps. Every
+@@ -274,6 +344,17 @@
+         }
+         std::string extra;require(!(index>>extra),"Trailing weight index data");
+         std::sort(ranges.begin(),ranges.end());for(size_t i=1;i<ranges.size();++i)require(ranges[i].first>=ranges[i-1].second,"Overlapping tensors");
++        // Immutable auxiliary hidden pack after full index/range validation.
++        // Feature check short-circuits before the first streaming instruction.
++        streaming_hidden_enabled=streaming_hidden_supported() && streaming_hidden_has_16_lanes();
++        const auto packing_started=std::chrono::steady_clock::now();
++        if(streaming_hidden_enabled)for(auto& [name,w]:tensors)if(!w.wide.empty()) {
++            w.packed_streaming=pack_streaming_hidden(w.half,w.rows,w.cols);
++            const size_t bytes=w.packed_streaming.size()*sizeof(Half);
++            require(bytes<=std::numeric_limits<size_t>::max()-streaming_hidden_bytes,"Streaming pack total overflow");
++            streaming_hidden_bytes+=bytes;
++        }
++        streaming_hidden_seconds=std::chrono::duration<double>(std::chrono::steady_clock::now()-packing_started).count();
+         keys.resize(size_t(L)*opt.context*K*D);values.resize(keys.size());
+         attention_scores.resize(size_t(std::max(opt.decode_threads,opt.prefill_threads))*opt.context);
+         shifted_scores.resize(attention_scores.size());probabilities.resize(attention_scores.size());
+@@ -294,6 +375,10 @@
+             cblas_sgemm(CblasRowMajor,CblasNoTrans,CblasTrans,batch,w.rows,w.cols,1.0f,x,w.cols,w.wide.data(),w.cols,0.0f,y,w.rows);
+         } else {
+             pool.run(size_t(batch)*w.rows,[&](size_t begin,size_t end,int){
++                if(batch==1 && !w.packed_streaming.empty()) {
++                    project_streaming_hidden_range(x,w.half,w.packed_streaming.data(),w.cols,y,begin,end,streaming_hidden_enabled);
++                    return;
++                }
+                 size_t i=begin;
+                 if(batch==1)for(;i+4<=end;i+=4)dot4(x,w.half+i*w.cols,w.cols,y+i);
+                 for(;i<end;++i)y[i]=dot(x+(i/w.rows)*w.cols,w.half+(i%w.rows)*w.cols,w.cols);
+@@ -311,6 +396,11 @@
+             for(size_t segment=0;segment<N;++segment) {
+                 const Tensor& w=*weights[segment];const size_t limit=offset+w.rows;
+                 const size_t first=std::max(begin,offset),last=std::min(end,limit);
++                if(!w.packed_streaming.empty()) {
++                    if(first<last)project_streaming_hidden_range(input,w.half,w.packed_streaming.data(),w.cols,
++                                                                 outputs[segment],first-offset,last-offset,streaming_hidden_enabled);
++                    offset=limit;continue;
++                }
+                 size_t i=first;
+                 for(;i+4<=last;i+=4) {
+                     const size_t row=i-offset;
+@@ -757,4 +847,7 @@
+ }
+ int Model::position()const{return impl_->pos;}
+ std::size_t Model::lossless_bf16_cache_bytes()const{return 0;}
+-}
++bool Model::streaming_hidden_enabled()const{return impl_->streaming_hidden_enabled;}
++std::size_t Model::streaming_hidden_cache_bytes()const{return impl_->streaming_hidden_bytes;}
++double Model::streaming_hidden_startup_seconds()const{return impl_->streaming_hidden_seconds;}
++}
+--- a/engine/core.hpp
++++ b/engine/core.hpp
+@@ -50,6 +50,9 @@
+     int position() const;
+     // Auxiliary decode encoding, populated only for exactly representable matrices.
+     std::size_t lossless_bf16_cache_bytes() const;
++    bool streaming_hidden_enabled() const;
++    std::size_t streaming_hidden_cache_bytes() const;
++    double streaming_hidden_startup_seconds() const;
+ private:
+     struct Impl;
+     std::unique_ptr<Impl> impl_;
+--- a/engine/main.cpp
++++ b/engine/main.cpp
+@@ -74,6 +74,9 @@
+         << ",\"decode_threads\":" << options.decode_threads << ",\"prefill_threads\":" << options.prefill_threads
+         << ",\"context\":" << options.context
+         << ",\"lossless_bf16_decode_cache_bytes\":" << model.lossless_bf16_cache_bytes()
++        << ",\"streaming_hidden_enabled\":" << (model.streaming_hidden_enabled()?"true":"false")
++        << ",\"streaming_hidden_cache_bytes\":" << model.streaming_hidden_cache_bytes()
++        << ",\"streaming_hidden_startup_seconds\":" << model.streaming_hidden_startup_seconds()
+         << ",\"gpu\":false,\"pytorch\":false,\"weight_precision\":\"f16\",\"norm_precision\":\"f32\","
+            "\"norm_accumulator_precision\":\"f64\",\"activation_precision\":\"f32\",\"kv_precision\":\"f16\",\"prefix_reuse\":true,\"prefix_reuse_chunk\":" << qwen_cpu::prefix_reuse_chunk << ",\"suffix_drafting\":false,\"verify_greedy_b2\":true,\"max_verified_draft\":1}\n" << std::flush;
+ }
